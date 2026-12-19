@@ -1,0 +1,44 @@
+name: Publish reviewed hymn catalogue
+on:
+  push:
+    branches: [main]
+    paths: ['catalogue-approvals/*.json', 'database/*.json', 'database/approved/*.json', 'pipeline.py', 'database_tools.py', 'historical_sources.py', 'database/historical/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: catalogue-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -c "import tkinter" || (sudo apt-get update && sudo apt-get install -y python3-tk)
+      - run: python pipeline.py publish
+      - run: python -m unittest discover -s tests -v
+      - run: python database_tools.py release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SimpleHymns-Database
+          path: release-assets/
+          if-no-files-found: error
+      - name: Publish approved data and rebuild Windows artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTO_PUBLISH_WINDOWS: ${{ vars.AUTO_PUBLISH_WINDOWS }}
+        run: |
+          git add data/starter.json data/library.hymnupdate data/manifest.json
+          if git diff --cached --quiet; then echo 'No catalogue changes'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish reviewed hymn catalogue'
+          git push origin HEAD:main
+          gh workflow run windows.yml --ref main -f publish_library_release="${AUTO_PUBLISH_WINDOWS:-true}"
