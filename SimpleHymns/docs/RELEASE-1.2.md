@@ -1,0 +1,10 @@
+# v1.2 implementation notes
+- app.py: existing Tkinter UI, service snapshots and explicit Updates dialog. Loaded services do not create recovery copies or import their songs into the database; new home services do. Export can finish and clear recovery. Combined export writes two independent files; if the second fails the first can remain.
+- updates.py: bounded HTTPS reads, repository configuration, version and checksum validation; no network at import. Explicit button handlers are the only callers. Offline imports validate format and record fields; use only trusted packages.
+- library.py: transactional merge with official baseline and version tables. Local changes and deletions of tracked hymns retained. Existing duplicates are handled by title, full lyrics and first line heuristic; not guaranteed semantic equivalence. Full snapshots instead of deltas. No automatic deletion of official records absent from a new snapshot.
+- publish_library.py: validates and builds snapshot and manifest. Repository owner must check copyright and version.
+- Windows workflow runs tests, PyInstaller and Inno Setup, uploads artifacts, creates tagged releases. Pages workflow substitutes repository URL into static website. No server needed. Installer uses per-user directory and leaves application data intact.
+- Config: replace placeholder before online testing. GitHub Pages and release assets not deployed. No actual EXE built on Linux.
+
+## Manual acceptance checklist
+Test startup with Wi-Fi connected and network monitoring; no app requests expected. Check Updates then cancel, confirm no requests. Configure GitHub repo; check, download, simulate offline, import same pack from USB; ensure no duplicates. Edit a hymn then apply newer package; ensure local change preserved. Prepare service, export, finish, verify current-service.json absent; open on second offline PC; verify all lyrics and library count unchanged. Test projector with Windows Extend, F11, blank, previous/next; test readable size at church. Test installer upgrade and uninstall (data retained). Do not use in a live service until accepted.

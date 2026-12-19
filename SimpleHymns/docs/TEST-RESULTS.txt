@@ -1,0 +1,14 @@
+test_import (test_app.Tests.test_import) ... ok
+test_invalid (test_app.Tests.test_invalid) ... ok
+test_save (test_app.Tests.test_save) ... ok
+test_slides (test_app.Tests.test_slides) ... ok
+test_store (test_app.Tests.test_store) ... ok
+test_duplicate (test_v11.UpgradeTests.test_duplicate) ... ok
+test_library (test_v11.UpgradeTests.test_library) ... ok
+test_portable (test_v11.UpgradeTests.test_portable) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.026s
+
+OK
+GUI smoke test passed under Linux Xvfb: fresh library (21 entries), add, live, projector, blank, save dialog. Physical USB, Windows dual-monitor output and Windows executable build not tested.

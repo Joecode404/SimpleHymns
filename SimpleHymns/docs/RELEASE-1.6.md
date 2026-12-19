@@ -1,0 +1,2 @@
+# Release 1.6
+Private Preview and Edit wording buttons in the service order. Preview navigation uses the same slide splitting as presentation. Edit supports adding, deleting and reordering text blocks, undo via Ctrl+Z, restoring opening wording and cancelling. Saving updates only the selected session snapshot and recovery file; explicitly save or export the session to retain it. No change to live slides or permanent library. No network access. Existing session format is unchanged. Physical Windows testing pending.

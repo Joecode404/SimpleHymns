@@ -1,0 +1,62 @@
+{
+  "hymnary": {
+    "url": "https://huggingface.co/datasets/OpenChristianDataOrg/open-christian-data/resolve/v1.0.0/data/hymns/train.jsonl",
+    "filename": "hymnary.jsonl",
+    "mode": "candidate",
+    "description": "Review individual UK rights, wording and original edition before release"
+  },
+  "open-hymnal": {
+    "url": "https://openhymnal.org/openhymnal.202611.xml",
+    "filename": "openhymnal.xml",
+    "mode": "candidate",
+    "description": "Review individual UK rights, wording and original edition before release"
+  },
+  "freehymns": {
+    "url": "https://github.com/freehymns/hymns/archive/refs/heads/master.zip",
+    "filename": "freehymns.zip",
+    "mode": "candidate",
+    "description": "Review individual UK rights, wording and original edition before release"
+  },
+  "methodist-1877": {
+    "url": "https://whdl.org/sites/default/files/resource/7387091/methodist%20hymnal%201877.pdf?language=en",
+    "filename": "methodist1877.pdf",
+    "mode": "reference",
+    "description": "Review individual UK rights, wording and original edition before release"
+  },
+  "wesley-1739": {
+    "url": "https://s3.us-west-2.amazonaws.com/omekacloud-main/original/P_300000491426/1739WESL-B_300000491426.pdf",
+    "filename": "wesley1739.pdf",
+    "mode": "reference",
+    "description": "Review individual UK rights, wording and original edition before release"
+  },
+  "olney": {
+    "url": "https://en.wikisource.org/wiki/Olney_Hymns_(1779)",
+    "filename": "olney.html",
+    "mode": "reference",
+    "description": "Review individual UK rights, wording and original edition before release"
+  },
+  "christmas": {
+    "url": "https://www.gutenberg.org/cache/epub/59263/pg59263.txt",
+    "filename": "christmas.txt",
+    "mode": "candidate",
+    "description": "Review individual UK rights, wording and original edition before release"
+  },
+  "campbell": {
+    "url": "https://www.gutenberg.org/cache/epub/46041/pg46041.txt",
+    "filename": "campbell.txt",
+    "mode": "candidate",
+    "description": "Review individual UK rights, wording and original edition before release"
+  },
+  "otterbein": {
+    "url": "https://www.gutenberg.org/cache/epub/16455/pg16455.txt",
+    "filename": "otterbein.txt",
+    "mode": "candidate",
+    "description": "Review individual UK rights, wording and original edition before release"
+  },
+  "watts": {
+    "url": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+    "filename": "watts.txt",
+    "mode": "candidate",
+    "description": "Isaac Watts 1818 London edition; separately pinned strict source policy"
+  }
+}

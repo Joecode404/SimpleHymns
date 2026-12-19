@@ -1,0 +1,11 @@
+# Release 1.7 – Catalogue expansion
+
+95 hymns and one welcome notice (40 new historical transcriptions). Some are selected verses, not complete hymns or verified Singing the Faith editions. Review before use and use the session editor to correct wording. No modern copyrighted lyrics intentionally added. Existing historical starter provenance remains limited; public distribution requires a rights and completeness audit. The added records are manual transcriptions, not downloaded bulk records.
+
+Duplicate audit: all 96 entries checked for unique IDs, normalised titles, full lyrics and qualifying first lines. This is not proof that no alternative versions exist. Seasonal categories remain heuristic.
+
+Bulk sources: https://hymnary.org/ via https://github.com/OpenChristianData/open-christian-data and the pinned historical Hugging Face JSONL; historical Isaac Watts 1818 London edition via https://www.gutenberg.org/ebooks/13341. The Hymnary export's US public-domain designation does not establish UK rights. Contact Hymnary before public use as requested by the provider. Both source downloads were blocked by DNS in this environment; upstream parsing is not end-to-end tested. Watts parser is tested on a synthetic fixture only. Do not automatically approve or publish candidates.
+
+Run `python fetch_catalogue.py --download` on an internet-enabled development laptop, or use the manual Acquire hymn candidates workflow in GitHub Actions. The workflow only stages a review artifact, never modifies the repository. Download review.json privately. Review entries (approved, wording_checked, uk_rights_evidence), then run `python build_catalogue.py approve review.json --out data/starter.json` and `python publish_library.py 2026.12.008`. Commit approved data only. For source format errors, inspect the file and use `python build_catalogue.py stage --source FILE SOURCE_URL`. Review conflicts manually. Do not commit raw downloads or unreviewed lyrics. Large upstream files may exceed GitHub's per-file limits; distribute only the compact approved catalogue.
+
+Application startup and ordinary use remain offline. No new network code is called by app.py. Windows builds, physical projector tests, live bulk imports and GitHub workflows still require validation. No EXE is included.

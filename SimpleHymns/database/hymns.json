@@ -1,0 +1,3194 @@
+[
+  {
+    "id": "bhb-3",
+    "number": "3",
+    "title": "A mind at perfect peace with God",
+    "author": "Catesby Paget",
+    "rights": "Historical lyrics; source: song-data BHB",
+    "text": "A mind at perfect peace with God,\nOh! what a word is this!\nA sinner reconciled through blood;\nThis! this indeed is peace.\n\nBy nature and by practice far,\nHow very far from God!\nYet now by grace brought nigh to Him,\nThrough faith in Jesus' blood.\n\nSo near, so very near to God,\nI cannot nearer be;\nFor in the person of His Son\nI am as near as He.\n\nSo dear, so very dear to God,\nMore dear I cannot be;\nThe love wherewith He loves the Son,\nSuch is His love to me.\n\nWhy should I ever careful be,\nSince such a God is mine?\nHe watches o'er me night and day,\nAnd tells me Mine is thine.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "A mind at perfect peace with God,\nOh! what a word is this!\nA sinner reconciled through blood;\nThis! this indeed is peace."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "By nature and by practice far,\nHow very far from God!\nYet now by grace brought nigh to Him,\nThrough faith in Jesus' blood."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "So near, so very near to God,\nI cannot nearer be;\nFor in the person of His Son\nI am as near as He."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "So dear, so very dear to God,\nMore dear I cannot be;\nThe love wherewith He loves the Son,\nSuch is His love to me."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "Why should I ever careful be,\nSince such a God is mine?\nHe watches o'er me night and day,\nAnd tells me Mine is thine."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ]
+  },
+  {
+    "id": "pd-amazing",
+    "number": "",
+    "title": "Amazing Grace",
+    "author": "John Newton (1725–1807)",
+    "rights": "Historical public-domain text; starter transcription",
+    "text": "Amazing grace! how sweet the sound,\nThat saved a wretch like me!\nI once was lost, but now am found,\nWas blind, but now I see.\n\n'Twas grace that taught my heart to fear,\nAnd grace my fears relieved;\nHow precious did that grace appear\nThe hour I first believed!\n\nThrough many dangers, toils and snares,\nI have already come;\n'Tis grace hath brought me safe thus far,\nAnd grace will lead me home.\n\nThe Lord has promised good to me,\nHis word my hope secures;\nHe will my shield and portion be,\nAs long as life endures.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Amazing grace! how sweet the sound,\nThat saved a wretch like me!\nI once was lost, but now am found,\nWas blind, but now I see."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "'Twas grace that taught my heart to fear,\nAnd grace my fears relieved;\nHow precious did that grace appear\nThe hour I first believed!"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Through many dangers, toils and snares,\nI have already come;\n'Tis grace hath brought me safe thus far,\nAnd grace will lead me home."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "The Lord has promised good to me,\nHis word my hope secures;\nHe will my shield and portion be,\nAs long as life endures."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "pd-doxology",
+    "number": "",
+    "title": "Praise God from whom all blessings flow",
+    "author": "Thomas Ken (1637–1711)",
+    "rights": "Historical public-domain text; starter transcription",
+    "text": "Praise God, from whom all blessings flow;\nPraise Him, all creatures here below;\nPraise Him above, ye heavenly host;\nPraise Father, Son, and Holy Ghost.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Praise God, from whom all blessings flow;\nPraise Him, all creatures here below;\nPraise Him above, ye heavenly host;\nPraise Father, Son, and Holy Ghost."
+      }
+    ],
+    "sequence": [
+      "v1"
+    ]
+  },
+  {
+    "id": "notice",
+    "number": "",
+    "title": "Welcome to church",
+    "author": "",
+    "rights": "Original sample notice",
+    "text": "Welcome\nWe are glad you are here.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Welcome\nWe are glad you are here."
+      }
+    ],
+    "sequence": [
+      "v1"
+    ]
+  },
+  {
+    "id": "uk-1",
+    "number": "StF 364",
+    "title": "O for a thousand tongues to sing",
+    "author": "Charles Wesley (1707–1788)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "O for a thousand tongues to sing\nMy great Redeemer's praise,\nThe glories of my God and King,\nThe triumphs of his grace!\n\nMy gracious Master and my God,\nAssist me to proclaim,\nTo spread through all the earth abroad\nThe honours of thy name.\n\nJesus! the name that charms our fears,\nThat bids our sorrows cease;\n'Tis music in the sinner's ears,\n'Tis life, and health, and peace.\n\nHe breaks the power of cancelled sin,\nHe sets the prisoner free;\nHis blood can make the foulest clean,\nHis blood availed for me.\n\nHe speaks, and listening to his voice,\nNew life the dead receive;\nThe mournful, broken hearts rejoice,\nThe humble poor believe.\n\nHear him, ye deaf; his praise, ye dumb,\nYour loosened tongues employ;\nYe blind, behold your Saviour come,\nAnd leap, ye lame, for joy.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "O for a thousand tongues to sing\nMy great Redeemer's praise,\nThe glories of my God and King,\nThe triumphs of his grace!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "My gracious Master and my God,\nAssist me to proclaim,\nTo spread through all the earth abroad\nThe honours of thy name."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Jesus! the name that charms our fears,\nThat bids our sorrows cease;\n'Tis music in the sinner's ears,\n'Tis life, and health, and peace."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "He breaks the power of cancelled sin,\nHe sets the prisoner free;\nHis blood can make the foulest clean,\nHis blood availed for me."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "He speaks, and listening to his voice,\nNew life the dead receive;\nThe mournful, broken hearts rejoice,\nThe humble poor believe."
+      },
+      {
+        "id": "v6",
+        "label": "Verse 6",
+        "text": "Hear him, ye deaf; his praise, ye dumb,\nYour loosened tongues employ;\nYe blind, behold your Saviour come,\nAnd leap, ye lame, for joy."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ]
+  },
+  {
+    "id": "uk-2",
+    "number": "StF 345",
+    "title": "And can it be",
+    "author": "Charles Wesley (1707–1788)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "And can it be that I should gain\nAn interest in the Saviour's blood?\nDied he for me, who caused his pain?\nFor me, who him to death pursued?\n\nAmazing love! how can it be\nThat thou, my God, shouldst die for me?\n\n'Tis mystery all! the Immortal dies:\nWho can explore his strange design?\nIn vain the first-born seraph tries\nTo sound the depths of love divine.\n'Tis mercy all! let earth adore,\nLet angel minds inquire no more.\n\nAmazing love! how can it be\nThat thou, my God, shouldst die for me?\n\nHe left his Father's throne above,\nSo free, so infinite his grace;\nEmptied himself of all but love,\nAnd bled for Adam's helpless race.\n'Tis mercy all, immense and free;\nFor, O my God, it found out me!\n\nAmazing love! how can it be\nThat thou, my God, shouldst die for me?\n\nLong my imprisoned spirit lay\nFast bound in sin and nature's night;\nThine eye diffused a quickening ray,\nI woke, the dungeon flamed with light;\nMy chains fell off, my heart was free,\nI rose, went forth, and followed thee.\n\nAmazing love! how can it be\nThat thou, my God, shouldst die for me?\n\nNo condemnation now I dread;\nJesus, and all in him, is mine!\nAlive in him, my living Head,\nAnd clothed in righteousness divine,\nBold I approach the eternal throne,\nAnd claim the crown, through Christ my own.\n\nAmazing love! how can it be\nThat thou, my God, shouldst die for me?",
+    "completeness": "Five-verse historical selection with chorus",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "And can it be that I should gain\nAn interest in the Saviour's blood?\nDied he for me, who caused his pain?\nFor me, who him to death pursued?"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "'Tis mystery all! the Immortal dies:\nWho can explore his strange design?\nIn vain the first-born seraph tries\nTo sound the depths of love divine.\n'Tis mercy all! let earth adore,\nLet angel minds inquire no more."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "He left his Father's throne above,\nSo free, so infinite his grace;\nEmptied himself of all but love,\nAnd bled for Adam's helpless race.\n'Tis mercy all, immense and free;\nFor, O my God, it found out me!"
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Long my imprisoned spirit lay\nFast bound in sin and nature's night;\nThine eye diffused a quickening ray,\nI woke, the dungeon flamed with light;\nMy chains fell off, my heart was free,\nI rose, went forth, and followed thee."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "No condemnation now I dread;\nJesus, and all in him, is mine!\nAlive in him, my living Head,\nAnd clothed in righteousness divine,\nBold I approach the eternal throne,\nAnd claim the crown, through Christ my own."
+      },
+      {
+        "id": "c",
+        "label": "Chorus",
+        "text": "Amazing love! how can it be\nThat thou, my God, shouldst die for me?"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "c",
+      "v2",
+      "c",
+      "v3",
+      "c",
+      "v4",
+      "c",
+      "v5",
+      "c"
+    ]
+  },
+  {
+    "id": "uk-3",
+    "number": "StF 564",
+    "title": "O thou who camest from above",
+    "author": "Charles Wesley (1707–1788)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "O thou who camest from above\nThe pure celestial fire to impart,\nKindle a flame of sacred love\nOn the mean altar of my heart!\n\nThere let it for thy glory burn\nWith inextinguishable blaze,\nAnd trembling to its source return,\nIn humble prayer and fervent praise.\n\nJesus, confirm my heart's desire\nTo work, and speak, and think for thee;\nStill let me guard the holy fire,\nAnd still stir up thy gift in me.\n\nReady for all thy perfect will,\nMy acts of faith and love repeat,\nTill death thy endless mercies seal,\nAnd make the sacrifice complete.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "O thou who camest from above\nThe pure celestial fire to impart,\nKindle a flame of sacred love\nOn the mean altar of my heart!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "There let it for thy glory burn\nWith inextinguishable blaze,\nAnd trembling to its source return,\nIn humble prayer and fervent praise."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Jesus, confirm my heart's desire\nTo work, and speak, and think for thee;\nStill let me guard the holy fire,\nAnd still stir up thy gift in me."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Ready for all thy perfect will,\nMy acts of faith and love repeat,\nTill death thy endless mercies seal,\nAnd make the sacrifice complete."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "uk-4",
+    "number": "",
+    "title": "Love divine, all loves excelling",
+    "author": "Charles Wesley (1707–1788)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Love divine, all loves excelling,\nJoy of heaven, to earth come down,\nFix in us thy humble dwelling,\nAll thy faithful mercies crown.\nJesus, thou art all compassion,\nPure, unbounded love thou art;\nVisit us with thy salvation,\nEnter every trembling heart.\n\nBreathe, O breathe thy loving Spirit\nInto every troubled breast;\nLet us all in thee inherit,\nLet us find that second rest.\nTake away our bent to sinning,\nAlpha and Omega be;\nEnd of faith, as its beginning,\nSet our hearts at liberty.\n\nCome, Almighty to deliver,\nLet us all thy life receive;\nSuddenly return, and never,\nNever more thy temples leave.\nThee we would be always blessing,\nServe thee as thy hosts above,\nPray, and praise thee without ceasing,\nGlory in thy perfect love.\n\nFinish then thy new creation,\nPure and spotless let us be;\nLet us see thy great salvation,\nPerfectly restored in thee.\nChanged from glory into glory,\nTill in heaven we take our place,\nTill we cast our crowns before thee,\nLost in wonder, love, and praise.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Love divine, all loves excelling,\nJoy of heaven, to earth come down,\nFix in us thy humble dwelling,\nAll thy faithful mercies crown.\nJesus, thou art all compassion,\nPure, unbounded love thou art;\nVisit us with thy salvation,\nEnter every trembling heart."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Breathe, O breathe thy loving Spirit\nInto every troubled breast;\nLet us all in thee inherit,\nLet us find that second rest.\nTake away our bent to sinning,\nAlpha and Omega be;\nEnd of faith, as its beginning,\nSet our hearts at liberty."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Come, Almighty to deliver,\nLet us all thy life receive;\nSuddenly return, and never,\nNever more thy temples leave.\nThee we would be always blessing,\nServe thee as thy hosts above,\nPray, and praise thee without ceasing,\nGlory in thy perfect love."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Finish then thy new creation,\nPure and spotless let us be;\nLet us see thy great salvation,\nPerfectly restored in thee.\nChanged from glory into glory,\nTill in heaven we take our place,\nTill we cast our crowns before thee,\nLost in wonder, love, and praise."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "uk-5",
+    "number": "",
+    "title": "Christ the Lord is risen today",
+    "author": "Charles Wesley (1707–1788)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Christ the Lord is risen today, Alleluia!\nSons of men and angels say, Alleluia!\nRaise your joys and triumphs high, Alleluia!\nSing, ye heavens, and earth reply, Alleluia!\n\nLove's redeeming work is done, Alleluia!\nFought the fight, the battle won, Alleluia!\nLo! our Sun's eclipse is o'er, Alleluia!\nLo! he sets in blood no more, Alleluia!\n\nLives again our glorious King, Alleluia!\nWhere, O death, is now thy sting? Alleluia!\nOnce he died our souls to save, Alleluia!\nWhere thy victory, O grave? Alleluia!\n\nSoar we now where Christ has led, Alleluia!\nFollowing our exalted Head, Alleluia!\nMade like him, like him we rise, Alleluia!\nOurs the cross, the grave, the skies, Alleluia!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Christ the Lord is risen today, Alleluia!\nSons of men and angels say, Alleluia!\nRaise your joys and triumphs high, Alleluia!\nSing, ye heavens, and earth reply, Alleluia!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Love's redeeming work is done, Alleluia!\nFought the fight, the battle won, Alleluia!\nLo! our Sun's eclipse is o'er, Alleluia!\nLo! he sets in blood no more, Alleluia!"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Lives again our glorious King, Alleluia!\nWhere, O death, is now thy sting? Alleluia!\nOnce he died our souls to save, Alleluia!\nWhere thy victory, O grave? Alleluia!"
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Soar we now where Christ has led, Alleluia!\nFollowing our exalted Head, Alleluia!\nMade like him, like him we rise, Alleluia!\nOurs the cross, the grave, the skies, Alleluia!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "uk-6",
+    "number": "",
+    "title": "Hark! the herald angels sing",
+    "author": "Charles Wesley (1707–1788), adapted historically",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Hark! the herald angels sing,\nGlory to the newborn King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\nJoyful, all ye nations, rise,\nJoin the triumph of the skies;\nWith the angelic host proclaim,\nChrist is born in Bethlehem!\nHark! the herald angels sing,\nGlory to the newborn King!\n\nChrist, by highest heaven adored,\nChrist, the everlasting Lord,\nLate in time behold him come,\nOffspring of a virgin's womb.\nVeiled in flesh the Godhead see;\nHail the incarnate Deity,\nPleased as man with men to dwell,\nJesus, our Emmanuel.\nHark! the herald angels sing,\nGlory to the newborn King!\n\nHail the heaven-born Prince of Peace!\nHail the Sun of righteousness!\nLight and life to all he brings,\nRisen with healing in his wings.\nMild he lays his glory by,\nBorn that man no more may die,\nBorn to raise the sons of earth,\nBorn to give them second birth.\nHark! the herald angels sing,\nGlory to the newborn King!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Hark! the herald angels sing,\nGlory to the newborn King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\nJoyful, all ye nations, rise,\nJoin the triumph of the skies;\nWith the angelic host proclaim,\nChrist is born in Bethlehem!\nHark! the herald angels sing,\nGlory to the newborn King!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Christ, by highest heaven adored,\nChrist, the everlasting Lord,\nLate in time behold him come,\nOffspring of a virgin's womb.\nVeiled in flesh the Godhead see;\nHail the incarnate Deity,\nPleased as man with men to dwell,\nJesus, our Emmanuel.\nHark! the herald angels sing,\nGlory to the newborn King!"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Hail the heaven-born Prince of Peace!\nHail the Sun of righteousness!\nLight and life to all he brings,\nRisen with healing in his wings.\nMild he lays his glory by,\nBorn that man no more may die,\nBorn to raise the sons of earth,\nBorn to give them second birth.\nHark! the herald angels sing,\nGlory to the newborn King!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "uk-7",
+    "number": "",
+    "title": "Abide with me",
+    "author": "Henry Francis Lyte (1793–1847)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Abide with me; fast falls the eventide;\nThe darkness deepens; Lord, with me abide.\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me.\n\nSwift to its close ebbs out life's little day;\nEarth's joys grow dim, its glories pass away;\nChange and decay in all around I see;\nO thou who changest not, abide with me.\n\nI need thy presence every passing hour;\nWhat but thy grace can foil the tempter's power?\nWho like thyself my guide and stay can be?\nThrough cloud and sunshine, O abide with me.\n\nI fear no foe, with thee at hand to bless;\nIlls have no weight, and tears no bitterness.\nWhere is death's sting? Where, grave, thy victory?\nI triumph still, if thou abide with me.\n\nHold thou thy cross before my closing eyes;\nShine through the gloom, and point me to the skies;\nHeaven's morning breaks, and earth's vain shadows flee;\nIn life, in death, O Lord, abide with me.",
+    "completeness": "Five-verse selection (not original eight)",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Abide with me; fast falls the eventide;\nThe darkness deepens; Lord, with me abide.\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Swift to its close ebbs out life's little day;\nEarth's joys grow dim, its glories pass away;\nChange and decay in all around I see;\nO thou who changest not, abide with me."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "I need thy presence every passing hour;\nWhat but thy grace can foil the tempter's power?\nWho like thyself my guide and stay can be?\nThrough cloud and sunshine, O abide with me."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "I fear no foe, with thee at hand to bless;\nIlls have no weight, and tears no bitterness.\nWhere is death's sting? Where, grave, thy victory?\nI triumph still, if thou abide with me."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "Hold thou thy cross before my closing eyes;\nShine through the gloom, and point me to the skies;\nHeaven's morning breaks, and earth's vain shadows flee;\nIn life, in death, O Lord, abide with me."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ]
+  },
+  {
+    "id": "uk-8",
+    "number": "",
+    "title": "Holy, holy, holy",
+    "author": "Reginald Heber (1783–1826)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Holy, holy, holy! Lord God Almighty!\nEarly in the morning our song shall rise to thee;\nHoly, holy, holy! merciful and mighty,\nGod in three Persons, blessed Trinity!\n\nHoly, holy, holy! all the saints adore thee,\nCasting down their golden crowns around the glassy sea;\nCherubim and seraphim falling down before thee,\nWhich wert, and art, and evermore shalt be.\n\nHoly, holy, holy! though the darkness hide thee,\nThough the eye of sinful man thy glory may not see,\nOnly thou art holy; there is none beside thee,\nPerfect in power, in love, and purity.\n\nHoly, holy, holy! Lord God Almighty!\nAll thy works shall praise thy name, in earth and sky and sea;\nHoly, holy, holy! merciful and mighty,\nGod in three Persons, blessed Trinity!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Holy, holy, holy! Lord God Almighty!\nEarly in the morning our song shall rise to thee;\nHoly, holy, holy! merciful and mighty,\nGod in three Persons, blessed Trinity!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Holy, holy, holy! all the saints adore thee,\nCasting down their golden crowns around the glassy sea;\nCherubim and seraphim falling down before thee,\nWhich wert, and art, and evermore shalt be."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Holy, holy, holy! though the darkness hide thee,\nThough the eye of sinful man thy glory may not see,\nOnly thou art holy; there is none beside thee,\nPerfect in power, in love, and purity."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Holy, holy, holy! Lord God Almighty!\nAll thy works shall praise thy name, in earth and sky and sea;\nHoly, holy, holy! merciful and mighty,\nGod in three Persons, blessed Trinity!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "uk-9",
+    "number": "",
+    "title": "When I survey the wondrous cross",
+    "author": "Isaac Watts (1674–1748)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "When I survey the wondrous cross\nOn which the Prince of glory died,\nMy richest gain I count but loss,\nAnd pour contempt on all my pride.\n\nForbid it, Lord, that I should boast,\nSave in the death of Christ my God;\nAll the vain things that charm me most,\nI sacrifice them to his blood.\n\nSee from his head, his hands, his feet,\nSorrow and love flow mingled down;\nDid e'er such love and sorrow meet,\nOr thorns compose so rich a crown?\n\nWere the whole realm of nature mine,\nThat were a present far too small;\nLove so amazing, so divine,\nDemands my soul, my life, my all.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "When I survey the wondrous cross\nOn which the Prince of glory died,\nMy richest gain I count but loss,\nAnd pour contempt on all my pride."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Forbid it, Lord, that I should boast,\nSave in the death of Christ my God;\nAll the vain things that charm me most,\nI sacrifice them to his blood."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "See from his head, his hands, his feet,\nSorrow and love flow mingled down;\nDid e'er such love and sorrow meet,\nOr thorns compose so rich a crown?"
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Were the whole realm of nature mine,\nThat were a present far too small;\nLove so amazing, so divine,\nDemands my soul, my life, my all."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "uk-10",
+    "number": "",
+    "title": "Praise, my soul, the King of heaven",
+    "author": "Henry Francis Lyte (1793–1847)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Praise, my soul, the King of heaven;\nTo his feet thy tribute bring.\nRansomed, healed, restored, forgiven,\nWho like me his praise should sing?\nAlleluia! Alleluia!\nPraise the everlasting King!\n\nPraise him for his grace and favour\nTo our fathers in distress;\nPraise him still the same for ever,\nSlow to chide, and swift to bless.\nAlleluia! Alleluia!\nGlorious in his faithfulness!\n\nFather-like he tends and spares us;\nWell our feeble frame he knows;\nIn his hands he gently bears us,\nRescues us from all our foes.\nAlleluia! Alleluia!\nWidely as his mercy flows!\n\nAngels, help us to adore him;\nYe behold him face to face;\nSun and moon, bow down before him,\nDwellers all in time and space.\nAlleluia! Alleluia!\nPraise with us the God of grace!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Praise, my soul, the King of heaven;\nTo his feet thy tribute bring.\nRansomed, healed, restored, forgiven,\nWho like me his praise should sing?\nAlleluia! Alleluia!\nPraise the everlasting King!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Praise him for his grace and favour\nTo our fathers in distress;\nPraise him still the same for ever,\nSlow to chide, and swift to bless.\nAlleluia! Alleluia!\nGlorious in his faithfulness!"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Father-like he tends and spares us;\nWell our feeble frame he knows;\nIn his hands he gently bears us,\nRescues us from all our foes.\nAlleluia! Alleluia!\nWidely as his mercy flows!"
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Angels, help us to adore him;\nYe behold him face to face;\nSun and moon, bow down before him,\nDwellers all in time and space.\nAlleluia! Alleluia!\nPraise with us the God of grace!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "uk-11",
+    "number": "",
+    "title": "Guide me, O thou great Jehovah",
+    "author": "William Williams; historical English translation",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Guide me, O thou great Jehovah,\nPilgrim through this barren land;\nI am weak, but thou art mighty;\nHold me with thy powerful hand.\nBread of heaven, bread of heaven,\nFeed me till I want no more,\nFeed me till I want no more.\n\nOpen now the crystal fountain,\nWhence the healing stream doth flow;\nLet the fiery, cloudy pillar\nLead me all my journey through.\nStrong Deliverer, strong Deliverer,\nBe thou still my strength and shield,\nBe thou still my strength and shield.\n\nWhen I tread the verge of Jordan,\nBid my anxious fears subside;\nDeath of death, and hell's destruction,\nLand me safe on Canaan's side.\nSongs of praises, songs of praises,\nI will ever give to thee,\nI will ever give to thee.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Guide me, O thou great Jehovah,\nPilgrim through this barren land;\nI am weak, but thou art mighty;\nHold me with thy powerful hand.\nBread of heaven, bread of heaven,\nFeed me till I want no more,\nFeed me till I want no more."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Open now the crystal fountain,\nWhence the healing stream doth flow;\nLet the fiery, cloudy pillar\nLead me all my journey through.\nStrong Deliverer, strong Deliverer,\nBe thou still my strength and shield,\nBe thou still my strength and shield."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "When I tread the verge of Jordan,\nBid my anxious fears subside;\nDeath of death, and hell's destruction,\nLand me safe on Canaan's side.\nSongs of praises, songs of praises,\nI will ever give to thee,\nI will ever give to thee."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "uk-12",
+    "number": "StF 328",
+    "title": "Jesus shall reign where’er the sun",
+    "author": "Isaac Watts (1674–1748)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Jesus shall reign where'er the sun\nDoes his successive journeys run;\nHis kingdom stretch from shore to shore,\nTill moons shall wax and wane no more.\n\nPeople and realms of every tongue\nDwell on his love with sweetest song;\nAnd infant voices shall proclaim\nTheir early blessings on his name.\n\nBlessings abound where'er he reigns;\nThe prisoner leaps to lose his chains;\nThe weary find eternal rest,\nAnd all the sons of want are blessed.\n\nLet every creature rise and bring\nPeculiar honours to our King;\nAngels descend with songs again,\nAnd earth repeat the loud Amen.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Jesus shall reign where'er the sun\nDoes his successive journeys run;\nHis kingdom stretch from shore to shore,\nTill moons shall wax and wane no more."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "People and realms of every tongue\nDwell on his love with sweetest song;\nAnd infant voices shall proclaim\nTheir early blessings on his name."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Blessings abound where'er he reigns;\nThe prisoner leaps to lose his chains;\nThe weary find eternal rest,\nAnd all the sons of want are blessed."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Let every creature rise and bring\nPeculiar honours to our King;\nAngels descend with songs again,\nAnd earth repeat the loud Amen."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "uk-13",
+    "number": "",
+    "title": "Rock of ages",
+    "author": "Augustus Toplady (1740–1778)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Rock of ages, cleft for me,\nLet me hide myself in thee;\nLet the water and the blood,\nFrom thy riven side which flowed,\nBe of sin the double cure,\nCleanse me from its guilt and power.\n\nNot the labours of my hands\nCan fulfil thy law's demands;\nCould my zeal no respite know,\nCould my tears for ever flow,\nAll for sin could not atone;\nThou must save, and thou alone.\n\nNothing in my hand I bring,\nSimply to thy cross I cling;\nNaked, come to thee for dress;\nHelpless, look to thee for grace;\nFoul, I to the fountain fly;\nWash me, Saviour, or I die.\n\nWhile I draw this fleeting breath,\nWhen mine eyes shall close in death,\nWhen I soar through tracts unknown,\nSee thee on thy judgement throne,\nRock of ages, cleft for me,\nLet me hide myself in thee.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Rock of ages, cleft for me,\nLet me hide myself in thee;\nLet the water and the blood,\nFrom thy riven side which flowed,\nBe of sin the double cure,\nCleanse me from its guilt and power."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Not the labours of my hands\nCan fulfil thy law's demands;\nCould my zeal no respite know,\nCould my tears for ever flow,\nAll for sin could not atone;\nThou must save, and thou alone."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Nothing in my hand I bring,\nSimply to thy cross I cling;\nNaked, come to thee for dress;\nHelpless, look to thee for grace;\nFoul, I to the fountain fly;\nWash me, Saviour, or I die."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "While I draw this fleeting breath,\nWhen mine eyes shall close in death,\nWhen I soar through tracts unknown,\nSee thee on thy judgement throne,\nRock of ages, cleft for me,\nLet me hide myself in thee."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "uk-14",
+    "number": "",
+    "title": "All people that on earth do dwell",
+    "author": "William Kethe (d. 1594)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "All people that on earth do dwell,\nSing to the Lord with cheerful voice;\nHim serve with fear, his praise forth tell,\nCome ye before him and rejoice.\n\nThe Lord ye know is God indeed;\nWithout our aid he did us make;\nWe are his folk, he doth us feed,\nAnd for his sheep he doth us take.\n\nO enter then his gates with praise;\nApproach with joy his courts unto;\nPraise, laud, and bless his name always,\nFor it is seemly so to do.\n\nFor why? the Lord our God is good;\nHis mercy is for ever sure;\nHis truth at all times firmly stood,\nAnd shall from age to age endure.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "All people that on earth do dwell,\nSing to the Lord with cheerful voice;\nHim serve with fear, his praise forth tell,\nCome ye before him and rejoice."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "The Lord ye know is God indeed;\nWithout our aid he did us make;\nWe are his folk, he doth us feed,\nAnd for his sheep he doth us take."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "O enter then his gates with praise;\nApproach with joy his courts unto;\nPraise, laud, and bless his name always,\nFor it is seemly so to do."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "For why? the Lord our God is good;\nHis mercy is for ever sure;\nHis truth at all times firmly stood,\nAnd shall from age to age endure."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "uk-15",
+    "number": "",
+    "title": "Come, thou long-expected Jesus",
+    "author": "Charles Wesley (1707–1788)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Come, thou long-expected Jesus,\nBorn to set thy people free;\nFrom our fears and sins release us,\nLet us find our rest in thee.\nIsrael's strength and consolation,\nHope of all the earth thou art;\nDear desire of every nation,\nJoy of every longing heart.\n\nBorn thy people to deliver,\nBorn a child and yet a King,\nBorn to reign in us for ever,\nNow thy gracious kingdom bring.\nBy thine own eternal Spirit\nRule in all our hearts alone;\nBy thine all-sufficient merit\nRaise us to thy glorious throne.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Come, thou long-expected Jesus,\nBorn to set thy people free;\nFrom our fears and sins release us,\nLet us find our rest in thee.\nIsrael's strength and consolation,\nHope of all the earth thou art;\nDear desire of every nation,\nJoy of every longing heart."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Born thy people to deliver,\nBorn a child and yet a King,\nBorn to reign in us for ever,\nNow thy gracious kingdom bring.\nBy thine own eternal Spirit\nRule in all our hearts alone;\nBy thine all-sufficient merit\nRaise us to thy glorious throne."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "uk-16",
+    "number": "",
+    "title": "Thine be the glory",
+    "author": "Edmond Budry (1854–1932); Richard Hoyle (1875–1939)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Thine be the glory, risen, conquering Son,\nEndless is the victory thou o'er death hast won;\nAngels in bright raiment rolled the stone away,\nKept the folded grave-clothes where thy body lay.\nThine be the glory, risen, conquering Son,\nEndless is the victory thou o'er death hast won.\n\nLo, Jesus meets us, risen from the tomb;\nLovingly he greets us, scatters fear and gloom;\nLet the Church with gladness hymns of triumph sing,\nFor her Lord now liveth; death hath lost its sting.\nThine be the glory, risen, conquering Son,\nEndless is the victory thou o'er death hast won.\n\nNo more we doubt thee, glorious Prince of life;\nLife is nought without thee; aid us in our strife;\nMake us more than conquerors, through thy deathless love;\nBring us safe through Jordan to thy home above.\nThine be the glory, risen, conquering Son,\nEndless is the victory thou o'er death hast won.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Thine be the glory, risen, conquering Son,\nEndless is the victory thou o'er death hast won;\nAngels in bright raiment rolled the stone away,\nKept the folded grave-clothes where thy body lay.\nThine be the glory, risen, conquering Son,\nEndless is the victory thou o'er death hast won."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Lo, Jesus meets us, risen from the tomb;\nLovingly he greets us, scatters fear and gloom;\nLet the Church with gladness hymns of triumph sing,\nFor her Lord now liveth; death hath lost its sting.\nThine be the glory, risen, conquering Son,\nEndless is the victory thou o'er death hast won."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "No more we doubt thee, glorious Prince of life;\nLife is nought without thee; aid us in our strife;\nMake us more than conquerors, through thy deathless love;\nBring us safe through Jordan to thy home above.\nThine be the glory, risen, conquering Son,\nEndless is the victory thou o'er death hast won."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "uk-17",
+    "number": "",
+    "title": "Jesus, lover of my soul",
+    "author": "Charles Wesley (1707–1788)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Jesus, lover of my soul,\nLet me to thy bosom fly,\nWhile the nearer waters roll,\nWhile the tempest still is high;\nHide me, O my Saviour, hide,\nTill the storm of life is past;\nSafe into the haven guide,\nO receive my soul at last!\n\nOther refuge have I none,\nHangs my helpless soul on thee;\nLeave, ah! leave me not alone,\nStill support and comfort me.\nAll my trust on thee is stayed,\nAll my help from thee I bring;\nCover my defenceless head\nWith the shadow of thy wing.\n\nThou, O Christ, art all I want,\nMore than all in thee I find;\nRaise the fallen, cheer the faint,\nHeal the sick, and lead the blind.\nJust and holy is thy name,\nI am all unrighteousness;\nFalse and full of sin I am,\nThou art full of truth and grace.\n\nPlenteous grace with thee is found,\nGrace to cover all my sin;\nLet the healing streams abound,\nMake and keep me pure within.\nThou of life the fountain art,\nFreely let me take of thee;\nSpring thou up within my heart,\nRise to all eternity.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Jesus, lover of my soul,\nLet me to thy bosom fly,\nWhile the nearer waters roll,\nWhile the tempest still is high;\nHide me, O my Saviour, hide,\nTill the storm of life is past;\nSafe into the haven guide,\nO receive my soul at last!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Other refuge have I none,\nHangs my helpless soul on thee;\nLeave, ah! leave me not alone,\nStill support and comfort me.\nAll my trust on thee is stayed,\nAll my help from thee I bring;\nCover my defenceless head\nWith the shadow of thy wing."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Thou, O Christ, art all I want,\nMore than all in thee I find;\nRaise the fallen, cheer the faint,\nHeal the sick, and lead the blind.\nJust and holy is thy name,\nI am all unrighteousness;\nFalse and full of sin I am,\nThou art full of truth and grace."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Plenteous grace with thee is found,\nGrace to cover all my sin;\nLet the healing streams abound,\nMake and keep me pure within.\nThou of life the fountain art,\nFreely let me take of thee;\nSpring thou up within my heart,\nRise to all eternity."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "hist-f84b318c1fa36d1a",
+    "title": "Crown him with many crowns",
+    "author": "Matthew Bridges (1800–1894)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "Crown him with many crowns,\nThe Lamb upon his throne;\nHark! how the heavenly anthem drowns\nAll music but its own:\nAwake, my soul, and sing\nOf him who died for thee,\nAnd hail him as thy matchless King\nThrough all eternity.\n\nCrown him the Lord of love;\nBehold his hands and side,\nRich wounds, yet visible above,\nIn beauty glorified:\nNo angel in the sky\nCan fully bear that sight,\nBut downward bends his burning eye\nAt mysteries so bright.\n\nCrown him the Lord of peace,\nWhose power a sceptre sways\nFrom pole to pole, that wars may cease,\nAnd all be prayer and praise:\nHis reign shall know no end,\nAnd round his pierced feet\nFair flowers of paradise extend\nTheir fragrance ever sweet.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Crown him with many crowns,\nThe Lamb upon his throne;\nHark! how the heavenly anthem drowns\nAll music but its own:\nAwake, my soul, and sing\nOf him who died for thee,\nAnd hail him as thy matchless King\nThrough all eternity."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Crown him the Lord of love;\nBehold his hands and side,\nRich wounds, yet visible above,\nIn beauty glorified:\nNo angel in the sky\nCan fully bear that sight,\nBut downward bends his burning eye\nAt mysteries so bright."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Crown him the Lord of peace,\nWhose power a sceptre sways\nFrom pole to pole, that wars may cease,\nAnd all be prayer and praise:\nHis reign shall know no end,\nAnd round his pierced feet\nFair flowers of paradise extend\nTheir fragrance ever sweet."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "hist-2a9e7e592d84de88",
+    "title": "Lead, kindly light",
+    "author": "John Henry Newman (1801–1890)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "Lead, kindly Light, amid the encircling gloom,\nLead thou me on!\nThe night is dark, and I am far from home;\nLead thou me on!\nKeep thou my feet; I do not ask to see\nThe distant scene; one step enough for me.\n\nI was not ever thus, nor prayed that thou\nShouldst lead me on;\nI loved to choose and see my path; but now\nLead thou me on!\nI loved the garish day, and, spite of fears,\nPride ruled my will: remember not past years.\n\nSo long thy power hath blest me, sure it still\nWill lead me on,\nO'er moor and fen, o'er crag and torrent, till\nThe night is gone;\nAnd with the morn those angel faces smile\nWhich I have loved long since, and lost awhile.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Lead, kindly Light, amid the encircling gloom,\nLead thou me on!\nThe night is dark, and I am far from home;\nLead thou me on!\nKeep thou my feet; I do not ask to see\nThe distant scene; one step enough for me."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "I was not ever thus, nor prayed that thou\nShouldst lead me on;\nI loved to choose and see my path; but now\nLead thou me on!\nI loved the garish day, and, spite of fears,\nPride ruled my will: remember not past years."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "So long thy power hath blest me, sure it still\nWill lead me on,\nO'er moor and fen, o'er crag and torrent, till\nThe night is gone;\nAnd with the morn those angel faces smile\nWhich I have loved long since, and lost awhile."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "hist-4c6f7a53eeba3b16",
+    "title": "Nearer, my God, to thee",
+    "author": "Sarah Flower Adams (1805–1848)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "Nearer, my God, to thee,\nNearer to thee!\nE'en though it be a cross\nThat raiseth me,\nStill all my song would be,\nNearer, my God, to thee,\nNearer to thee!\n\nThough, like the wanderer,\nThe sun gone down,\nDarkness be over me,\nMy rest a stone;\nYet in my dreams I'd be\nNearer, my God, to thee,\nNearer to thee!\n\nThere let the way appear\nSteps unto heaven;\nAll that thou sendest me\nIn mercy given;\nAngels to beckon me\nNearer, my God, to thee,\nNearer to thee!\n\nThen, with my waking thoughts\nBright with thy praise,\nOut of my stony griefs\nBethel I'll raise;\nSo by my woes to be\nNearer, my God, to thee,\nNearer to thee!\n\nOr if on joyful wing\nCleaving the sky,\nSun, moon, and stars forgot,\nUpwards I fly,\nStill all my song shall be,\nNearer, my God, to thee,\nNearer to thee!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Nearer, my God, to thee,\nNearer to thee!\nE'en though it be a cross\nThat raiseth me,\nStill all my song would be,\nNearer, my God, to thee,\nNearer to thee!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Though, like the wanderer,\nThe sun gone down,\nDarkness be over me,\nMy rest a stone;\nYet in my dreams I'd be\nNearer, my God, to thee,\nNearer to thee!"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "There let the way appear\nSteps unto heaven;\nAll that thou sendest me\nIn mercy given;\nAngels to beckon me\nNearer, my God, to thee,\nNearer to thee!"
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Then, with my waking thoughts\nBright with thy praise,\nOut of my stony griefs\nBethel I'll raise;\nSo by my woes to be\nNearer, my God, to thee,\nNearer to thee!"
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "Or if on joyful wing\nCleaving the sky,\nSun, moon, and stars forgot,\nUpwards I fly,\nStill all my song shall be,\nNearer, my God, to thee,\nNearer to thee!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ]
+  },
+  {
+    "id": "hist-b429b1cc2c807570",
+    "title": "The Lord's my Shepherd",
+    "author": "Scottish Psalter (1650)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "The Lord's my Shepherd, I'll not want.\nHe makes me down to lie\nIn pastures green; he leadeth me\nThe quiet waters by.\n\nMy soul he doth restore again;\nAnd me to walk doth make\nWithin the paths of righteousness,\nE'en for his own name's sake.\n\nYea, though I walk in death's dark vale,\nYet will I fear none ill;\nFor thou art with me; and thy rod\nAnd staff me comfort still.\n\nMy table thou hast furnished\nIn presence of my foes;\nMy head thou dost with oil anoint,\nAnd my cup overflows.\n\nGoodness and mercy all my life\nShall surely follow me:\nAnd in God's house for evermore\nMy dwelling-place shall be.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "The Lord's my Shepherd, I'll not want.\nHe makes me down to lie\nIn pastures green; he leadeth me\nThe quiet waters by."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "My soul he doth restore again;\nAnd me to walk doth make\nWithin the paths of righteousness,\nE'en for his own name's sake."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Yea, though I walk in death's dark vale,\nYet will I fear none ill;\nFor thou art with me; and thy rod\nAnd staff me comfort still."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "My table thou hast furnished\nIn presence of my foes;\nMy head thou dost with oil anoint,\nAnd my cup overflows."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "Goodness and mercy all my life\nShall surely follow me:\nAnd in God's house for evermore\nMy dwelling-place shall be."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ]
+  },
+  {
+    "id": "hist-fa6ade86939cd8e8",
+    "title": "Dear Lord and Father of mankind",
+    "author": "John Greenleaf Whittier (1807–1892)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "Dear Lord and Father of mankind,\nForgive our foolish ways!\nReclothe us in our rightful mind,\nIn purer lives thy service find,\nIn deeper reverence, praise.\n\nIn simple trust like theirs who heard,\nBeside the Syrian sea,\nThe gracious calling of the Lord,\nLet us, like them, without a word\nRise up and follow thee.\n\nO Sabbath rest by Galilee!\nO calm of hills above,\nWhere Jesus knelt to share with thee\nThe silence of eternity,\nInterpreted by love!\n\nDrop thy still dews of quietness,\nTill all our strivings cease;\nTake from our souls the strain and stress,\nAnd let our ordered lives confess\nThe beauty of thy peace.\n\nBreathe through the heats of our desire\nThy coolness and thy balm;\nLet sense be dumb, let flesh retire;\nSpeak through the earthquake, wind, and fire,\nO still small voice of calm!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Dear Lord and Father of mankind,\nForgive our foolish ways!\nReclothe us in our rightful mind,\nIn purer lives thy service find,\nIn deeper reverence, praise."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "In simple trust like theirs who heard,\nBeside the Syrian sea,\nThe gracious calling of the Lord,\nLet us, like them, without a word\nRise up and follow thee."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "O Sabbath rest by Galilee!\nO calm of hills above,\nWhere Jesus knelt to share with thee\nThe silence of eternity,\nInterpreted by love!"
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Drop thy still dews of quietness,\nTill all our strivings cease;\nTake from our souls the strain and stress,\nAnd let our ordered lives confess\nThe beauty of thy peace."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "Breathe through the heats of our desire\nThy coolness and thy balm;\nLet sense be dumb, let flesh retire;\nSpeak through the earthquake, wind, and fire,\nO still small voice of calm!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ]
+  },
+  {
+    "id": "hist-d1a1685ba2332bf6",
+    "title": "Take my life and let it be",
+    "author": "Frances Ridley Havergal (1836–1879)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "Take my life, and let it be\nConsecrated, Lord, to thee;\nTake my moments and my days,\nLet them flow in ceaseless praise.\n\nTake my hands, and let them move\nAt the impulse of thy love;\nTake my feet, and let them be\nSwift and beautiful for thee.\n\nTake my voice, and let me sing\nAlways, only, for my King;\nTake my lips, and let them be\nFilled with messages from thee.\n\nTake my silver and my gold;\nNot a mite would I withhold;\nTake my intellect, and use\nEvery power as thou shalt choose.\n\nTake my will, and make it thine;\nIt shall be no longer mine;\nTake my heart, it is thine own;\nIt shall be thy royal throne.\n\nTake my love; my Lord, I pour\nAt thy feet its treasure-store;\nTake myself, and I will be\nEver, only, all for thee.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Take my life, and let it be\nConsecrated, Lord, to thee;\nTake my moments and my days,\nLet them flow in ceaseless praise."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Take my hands, and let them move\nAt the impulse of thy love;\nTake my feet, and let them be\nSwift and beautiful for thee."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Take my voice, and let me sing\nAlways, only, for my King;\nTake my lips, and let them be\nFilled with messages from thee."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Take my silver and my gold;\nNot a mite would I withhold;\nTake my intellect, and use\nEvery power as thou shalt choose."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "Take my will, and make it thine;\nIt shall be no longer mine;\nTake my heart, it is thine own;\nIt shall be thy royal throne."
+      },
+      {
+        "id": "v6",
+        "label": "Verse 6",
+        "text": "Take my love; my Lord, I pour\nAt thy feet its treasure-store;\nTake myself, and I will be\nEver, only, all for thee."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ]
+  },
+  {
+    "id": "hist-e2e7130d477f08cd",
+    "title": "Praise to the Lord, the Almighty",
+    "author": "Joachim Neander (1650–1680); Catherine Winkworth (1827–1878)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "Praise to the Lord, the Almighty, the King of creation!\nO my soul, praise him, for he is thy health and salvation!\nAll ye who hear,\nNow to his temple draw near;\nJoin me in glad adoration.\n\nPraise to the Lord, who o'er all things so wondrously reigneth,\nShelters thee under his wings, yea, so gently sustaineth!\nHast thou not seen\nHow thy desires e'er have been\nGranted in what he ordaineth?\n\nPraise to the Lord, who doth prosper thy work and defend thee;\nSurely his goodness and mercy here daily attend thee.\nPonder anew\nWhat the Almighty can do,\nIf with his love he befriend thee.\n\nPraise to the Lord! O let all that is in me adore him!\nAll that hath life and breath, come now with praises before him!\nLet the amen\nSound from his people again:\nGladly for aye we adore him.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Praise to the Lord, the Almighty, the King of creation!\nO my soul, praise him, for he is thy health and salvation!\nAll ye who hear,\nNow to his temple draw near;\nJoin me in glad adoration."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Praise to the Lord, who o'er all things so wondrously reigneth,\nShelters thee under his wings, yea, so gently sustaineth!\nHast thou not seen\nHow thy desires e'er have been\nGranted in what he ordaineth?"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Praise to the Lord, who doth prosper thy work and defend thee;\nSurely his goodness and mercy here daily attend thee.\nPonder anew\nWhat the Almighty can do,\nIf with his love he befriend thee."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Praise to the Lord! O let all that is in me adore him!\nAll that hath life and breath, come now with praises before him!\nLet the amen\nSound from his people again:\nGladly for aye we adore him."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "hist-c7685776bacaff56",
+    "title": "O come, all ye faithful",
+    "author": "John Francis Wade (1711–1786); Frederick Oakeley (1802–1880)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "O come, all ye faithful,\nJoyful and triumphant,\nO come ye, O come ye to Bethlehem;\nCome and behold him,\nBorn the King of angels:\nO come, let us adore him,\nO come, let us adore him,\nO come, let us adore him, Christ the Lord.\n\nGod of God,\nLight of Light,\nLo! he abhors not the Virgin's womb;\nVery God,\nBegotten, not created:\nO come, let us adore him,\nO come, let us adore him,\nO come, let us adore him, Christ the Lord.\n\nSing, choirs of angels,\nSing in exultation,\nSing, all ye citizens of heaven above;\nGlory to God\nIn the highest:\nO come, let us adore him,\nO come, let us adore him,\nO come, let us adore him, Christ the Lord.\n\nYea, Lord, we greet thee,\nBorn this happy morning,\nJesus, to thee be glory given;\nWord of the Father,\nNow in flesh appearing:\nO come, let us adore him,\nO come, let us adore him,\nO come, let us adore him, Christ the Lord.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "O come, all ye faithful,\nJoyful and triumphant,\nO come ye, O come ye to Bethlehem;\nCome and behold him,\nBorn the King of angels:\nO come, let us adore him,\nO come, let us adore him,\nO come, let us adore him, Christ the Lord."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "God of God,\nLight of Light,\nLo! he abhors not the Virgin's womb;\nVery God,\nBegotten, not created:\nO come, let us adore him,\nO come, let us adore him,\nO come, let us adore him, Christ the Lord."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Sing, choirs of angels,\nSing in exultation,\nSing, all ye citizens of heaven above;\nGlory to God\nIn the highest:\nO come, let us adore him,\nO come, let us adore him,\nO come, let us adore him, Christ the Lord."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Yea, Lord, we greet thee,\nBorn this happy morning,\nJesus, to thee be glory given;\nWord of the Father,\nNow in flesh appearing:\nO come, let us adore him,\nO come, let us adore him,\nO come, let us adore him, Christ the Lord."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "hist-8827770186a361fc",
+    "title": "Once in royal David's city",
+    "author": "Cecil Frances Alexander (1818–1895)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "Once in royal David's city\nStood a lowly cattle shed,\nWhere a mother laid her baby\nIn a manger for his bed:\nMary was that mother mild,\nJesus Christ her little child.\n\nHe came down to earth from heaven\nWho is God and Lord of all,\nAnd his shelter was a stable,\nAnd his cradle was a stall;\nWith the poor, and mean, and lowly,\nLived on earth our Saviour holy.\n\nAnd through all his wondrous childhood\nHe would honour and obey,\nLove and watch the lowly maiden,\nIn whose gentle arms he lay:\nChristian children all must be\nMild, obedient, good as he.\n\nFor he is our childhood's pattern;\nDay by day like us he grew;\nHe was little, weak, and helpless,\nTears and smiles like us he knew;\nAnd he feeleth for our sadness,\nAnd he shareth in our gladness.\n\nAnd our eyes at last shall see him,\nThrough his own redeeming love,\nFor that child so dear and gentle\nIs our Lord in heaven above;\nAnd he leads his children on\nTo the place where he is gone.\n\nNot in that poor lowly stable,\nWith the oxen standing by,\nWe shall see him; but in heaven,\nSet at God's right hand on high;\nWhen like stars his children crowned\nAll in white shall wait around.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Once in royal David's city\nStood a lowly cattle shed,\nWhere a mother laid her baby\nIn a manger for his bed:\nMary was that mother mild,\nJesus Christ her little child."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "He came down to earth from heaven\nWho is God and Lord of all,\nAnd his shelter was a stable,\nAnd his cradle was a stall;\nWith the poor, and mean, and lowly,\nLived on earth our Saviour holy."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "And through all his wondrous childhood\nHe would honour and obey,\nLove and watch the lowly maiden,\nIn whose gentle arms he lay:\nChristian children all must be\nMild, obedient, good as he."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "For he is our childhood's pattern;\nDay by day like us he grew;\nHe was little, weak, and helpless,\nTears and smiles like us he knew;\nAnd he feeleth for our sadness,\nAnd he shareth in our gladness."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "And our eyes at last shall see him,\nThrough his own redeeming love,\nFor that child so dear and gentle\nIs our Lord in heaven above;\nAnd he leads his children on\nTo the place where he is gone."
+      },
+      {
+        "id": "v6",
+        "label": "Verse 6",
+        "text": "Not in that poor lowly stable,\nWith the oxen standing by,\nWe shall see him; but in heaven,\nSet at God's right hand on high;\nWhen like stars his children crowned\nAll in white shall wait around."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ]
+  },
+  {
+    "id": "hist-f8572072bc40868d",
+    "title": "There is a green hill far away",
+    "author": "Cecil Frances Alexander (1818–1895)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "There is a green hill far away,\nWithout a city wall,\nWhere the dear Lord was crucified,\nWho died to save us all.\n\nWe may not know, we cannot tell,\nWhat pains he had to bear,\nBut we believe it was for us\nHe hung and suffered there.\n\nHe died that we might be forgiven,\nHe died to make us good,\nThat we might go at last to heaven,\nSaved by his precious blood.\n\nThere was no other good enough\nTo pay the price of sin;\nHe only could unlock the gate\nOf heaven, and let us in.\n\nO dearly, dearly has he loved,\nAnd we must love him too,\nAnd trust in his redeeming blood,\nAnd try his works to do.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "There is a green hill far away,\nWithout a city wall,\nWhere the dear Lord was crucified,\nWho died to save us all."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "We may not know, we cannot tell,\nWhat pains he had to bear,\nBut we believe it was for us\nHe hung and suffered there."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "He died that we might be forgiven,\nHe died to make us good,\nThat we might go at last to heaven,\nSaved by his precious blood."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "There was no other good enough\nTo pay the price of sin;\nHe only could unlock the gate\nOf heaven, and let us in."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "O dearly, dearly has he loved,\nAnd we must love him too,\nAnd trust in his redeeming blood,\nAnd try his works to do."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ]
+  },
+  {
+    "id": "hist-21242a413421cfb2",
+    "title": "Be still, my soul",
+    "author": "Katharina von Schlegel (1697–1768); Jane Borthwick (1813–1897)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "Be still, my soul: the Lord is on thy side;\nBear patiently the cross of grief or pain;\nLeave to thy God to order and provide;\nIn every change he faithful will remain.\nBe still, my soul: thy best, thy heavenly Friend\nThrough thorny ways leads to a joyful end.\n\nBe still, my soul: thy God doth undertake\nTo guide the future as he has the past.\nThy hope, thy confidence let nothing shake;\nAll now mysterious shall be bright at last.\nBe still, my soul: the waves and winds still know\nHis voice who ruled them while he dwelt below.\n\nBe still, my soul: the hour is hastening on\nWhen we shall be for ever with the Lord,\nWhen disappointment, grief, and fear are gone,\nSorrow forgot, love's purest joys restored.\nBe still, my soul: when change and tears are past,\nAll safe and blessed we shall meet at last.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Be still, my soul: the Lord is on thy side;\nBear patiently the cross of grief or pain;\nLeave to thy God to order and provide;\nIn every change he faithful will remain.\nBe still, my soul: thy best, thy heavenly Friend\nThrough thorny ways leads to a joyful end."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Be still, my soul: thy God doth undertake\nTo guide the future as he has the past.\nThy hope, thy confidence let nothing shake;\nAll now mysterious shall be bright at last.\nBe still, my soul: the waves and winds still know\nHis voice who ruled them while he dwelt below."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Be still, my soul: the hour is hastening on\nWhen we shall be for ever with the Lord,\nWhen disappointment, grief, and fear are gone,\nSorrow forgot, love's purest joys restored.\nBe still, my soul: when change and tears are past,\nAll safe and blessed we shall meet at last."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "hist-e4f513b14af977eb",
+    "title": "Ye servants of God",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical public-domain author/translator; manually transcribed selected traditional verses; verify wording and local hymnal before use",
+    "text": "Ye servants of God, your Master proclaim,\nAnd publish abroad his wonderful name;\nThe name all-victorious of Jesus extol;\nHis kingdom is glorious, and rules over all.\n\nGod ruleth on high, almighty to save;\nAnd still he is nigh, his presence we have;\nThe great congregation his triumph shall sing,\nAscribing salvation to Jesus our King.\n\nSalvation to God, who sits on the throne!\nLet all cry aloud, and honour the Son;\nThe praises of Jesus the angels proclaim,\nFall down on their faces, and worship the Lamb.\n\nThen let us adore, and give him his right,\nAll glory and power, all wisdom and might,\nAll honour and blessing, with angels above,\nAnd thanks never ceasing, and infinite love.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Ye servants of God, your Master proclaim,\nAnd publish abroad his wonderful name;\nThe name all-victorious of Jesus extol;\nHis kingdom is glorious, and rules over all."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "God ruleth on high, almighty to save;\nAnd still he is nigh, his presence we have;\nThe great congregation his triumph shall sing,\nAscribing salvation to Jesus our King."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Salvation to God, who sits on the throne!\nLet all cry aloud, and honour the Son;\nThe praises of Jesus the angels proclaim,\nFall down on their faces, and worship the Lamb."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Then let us adore, and give him his right,\nAll glory and power, all wisdom and might,\nAll honour and blessing, with angels above,\nAnd thanks never ceasing, and infinite love."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "pd-14eef35ad4b45094",
+    "title": "Silent night",
+    "author": "Joseph Mohr; English translation John Freeman Young (1820–1885)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Silent night, holy night!\nAll is calm, all is bright\nRound yon virgin mother and child.\nHoly infant so tender and mild,\nSleep in heavenly peace,\nSleep in heavenly peace.\n\nSilent night, holy night!\nShepherds quake at the sight;\nGlories stream from heaven afar,\nHeavenly hosts sing Alleluia!\nChrist the Saviour is born,\nChrist the Saviour is born.\n\nSilent night, holy night!\nSon of God, love's pure light\nRadiant beams from thy holy face,\nWith the dawn of redeeming grace,\nJesus, Lord, at thy birth,\nJesus, Lord, at thy birth.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Silent night, holy night!\nAll is calm, all is bright\nRound yon virgin mother and child.\nHoly infant so tender and mild,\nSleep in heavenly peace,\nSleep in heavenly peace."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Silent night, holy night!\nShepherds quake at the sight;\nGlories stream from heaven afar,\nHeavenly hosts sing Alleluia!\nChrist the Saviour is born,\nChrist the Saviour is born."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Silent night, holy night!\nSon of God, love's pure light\nRadiant beams from thy holy face,\nWith the dawn of redeeming grace,\nJesus, Lord, at thy birth,\nJesus, Lord, at thy birth."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "pd-b9d43017e6e83839",
+    "title": "While shepherds watched their flocks",
+    "author": "Nahum Tate (1652–1715)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "While shepherds watched their flocks by night,\nAll seated on the ground,\nThe angel of the Lord came down,\nAnd glory shone around.\n\nFear not, said he, for mighty dread\nHad seized their troubled mind;\nGlad tidings of great joy I bring\nTo you and all mankind.\n\nTo you, in David's town, this day\nIs born of David's line\nA Saviour, who is Christ the Lord;\nAnd this shall be the sign:\n\nThe heavenly babe you there shall find\nTo human view displayed,\nAll meanly wrapped in swathing bands,\nAnd in a manger laid.\n\nThus spake the seraph, and forthwith\nAppeared a shining throng\nOf angels praising God, who thus\nAddressed their joyful song:\n\nAll glory be to God on high,\nAnd to the earth be peace;\nGood will henceforth from heaven to men\nBegin and never cease.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "While shepherds watched their flocks by night,\nAll seated on the ground,\nThe angel of the Lord came down,\nAnd glory shone around."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Fear not, said he, for mighty dread\nHad seized their troubled mind;\nGlad tidings of great joy I bring\nTo you and all mankind."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "To you, in David's town, this day\nIs born of David's line\nA Saviour, who is Christ the Lord;\nAnd this shall be the sign:"
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "The heavenly babe you there shall find\nTo human view displayed,\nAll meanly wrapped in swathing bands,\nAnd in a manger laid."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "Thus spake the seraph, and forthwith\nAppeared a shining throng\nOf angels praising God, who thus\nAddressed their joyful song:"
+      },
+      {
+        "id": "v6",
+        "label": "Verse 6",
+        "text": "All glory be to God on high,\nAnd to the earth be peace;\nGood will henceforth from heaven to men\nBegin and never cease."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ]
+  },
+  {
+    "id": "pd-32be260902a6a4ec",
+    "title": "O little town of Bethlehem",
+    "author": "Phillips Brooks (1835–1893)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "O little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.\n\nFor Christ is born of Mary,\nAnd gathered all above,\nWhile mortals sleep, the angels keep\nTheir watch of wondering love.\nO morning stars, together\nProclaim the holy birth,\nAnd praises sing to God the King,\nAnd peace to men on earth!\n\nHow silently, how silently,\nThe wondrous gift is given!\nSo God imparts to human hearts\nThe blessings of his heaven.\nNo ear may hear his coming;\nBut in this world of sin,\nWhere meek souls will receive him, still\nThe dear Christ enters in.\n\nO holy Child of Bethlehem,\nDescend to us, we pray;\nCast out our sin, and enter in,\nBe born in us today.\nWe hear the Christmas angels\nThe great glad tidings tell;\nO come to us, abide with us,\nOur Lord Emmanuel!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "O little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "For Christ is born of Mary,\nAnd gathered all above,\nWhile mortals sleep, the angels keep\nTheir watch of wondering love.\nO morning stars, together\nProclaim the holy birth,\nAnd praises sing to God the King,\nAnd peace to men on earth!"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "How silently, how silently,\nThe wondrous gift is given!\nSo God imparts to human hearts\nThe blessings of his heaven.\nNo ear may hear his coming;\nBut in this world of sin,\nWhere meek souls will receive him, still\nThe dear Christ enters in."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "O holy Child of Bethlehem,\nDescend to us, we pray;\nCast out our sin, and enter in,\nBe born in us today.\nWe hear the Christmas angels\nThe great glad tidings tell;\nO come to us, abide with us,\nOur Lord Emmanuel!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "pd-7bf49fa9e14041de",
+    "title": "The first Nowell",
+    "author": "Traditional English carol",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "The first Nowell the angel did say\nWas to certain poor shepherds in fields as they lay;\nIn fields where they lay keeping their sheep,\nOn a cold winter's night that was so deep.\n\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.\n\nThey looked up and saw a star,\nShining in the east beyond them far;\nAnd to the earth it gave great light,\nAnd so it continued both day and night.\n\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.\n\nAnd by the light of that same star\nThree wise men came from country far;\nTo seek for a king was their intent,\nAnd to follow the star wherever it went.\n\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.\n\nThis star drew nigh to the north-west,\nO’er Bethlehem it took its rest;\nAnd there it did both stop and stay,\nRight over the place where Jesus lay.\n\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.\n\nThen entered in those wise men three,\nFull reverently upon their knee,\nAnd offered there in his presence\nTheir gold and myrrh and frankincense.\n\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.\n\nThen let us all with one accord\nSing praises to our heavenly Lord,\nThat hath made heaven and earth of nought,\nAnd with his blood mankind hath bought.\n\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.",
+    "completeness": "Six-verse traditional selection with refrain",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "The first Nowell the angel did say\nWas to certain poor shepherds in fields as they lay;\nIn fields where they lay keeping their sheep,\nOn a cold winter's night that was so deep."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "They looked up and saw a star,\nShining in the east beyond them far;\nAnd to the earth it gave great light,\nAnd so it continued both day and night."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "And by the light of that same star\nThree wise men came from country far;\nTo seek for a king was their intent,\nAnd to follow the star wherever it went."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "This star drew nigh to the north-west,\nO’er Bethlehem it took its rest;\nAnd there it did both stop and stay,\nRight over the place where Jesus lay."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "Then entered in those wise men three,\nFull reverently upon their knee,\nAnd offered there in his presence\nTheir gold and myrrh and frankincense."
+      },
+      {
+        "id": "v6",
+        "label": "Verse 6",
+        "text": "Then let us all with one accord\nSing praises to our heavenly Lord,\nThat hath made heaven and earth of nought,\nAnd with his blood mankind hath bought."
+      },
+      {
+        "id": "c",
+        "label": "Chorus",
+        "text": "Nowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "c",
+      "v2",
+      "c",
+      "v3",
+      "c",
+      "v4",
+      "c",
+      "v5",
+      "c",
+      "v6",
+      "c"
+    ]
+  },
+  {
+    "id": "pd-948d0ae52a3c53e6",
+    "title": "It came upon the midnight clear",
+    "author": "Edmund Hamilton Sears (1810–1876)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "It came upon the midnight clear,\nThat glorious song of old,\nFrom angels bending near the earth\nTo touch their harps of gold:\nPeace on the earth, good will to men,\nFrom heaven's all-gracious King!\nThe world in solemn stillness lay\nTo hear the angels sing.\n\nStill through the cloven skies they come,\nWith peaceful wings unfurled,\nAnd still their heavenly music floats\nO'er all the weary world;\nAbove its sad and lowly plains\nThey bend on hovering wing,\nAnd ever o'er its Babel sounds\nThe blessed angels sing.\n\nYet with the woes of sin and strife\nThe world has suffered long;\nBeneath the angel-strain have rolled\nTwo thousand years of wrong;\nAnd man, at war with man, hears not\nThe love-song which they bring:\nO hush the noise, ye men of strife,\nAnd hear the angels sing.\n\nAnd ye, beneath life's crushing load,\nWhose forms are bending low,\nWho toil along the climbing way\nWith painful steps and slow,\nLook now! for glad and golden hours\nCome swiftly on the wing:\nO rest beside the weary road,\nAnd hear the angels sing.\n\nFor lo! the days are hastening on,\nBy prophet bards foretold,\nWhen with the ever-circling years\nComes round the age of gold;\nWhen peace shall over all the earth\nIts ancient splendours fling,\nAnd the whole world send back the song\nWhich now the angels sing.",
+    "completeness": "Five-verse historical selection",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "It came upon the midnight clear,\nThat glorious song of old,\nFrom angels bending near the earth\nTo touch their harps of gold:\nPeace on the earth, good will to men,\nFrom heaven's all-gracious King!\nThe world in solemn stillness lay\nTo hear the angels sing."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Still through the cloven skies they come,\nWith peaceful wings unfurled,\nAnd still their heavenly music floats\nO'er all the weary world;\nAbove its sad and lowly plains\nThey bend on hovering wing,\nAnd ever o'er its Babel sounds\nThe blessed angels sing."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Yet with the woes of sin and strife\nThe world has suffered long;\nBeneath the angel-strain have rolled\nTwo thousand years of wrong;\nAnd man, at war with man, hears not\nThe love-song which they bring:\nO hush the noise, ye men of strife,\nAnd hear the angels sing."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "And ye, beneath life's crushing load,\nWhose forms are bending low,\nWho toil along the climbing way\nWith painful steps and slow,\nLook now! for glad and golden hours\nCome swiftly on the wing:\nO rest beside the weary road,\nAnd hear the angels sing."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "For lo! the days are hastening on,\nBy prophet bards foretold,\nWhen with the ever-circling years\nComes round the age of gold;\nWhen peace shall over all the earth\nIts ancient splendours fling,\nAnd the whole world send back the song\nWhich now the angels sing."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ],
+    "source": "Historical Sears text (1849); compare https://hymnary.org/text/it_came_upon_the_midnight_clear"
+  },
+  {
+    "id": "pd-b69e13b143015689",
+    "title": "Come, ye thankful people, come",
+    "author": "Henry Alford (1810–1871)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Come, ye thankful people, come,\nRaise the song of harvest home!\nAll is safely gathered in,\nEre the winter storms begin;\nGod our Maker doth provide\nFor our wants to be supplied;\nCome to God's own temple, come,\nRaise the song of harvest home!\n\nAll the world is God's own field,\nFruit unto his praise to yield;\nWheat and tares together sown\nUnto joy or sorrow grown;\nFirst the blade and then the ear,\nThen the full corn shall appear;\nLord of harvest, grant that we\nWholesome grain and pure may be.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Come, ye thankful people, come,\nRaise the song of harvest home!\nAll is safely gathered in,\nEre the winter storms begin;\nGod our Maker doth provide\nFor our wants to be supplied;\nCome to God's own temple, come,\nRaise the song of harvest home!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "All the world is God's own field,\nFruit unto his praise to yield;\nWheat and tares together sown\nUnto joy or sorrow grown;\nFirst the blade and then the ear,\nThen the full corn shall appear;\nLord of harvest, grant that we\nWholesome grain and pure may be."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "pd-42697d6ac2bb4a2a",
+    "title": "We plough the fields and scatter",
+    "author": "Matthias Claudius; Jane Montgomery Campbell (1817–1878)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "We plough the fields, and scatter\nThe good seed on the land,\nBut it is fed and watered\nBy God's almighty hand;\nHe sends the snow in winter,\nThe warmth to swell the grain,\nThe breezes and the sunshine,\nAnd soft refreshing rain.\nAll good gifts around us\nAre sent from heaven above;\nThen thank the Lord, O thank the Lord,\nFor all his love.\n\nHe only is the Maker\nOf all things near and far;\nHe paints the wayside flower,\nHe lights the evening star;\nThe winds and waves obey him,\nBy him the birds are fed;\nMuch more to us, his children,\nHe gives our daily bread.\nAll good gifts around us\nAre sent from heaven above;\nThen thank the Lord, O thank the Lord,\nFor all his love.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "We plough the fields, and scatter\nThe good seed on the land,\nBut it is fed and watered\nBy God's almighty hand;\nHe sends the snow in winter,\nThe warmth to swell the grain,\nThe breezes and the sunshine,\nAnd soft refreshing rain.\nAll good gifts around us\nAre sent from heaven above;\nThen thank the Lord, O thank the Lord,\nFor all his love."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "He only is the Maker\nOf all things near and far;\nHe paints the wayside flower,\nHe lights the evening star;\nThe winds and waves obey him,\nBy him the birds are fed;\nMuch more to us, his children,\nHe gives our daily bread.\nAll good gifts around us\nAre sent from heaven above;\nThen thank the Lord, O thank the Lord,\nFor all his love."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "pd-3fab2b3a2bc06487",
+    "title": "All things bright and beautiful",
+    "author": "Cecil Frances Alexander (1818–1895)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "All things bright and beautiful,\nAll creatures great and small,\nAll things wise and wonderful,\nThe Lord God made them all.\n\nEach little flower that opens,\nEach little bird that sings,\nHe made their glowing colours,\nHe made their tiny wings.\n\nThe purple-headed mountain,\nThe river running by,\nThe sunset and the morning\nThat brightens up the sky.\n\nThe cold wind in the winter,\nThe pleasant summer sun,\nThe ripe fruits in the garden,\nHe made them every one.\n\nHe gave us eyes to see them,\nAnd lips that we might tell\nHow great is God Almighty,\nWho has made all things well.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "All things bright and beautiful,\nAll creatures great and small,\nAll things wise and wonderful,\nThe Lord God made them all."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Each little flower that opens,\nEach little bird that sings,\nHe made their glowing colours,\nHe made their tiny wings."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "The purple-headed mountain,\nThe river running by,\nThe sunset and the morning\nThat brightens up the sky."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "The cold wind in the winter,\nThe pleasant summer sun,\nThe ripe fruits in the garden,\nHe made them every one."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "He gave us eyes to see them,\nAnd lips that we might tell\nHow great is God Almighty,\nWho has made all things well."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ]
+  },
+  {
+    "id": "pd-bc67d4be796f4312",
+    "title": "O God, our help in ages past",
+    "author": "Isaac Watts (1674–1748)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "O God, our help in ages past,\nOur hope for years to come,\nOur shelter from the stormy blast,\nAnd our eternal home.\n\nUnder the shadow of thy throne\nThy saints have dwelt secure;\nSufficient is thine arm alone,\nAnd our defence is sure.\n\nBefore the hills in order stood,\nOr earth received her frame,\nFrom everlasting thou art God,\nTo endless years the same.\n\nA thousand ages in thy sight\nAre like an evening gone;\nShort as the watch that ends the night\nBefore the rising sun.\n\nTime, like an ever-rolling stream,\nBears all its sons away;\nThey fly forgotten, as a dream\nDies at the opening day.\n\nO God, our help in ages past,\nOur hope for years to come,\nBe thou our guard while troubles last,\nAnd our eternal home.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "O God, our help in ages past,\nOur hope for years to come,\nOur shelter from the stormy blast,\nAnd our eternal home."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Under the shadow of thy throne\nThy saints have dwelt secure;\nSufficient is thine arm alone,\nAnd our defence is sure."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Before the hills in order stood,\nOr earth received her frame,\nFrom everlasting thou art God,\nTo endless years the same."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "A thousand ages in thy sight\nAre like an evening gone;\nShort as the watch that ends the night\nBefore the rising sun."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "Time, like an ever-rolling stream,\nBears all its sons away;\nThey fly forgotten, as a dream\nDies at the opening day."
+      },
+      {
+        "id": "v6",
+        "label": "Verse 6",
+        "text": "O God, our help in ages past,\nOur hope for years to come,\nBe thou our guard while troubles last,\nAnd our eternal home."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ]
+  },
+  {
+    "id": "pd-35f48026ef4c6235",
+    "title": "Eternal Father, strong to save",
+    "author": "William Whiting (1825–1878)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Eternal Father, strong to save,\nWhose arm hath bound the restless wave,\nWho bidd'st the mighty ocean deep\nIts own appointed limits keep;\nO hear us when we cry to thee\nFor those in peril on the sea.\n\nO Christ, whose voice the waters heard\nAnd hushed their raging at thy word,\nWho walkedst on the foaming deep,\nAnd calm amidst its rage didst sleep;\nO hear us when we cry to thee\nFor those in peril on the sea.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Eternal Father, strong to save,\nWhose arm hath bound the restless wave,\nWho bidd'st the mighty ocean deep\nIts own appointed limits keep;\nO hear us when we cry to thee\nFor those in peril on the sea."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "O Christ, whose voice the waters heard\nAnd hushed their raging at thy word,\nWho walkedst on the foaming deep,\nAnd calm amidst its rage didst sleep;\nO hear us when we cry to thee\nFor those in peril on the sea."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "pd-246f9b1de0618a30",
+    "title": "What a friend we have in Jesus",
+    "author": "Joseph Scriven (1819–1886)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "What a friend we have in Jesus,\nAll our sins and griefs to bear!\nWhat a privilege to carry\nEverything to God in prayer!\nO what peace we often forfeit,\nO what needless pain we bear,\nAll because we do not carry\nEverything to God in prayer!\n\nHave we trials and temptations?\nIs there trouble anywhere?\nWe should never be discouraged;\nTake it to the Lord in prayer.\nCan we find a friend so faithful,\nWho will all our sorrows share?\nJesus knows our every weakness;\nTake it to the Lord in prayer.\n\nAre we weak and heavy laden,\nCumbered with a load of care?\nPrecious Saviour, still our refuge,\nTake it to the Lord in prayer.\nDo thy friends despise, forsake thee?\nTake it to the Lord in prayer;\nIn his arms he'll take and shield thee,\nThou wilt find a solace there.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "What a friend we have in Jesus,\nAll our sins and griefs to bear!\nWhat a privilege to carry\nEverything to God in prayer!\nO what peace we often forfeit,\nO what needless pain we bear,\nAll because we do not carry\nEverything to God in prayer!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Have we trials and temptations?\nIs there trouble anywhere?\nWe should never be discouraged;\nTake it to the Lord in prayer.\nCan we find a friend so faithful,\nWho will all our sorrows share?\nJesus knows our every weakness;\nTake it to the Lord in prayer."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Are we weak and heavy laden,\nCumbered with a load of care?\nPrecious Saviour, still our refuge,\nTake it to the Lord in prayer.\nDo thy friends despise, forsake thee?\nTake it to the Lord in prayer;\nIn his arms he'll take and shield thee,\nThou wilt find a solace there."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "pd-972e7ed2b297cf86",
+    "title": "Just as I am",
+    "author": "Charlotte Elliott (1789–1871)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Just as I am, without one plea,\nBut that thy blood was shed for me,\nAnd that thou bidd'st me come to thee,\nO Lamb of God, I come.\n\nJust as I am, and waiting not\nTo rid my soul of one dark blot,\nTo thee whose blood can cleanse each spot,\nO Lamb of God, I come.\n\nJust as I am, though tossed about\nWith many a conflict, many a doubt,\nFightings and fears within, without,\nO Lamb of God, I come.\n\nJust as I am, thou wilt receive,\nWilt welcome, pardon, cleanse, relieve;\nBecause thy promise I believe,\nO Lamb of God, I come.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Just as I am, without one plea,\nBut that thy blood was shed for me,\nAnd that thou bidd'st me come to thee,\nO Lamb of God, I come."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Just as I am, and waiting not\nTo rid my soul of one dark blot,\nTo thee whose blood can cleanse each spot,\nO Lamb of God, I come."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Just as I am, though tossed about\nWith many a conflict, many a doubt,\nFightings and fears within, without,\nO Lamb of God, I come."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Just as I am, thou wilt receive,\nWilt welcome, pardon, cleanse, relieve;\nBecause thy promise I believe,\nO Lamb of God, I come."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ]
+  },
+  {
+    "id": "pd-cec08452ef30c4f4",
+    "title": "The day of resurrection",
+    "author": "John of Damascus; John Mason Neale (1818–1866)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "The day of resurrection!\nEarth, tell it out abroad;\nThe Passover of gladness,\nThe Passover of God.\nFrom death to life eternal,\nFrom earth unto the sky,\nOur Christ hath brought us over,\nWith hymns of victory.\n\nOur hearts be pure from evil,\nThat we may see aright\nThe Lord in rays eternal\nOf resurrection light;\nAnd listening to his accents,\nMay hear, so calm and plain,\nHis own All hail, and hearing,\nMay raise the victor strain.\n\nNow let the heavens be joyful,\nLet earth her song begin,\nLet the round world keep triumph,\nAnd all that is therein;\nInvisible and visible,\nTheir notes let all things blend,\nFor Christ the Lord hath risen,\nOur joy that hath no end.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "The day of resurrection!\nEarth, tell it out abroad;\nThe Passover of gladness,\nThe Passover of God.\nFrom death to life eternal,\nFrom earth unto the sky,\nOur Christ hath brought us over,\nWith hymns of victory."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Our hearts be pure from evil,\nThat we may see aright\nThe Lord in rays eternal\nOf resurrection light;\nAnd listening to his accents,\nMay hear, so calm and plain,\nHis own All hail, and hearing,\nMay raise the victor strain."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Now let the heavens be joyful,\nLet earth her song begin,\nLet the round world keep triumph,\nAnd all that is therein;\nInvisible and visible,\nTheir notes let all things blend,\nFor Christ the Lord hath risen,\nOur joy that hath no end."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "pd-8a5a9244684d172c",
+    "title": "Hail the day that sees him rise",
+    "author": "Charles Wesley (1707–1788); traditional alleluias",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Hail the day that sees him rise, Alleluia!\nTo his throne above the skies, Alleluia!\nChrist, the Lamb for sinners given, Alleluia!\nEnters now the highest heaven, Alleluia!\n\nThere the glorious triumph waits, Alleluia!\nLift your heads, eternal gates, Alleluia!\nChrist hath conquered death and sin, Alleluia!\nTake the King of glory in, Alleluia!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Hail the day that sees him rise, Alleluia!\nTo his throne above the skies, Alleluia!\nChrist, the Lamb for sinners given, Alleluia!\nEnters now the highest heaven, Alleluia!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "There the glorious triumph waits, Alleluia!\nLift your heads, eternal gates, Alleluia!\nChrist hath conquered death and sin, Alleluia!\nTake the King of glory in, Alleluia!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "pd-2a1e4c200fb56375",
+    "title": "Come, Holy Ghost, our hearts inspire",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Come, Holy Ghost, our hearts inspire,\nLet us thine influence prove;\nSource of the old prophetic fire,\nFountain of life and love.\n\nCome, Holy Ghost, for moved by thee\nThe prophets wrote and spoke;\nUnlock the truth, thyself the key,\nUnseal the sacred book.\n\nExpand thy wings, celestial Dove,\nBrood o'er our nature's night;\nOn our disordered spirits move,\nAnd let there now be light.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Come, Holy Ghost, our hearts inspire,\nLet us thine influence prove;\nSource of the old prophetic fire,\nFountain of life and love."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Come, Holy Ghost, for moved by thee\nThe prophets wrote and spoke;\nUnlock the truth, thyself the key,\nUnseal the sacred book."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Expand thy wings, celestial Dove,\nBrood o'er our nature's night;\nOn our disordered spirits move,\nAnd let there now be light."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "pd-3758275c73038d9e",
+    "title": "Spirit of God, descend upon my heart",
+    "author": "George Croly (1780–1860)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Spirit of God, descend upon my heart;\nWean it from earth, through all its pulses move;\nStoop to my weakness, mighty as thou art,\nAnd make me love thee as I ought to love.\n\nTeach me to feel that thou art always nigh;\nTeach me the struggles of the soul to bear,\nTo check the rising doubt, the rebel sigh;\nTeach me the patience of unanswered prayer.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Spirit of God, descend upon my heart;\nWean it from earth, through all its pulses move;\nStoop to my weakness, mighty as thou art,\nAnd make me love thee as I ought to love."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Teach me to feel that thou art always nigh;\nTeach me the struggles of the soul to bear,\nTo check the rising doubt, the rebel sigh;\nTeach me the patience of unanswered prayer."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "pd-a6056e831ed095cd",
+    "title": "Break thou the bread of life",
+    "author": "Mary Artemisia Lathbury (1841–1913)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Break thou the bread of life,\nDear Lord, to me,\nAs thou didst break the loaves\nBeside the sea;\nBeyond the sacred page\nI seek thee, Lord;\nMy spirit pants for thee,\nO living Word.\n\nBless thou the truth, dear Lord,\nTo me, to me,\nAs thou didst bless the bread\nBy Galilee;\nThen shall all bondage cease,\nAll fetters fall;\nAnd I shall find my peace,\nMy all in all.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Break thou the bread of life,\nDear Lord, to me,\nAs thou didst break the loaves\nBeside the sea;\nBeyond the sacred page\nI seek thee, Lord;\nMy spirit pants for thee,\nO living Word."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Bless thou the truth, dear Lord,\nTo me, to me,\nAs thou didst bless the bread\nBy Galilee;\nThen shall all bondage cease,\nAll fetters fall;\nAnd I shall find my peace,\nMy all in all."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "pd-400f938fed8d288d",
+    "title": "For all the saints",
+    "author": "William Walsham How (1823–1897)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "For all the saints who from their labours rest,\nWho thee by faith before the world confessed,\nThy name, O Jesus, be for ever blessed.\nAlleluia! Alleluia!\n\nThou wast their rock, their fortress and their might;\nThou, Lord, their captain in the well-fought fight;\nThou, in the darkness drear, their one true light.\nAlleluia! Alleluia!\n\nO blest communion, fellowship divine!\nWe feebly struggle, they in glory shine;\nYet all are one in thee, for all are thine.\nAlleluia! Alleluia!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "For all the saints who from their labours rest,\nWho thee by faith before the world confessed,\nThy name, O Jesus, be for ever blessed.\nAlleluia! Alleluia!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Thou wast their rock, their fortress and their might;\nThou, Lord, their captain in the well-fought fight;\nThou, in the darkness drear, their one true light.\nAlleluia! Alleluia!"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "O blest communion, fellowship divine!\nWe feebly struggle, they in glory shine;\nYet all are one in thee, for all are thine.\nAlleluia! Alleluia!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "pd-8ed63efab1e2de5f",
+    "title": "O perfect love",
+    "author": "Dorothy Frances Gurney (1858–1932)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "O perfect Love, all human thought transcending,\nLowly we kneel in prayer before thy throne,\nThat theirs may be the love which knows no ending,\nWhom thou for evermore dost join in one.\n\nO perfect Life, be thou their full assurance\nOf tender charity and steadfast faith,\nOf patient hope and quiet, brave endurance,\nWith childlike trust that fears nor pain nor death.\n\nGrant them the joy which brightens earthly sorrow;\nGrant them the peace which calms all earthly strife,\nAnd to life's day the glorious unknown morrow\nThat dawns upon eternal love and life.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "O perfect Love, all human thought transcending,\nLowly we kneel in prayer before thy throne,\nThat theirs may be the love which knows no ending,\nWhom thou for evermore dost join in one."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "O perfect Life, be thou their full assurance\nOf tender charity and steadfast faith,\nOf patient hope and quiet, brave endurance,\nWith childlike trust that fears nor pain nor death."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Grant them the joy which brightens earthly sorrow;\nGrant them the peace which calms all earthly strife,\nAnd to life's day the glorious unknown morrow\nThat dawns upon eternal love and life."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "pd-46653afa8978dda2",
+    "title": "Now thank we all our God",
+    "author": "Martin Rinkart; Catherine Winkworth (1827–1878)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Now thank we all our God,\nWith heart and hands and voices,\nWho wondrous things hath done,\nIn whom his world rejoices;\nWho from our mother's arms\nHath blessed us on our way\nWith countless gifts of love,\nAnd still is ours today.\n\nO may this bounteous God\nThrough all our life be near us,\nWith ever joyful hearts\nAnd blessed peace to cheer us;\nAnd keep us in his grace,\nAnd guide us when perplexed,\nAnd free us from all ills\nIn this world and the next.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Now thank we all our God,\nWith heart and hands and voices,\nWho wondrous things hath done,\nIn whom his world rejoices;\nWho from our mother's arms\nHath blessed us on our way\nWith countless gifts of love,\nAnd still is ours today."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "O may this bounteous God\nThrough all our life be near us,\nWith ever joyful hearts\nAnd blessed peace to cheer us;\nAnd keep us in his grace,\nAnd guide us when perplexed,\nAnd free us from all ills\nIn this world and the next."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "pd-abd9a712081058d7",
+    "title": "Rejoice, the Lord is King",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Rejoice, the Lord is King!\nYour Lord and King adore;\nMortals, give thanks and sing,\nAnd triumph evermore.\nLift up your heart, lift up your voice;\nRejoice, again I say, rejoice!\n\nJesus the Saviour reigns,\nThe God of truth and love;\nWhen he had purged our stains,\nHe took his seat above.\nLift up your heart, lift up your voice;\nRejoice, again I say, rejoice!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Rejoice, the Lord is King!\nYour Lord and King adore;\nMortals, give thanks and sing,\nAnd triumph evermore.\nLift up your heart, lift up your voice;\nRejoice, again I say, rejoice!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Jesus the Saviour reigns,\nThe God of truth and love;\nWhen he had purged our stains,\nHe took his seat above.\nLift up your heart, lift up your voice;\nRejoice, again I say, rejoice!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "pd-7cb5105a8be195fd",
+    "title": "Soldiers of Christ, arise",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Soldiers of Christ, arise,\nAnd put your armour on,\nStrong in the strength which God supplies\nThrough his eternal Son.\n\nStrong in the Lord of hosts,\nAnd in his mighty power,\nWho in the strength of Jesus trusts\nIs more than conqueror.\n\nStand then in his great might,\nWith all his strength endued;\nBut take, to arm you for the fight,\nThe panoply of God.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Soldiers of Christ, arise,\nAnd put your armour on,\nStrong in the strength which God supplies\nThrough his eternal Son."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Strong in the Lord of hosts,\nAnd in his mighty power,\nWho in the strength of Jesus trusts\nIs more than conqueror."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Stand then in his great might,\nWith all his strength endued;\nBut take, to arm you for the fight,\nThe panoply of God."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "pd-0976e2c40f755787",
+    "title": "Forth in thy name, O Lord, I go",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical text / selected verses; independent starter transcription; exact UK hymnal wording not verified",
+    "text": "Forth in thy name, O Lord, I go,\nMy daily labour to pursue;\nThee, only thee, resolved to know,\nIn all I think or speak or do.\n\nThe task thy wisdom hath assigned\nO let me cheerfully fulfil;\nIn all my works thy presence find,\nAnd prove thy good and perfect will.\n\nThee may I set at my right hand,\nWhose eyes mine inmost substance see,\nAnd labour on at thy command,\nAnd offer all my works to thee.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Forth in thy name, O Lord, I go,\nMy daily labour to pursue;\nThee, only thee, resolved to know,\nIn all I think or speak or do."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "The task thy wisdom hath assigned\nO let me cheerfully fulfil;\nIn all my works thy presence find,\nAnd prove thy good and perfect will."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Thee may I set at my right hand,\nWhose eyes mine inmost substance see,\nAnd labour on at thy command,\nAnd offer all my works to thee."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "hist-404f26a15b686c1b",
+    "title": "O come, O come, Emmanuel",
+    "author": "John Mason Neale (1818–1866)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "O come, O come, Emmanuel,\nAnd ransom captive Israel,\nThat mourns in lonely exile here,\nUntil the Son of God appear.\nRejoice! Rejoice! Emmanuel\nShall come to thee, O Israel.\n\nO come, thou Dayspring, come and cheer\nOur spirits by thine advent here;\nDisperse the gloomy clouds of night,\nAnd death's dark shadows put to flight.\nRejoice! Rejoice! Emmanuel\nShall come to thee, O Israel.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "O come, O come, Emmanuel,\nAnd ransom captive Israel,\nThat mourns in lonely exile here,\nUntil the Son of God appear.\nRejoice! Rejoice! Emmanuel\nShall come to thee, O Israel."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "O come, thou Dayspring, come and cheer\nOur spirits by thine advent here;\nDisperse the gloomy clouds of night,\nAnd death's dark shadows put to flight.\nRejoice! Rejoice! Emmanuel\nShall come to thee, O Israel."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-5b011ca5ea842b0c",
+    "title": "On Jordan's bank the Baptist's cry",
+    "author": "John Chandler (1806–1876)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "On Jordan's bank the Baptist's cry\nAnnounces that the Lord is nigh;\nAwake and hearken, for he brings\nGlad tidings of the King of kings.\n\nThen cleansed be every breast from sin;\nMake straight the way for God within;\nAnd let us all our hearts prepare\nFor Christ to come and enter there.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "On Jordan's bank the Baptist's cry\nAnnounces that the Lord is nigh;\nAwake and hearken, for he brings\nGlad tidings of the King of kings."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Then cleansed be every breast from sin;\nMake straight the way for God within;\nAnd let us all our hearts prepare\nFor Christ to come and enter there."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-55023c2a19db39d0",
+    "title": "As with gladness men of old",
+    "author": "William Chatterton Dix (1837–1898)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "As with gladness men of old\nDid the guiding star behold;\nAs with joy they hailed its light,\nLeading onward, beaming bright;\nSo, most gracious Lord, may we\nEvermore be led to thee.\n\nAs with joyful steps they sped\nTo that lowly manger-bed,\nThere to bend the knee before\nHim whom heaven and earth adore;\nSo may we with willing feet\nEver seek thy mercy-seat.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "As with gladness men of old\nDid the guiding star behold;\nAs with joy they hailed its light,\nLeading onward, beaming bright;\nSo, most gracious Lord, may we\nEvermore be led to thee."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "As with joyful steps they sped\nTo that lowly manger-bed,\nThere to bend the knee before\nHim whom heaven and earth adore;\nSo may we with willing feet\nEver seek thy mercy-seat."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-8847bb78c2b5d85a",
+    "title": "Angels from the realms of glory",
+    "author": "James Montgomery (1771–1854)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Angels from the realms of glory,\nWing your flight o'er all the earth;\nYe who sang creation's story,\nNow proclaim Messiah's birth:\n\nCome and worship, come and worship,\nWorship Christ, the newborn King.\n\nShepherds, in the field abiding,\nWatching o'er your flocks by night,\nGod with man is now residing;\nYonder shines the infant light:\n\nCome and worship, come and worship,\nWorship Christ, the newborn King.\n\nSages, leave your contemplations,\nBrighter visions beam afar;\nSeek the great Desire of nations;\nYe have seen his natal star.\n\nCome and worship, come and worship,\nWorship Christ, the newborn King.\n\nSaints before the altar bending,\nWatching long in hope and fear,\nSuddenly the Lord, descending,\nIn his temple shall appear.\n\nCome and worship, come and worship,\nWorship Christ, the newborn King.",
+    "completeness": "Four-verse traditional selection with refrain",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Angels from the realms of glory,\nWing your flight o'er all the earth;\nYe who sang creation's story,\nNow proclaim Messiah's birth:"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Shepherds, in the field abiding,\nWatching o'er your flocks by night,\nGod with man is now residing;\nYonder shines the infant light:"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Sages, leave your contemplations,\nBrighter visions beam afar;\nSeek the great Desire of nations;\nYe have seen his natal star."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Saints before the altar bending,\nWatching long in hope and fear,\nSuddenly the Lord, descending,\nIn his temple shall appear."
+      },
+      {
+        "id": "c",
+        "label": "Chorus",
+        "text": "Come and worship, come and worship,\nWorship Christ, the newborn King."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "c",
+      "v2",
+      "c",
+      "v3",
+      "c",
+      "v4",
+      "c"
+    ],
+    "source": "Historical Montgomery text (1816/1825); compare https://hymnary.org/text/angels_from_the_realms_of_glory"
+  },
+  {
+    "id": "hist-7abe9e9637ccdcf6",
+    "title": "See amid the winter's snow",
+    "author": "Edward Caswall (1814–1878)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "See amid the winter's snow,\nBorn for us on earth below,\nSee the tender Lamb appears,\nPromised from eternal years.\n\nHail, thou ever-blessed morn!\nHail, redemption's happy dawn!\nSing through all Jerusalem,\nChrist is born in Bethlehem.\n\nLo, within a manger lies\nHe who built the starry skies;\nHe who, throned in height sublime,\nSits amid the cherubim.\n\nHail, thou ever-blessed morn!\nHail, redemption's happy dawn!\nSing through all Jerusalem,\nChrist is born in Bethlehem.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "See amid the winter's snow,\nBorn for us on earth below,\nSee the tender Lamb appears,\nPromised from eternal years."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Hail, thou ever-blessed morn!\nHail, redemption's happy dawn!\nSing through all Jerusalem,\nChrist is born in Bethlehem."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Lo, within a manger lies\nHe who built the starry skies;\nHe who, throned in height sublime,\nSits amid the cherubim."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-e843b23e7d60664d",
+    "title": "Good King Wenceslas",
+    "author": "John Mason Neale (1818–1866)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Good King Wenceslas looked out,\nOn the feast of Stephen,\nWhen the snow lay round about,\nDeep and crisp and even;\nBrightly shone the moon that night,\nThough the frost was cruel,\nWhen a poor man came in sight,\nGathering winter fuel.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Good King Wenceslas looked out,\nOn the feast of Stephen,\nWhen the snow lay round about,\nDeep and crisp and even;\nBrightly shone the moon that night,\nThough the frost was cruel,\nWhen a poor man came in sight,\nGathering winter fuel."
+      }
+    ],
+    "sequence": [
+      "v1"
+    ]
+  },
+  {
+    "id": "hist-347a06f3de97626f",
+    "title": "O sacred head, sore wounded",
+    "author": "James Waddel Alexander (1804–1859)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "O sacred head, sore wounded,\nWith grief and shame weighed down,\nNow scornfully surrounded\nWith thorns, thine only crown;\nO sacred head, what glory,\nWhat bliss till now was thine!\nYet, though despised and gory,\nI joy to call thee mine.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "O sacred head, sore wounded,\nWith grief and shame weighed down,\nNow scornfully surrounded\nWith thorns, thine only crown;\nO sacred head, what glory,\nWhat bliss till now was thine!\nYet, though despised and gory,\nI joy to call thee mine."
+      }
+    ],
+    "sequence": [
+      "v1"
+    ]
+  },
+  {
+    "id": "hist-09ca9c5c4d74efc3",
+    "title": "Forty days and forty nights",
+    "author": "George Hunt Smyttan (1822–1870)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Forty days and forty nights\nThou wast fasting in the wild;\nForty days and forty nights\nTempted, and yet undefiled.\n\nSunbeams scorching all the day;\nChilly dew-drops nightly shed;\nProwling beasts about thy way;\nStones thy pillow, earth thy bed.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Forty days and forty nights\nThou wast fasting in the wild;\nForty days and forty nights\nTempted, and yet undefiled."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Sunbeams scorching all the day;\nChilly dew-drops nightly shed;\nProwling beasts about thy way;\nStones thy pillow, earth thy bed."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-d38946751208f8c6",
+    "title": "Jesus lives! thy terrors now",
+    "author": "Frances Elizabeth Cox (1812–1897)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Jesus lives! thy terrors now\nCan, O death, no more appal us;\nJesus lives! by this we know\nThou, O grave, canst not enthral us.\nAlleluia!\n\nJesus lives! henceforth is death\nBut the gate of life immortal;\nThis shall calm our trembling breath,\nWhen we pass its gloomy portal.\nAlleluia!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Jesus lives! thy terrors now\nCan, O death, no more appal us;\nJesus lives! by this we know\nThou, O grave, canst not enthral us.\nAlleluia!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Jesus lives! henceforth is death\nBut the gate of life immortal;\nThis shall calm our trembling breath,\nWhen we pass its gloomy portal.\nAlleluia!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-1bfc932543ae3951",
+    "title": "The strife is o'er",
+    "author": "Francis Pott (1832–1909)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "The strife is o'er, the battle done;\nNow is the Victor's triumph won;\nO let the song of praise be sung:\nAlleluia!\n\nDeath's mightiest powers have done their worst,\nAnd Jesus hath his foes dispersed;\nLet shouts of praise and joy outburst:\nAlleluia!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "The strife is o'er, the battle done;\nNow is the Victor's triumph won;\nO let the song of praise be sung:\nAlleluia!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Death's mightiest powers have done their worst,\nAnd Jesus hath his foes dispersed;\nLet shouts of praise and joy outburst:\nAlleluia!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-20a9d5db5ac2d42d",
+    "title": "Come down, O Love divine",
+    "author": "Richard Frederick Littledale (1833–1890)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Come down, O Love divine,\nSeek thou this soul of mine,\nAnd visit it with thine own ardour glowing;\nO Comforter, draw near,\nWithin my heart appear,\nAnd kindle it, thy holy flame bestowing.\n\nO let it freely burn,\nTill earthly passions turn\nTo dust and ashes in its heat consuming;\nAnd let thy glorious light\nShine ever on my sight,\nAnd clothe me round, the while my path illuming.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Come down, O Love divine,\nSeek thou this soul of mine,\nAnd visit it with thine own ardour glowing;\nO Comforter, draw near,\nWithin my heart appear,\nAnd kindle it, thy holy flame bestowing."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "O let it freely burn,\nTill earthly passions turn\nTo dust and ashes in its heat consuming;\nAnd let thy glorious light\nShine ever on my sight,\nAnd clothe me round, the while my path illuming."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-32069437a2b96938",
+    "title": "Spirit divine, attend our prayers",
+    "author": "Andrew Reed (1787–1862)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Spirit divine, attend our prayers,\nAnd make this house thy home;\nDescend with all thy gracious powers;\nO come, great Spirit, come!\n\nCome as the light: to us reveal\nOur emptiness and woe;\nAnd lead us in those paths of life\nWhere all the righteous go.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Spirit divine, attend our prayers,\nAnd make this house thy home;\nDescend with all thy gracious powers;\nO come, great Spirit, come!"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Come as the light: to us reveal\nOur emptiness and woe;\nAnd lead us in those paths of life\nWhere all the righteous go."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-dccfcd3b90588108",
+    "title": "Bread of heaven, on thee we feed",
+    "author": "Josiah Conder (1789–1855)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Bread of heaven, on thee we feed,\nFor thy flesh is meat indeed;\nEver may our souls be fed\nWith this true and living bread;\nDay by day with strength supplied\nThrough the life of him who died.\n\nVine of heaven, thy blood supplies\nThis blest cup of sacrifice;\nLord, thy wounds our healing give,\nTo thy cross we look and live:\nJesus, may we ever be\nGrafted, rooted, built in thee.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Bread of heaven, on thee we feed,\nFor thy flesh is meat indeed;\nEver may our souls be fed\nWith this true and living bread;\nDay by day with strength supplied\nThrough the life of him who died."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Vine of heaven, thy blood supplies\nThis blest cup of sacrifice;\nLord, thy wounds our healing give,\nTo thy cross we look and live:\nJesus, may we ever be\nGrafted, rooted, built in thee."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-674fd39f1c3c85bf",
+    "title": "Here, O my Lord, I see thee face to face",
+    "author": "Horatius Bonar (1808–1889)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Here, O my Lord, I see thee face to face;\nHere would I touch and handle things unseen;\nHere grasp with firmer hand the eternal grace,\nAnd all my weariness upon thee lean.\n\nHere would I feed upon the bread of God,\nHere drink with thee the royal wine of heaven;\nHere would I lay aside each earthly load,\nHere taste afresh the calm of sin forgiven.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Here, O my Lord, I see thee face to face;\nHere would I touch and handle things unseen;\nHere grasp with firmer hand the eternal grace,\nAnd all my weariness upon thee lean."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Here would I feed upon the bread of God,\nHere drink with thee the royal wine of heaven;\nHere would I lay aside each earthly load,\nHere taste afresh the calm of sin forgiven."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-79cc24bef32f2c55",
+    "title": "Sweet hour of prayer",
+    "author": "William W. Walford (1772–1850)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Sweet hour of prayer! sweet hour of prayer!\nThat calls me from a world of care,\nAnd bids me at my Father's throne\nMake all my wants and wishes known.\nIn seasons of distress and grief,\nMy soul has often found relief,\nAnd oft escaped the tempter's snare\nBy thy return, sweet hour of prayer!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Sweet hour of prayer! sweet hour of prayer!\nThat calls me from a world of care,\nAnd bids me at my Father's throne\nMake all my wants and wishes known.\nIn seasons of distress and grief,\nMy soul has often found relief,\nAnd oft escaped the tempter's snare\nBy thy return, sweet hour of prayer!"
+      }
+    ],
+    "sequence": [
+      "v1"
+    ]
+  },
+  {
+    "id": "hist-d5d30b0a4957d52b",
+    "title": "Lord of all power and might",
+    "author": "John Samuel Bewley Monsell (1811–1875)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Lord of all power and might,\nFather of love and light,\nSpeed on thy word:\nO let the gospel sound\nAll the wide world around,\nWherever man is found,\nGod is the Lord.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Lord of all power and might,\nFather of love and light,\nSpeed on thy word:\nO let the gospel sound\nAll the wide world around,\nWherever man is found,\nGod is the Lord."
+      }
+    ],
+    "sequence": [
+      "v1"
+    ]
+  },
+  {
+    "id": "hist-60900be9007366c7",
+    "title": "Fight the good fight",
+    "author": "John Samuel Bewley Monsell (1811–1875)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Fight the good fight with all thy might,\nChrist is thy strength, and Christ thy right;\nLay hold on life, and it shall be\nThy joy and crown eternally.\n\nRun the straight race through God's good grace,\nLift up thine eyes, and seek his face;\nLife with its way before us lies,\nChrist is the path, and Christ the prize.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Fight the good fight with all thy might,\nChrist is thy strength, and Christ thy right;\nLay hold on life, and it shall be\nThy joy and crown eternally."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Run the straight race through God's good grace,\nLift up thine eyes, and seek his face;\nLife with its way before us lies,\nChrist is the path, and Christ the prize."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-0346fb18f9e31d0f",
+    "title": "O worship the King",
+    "author": "Robert Grant (1779–1838)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "O worship the King, all glorious above,\nO gratefully sing his power and his love;\nOur shield and defender, the Ancient of Days,\nPavilioned in splendour, and girded with praise.\n\nO tell of his might, O sing of his grace,\nWhose robe is the light, whose canopy space,\nHis chariots of wrath the deep thunderclouds form,\nAnd dark is his path on the wings of the storm.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "O worship the King, all glorious above,\nO gratefully sing his power and his love;\nOur shield and defender, the Ancient of Days,\nPavilioned in splendour, and girded with praise."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "O tell of his might, O sing of his grace,\nWhose robe is the light, whose canopy space,\nHis chariots of wrath the deep thunderclouds form,\nAnd dark is his path on the wings of the storm."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-3779f5cee43f305d",
+    "title": "Immortal, invisible, God only wise",
+    "author": "Walter Chalmers Smith (1824–1908)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Immortal, invisible, God only wise,\nIn light inaccessible hid from our eyes,\nMost blessed, most glorious, the Ancient of Days,\nAlmighty, victorious, thy great name we praise.\n\nUnresting, unhasting, and silent as light,\nNor wanting, nor wasting, thou rulest in might;\nThy justice like mountains high soaring above\nThy clouds which are fountains of goodness and love.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Immortal, invisible, God only wise,\nIn light inaccessible hid from our eyes,\nMost blessed, most glorious, the Ancient of Days,\nAlmighty, victorious, thy great name we praise."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Unresting, unhasting, and silent as light,\nNor wanting, nor wasting, thou rulest in might;\nThy justice like mountains high soaring above\nThy clouds which are fountains of goodness and love."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-2b8d7d61c8487937",
+    "title": "Stand up, stand up for Jesus",
+    "author": "George Duffield Jr (1818–1888)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Stand up, stand up for Jesus,\nYe soldiers of the cross;\nLift high his royal banner,\nIt must not suffer loss.\nFrom victory unto victory\nHis army shall he lead,\nTill every foe is vanquished,\nAnd Christ is Lord indeed.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Stand up, stand up for Jesus,\nYe soldiers of the cross;\nLift high his royal banner,\nIt must not suffer loss.\nFrom victory unto victory\nHis army shall he lead,\nTill every foe is vanquished,\nAnd Christ is Lord indeed."
+      }
+    ],
+    "sequence": [
+      "v1"
+    ]
+  },
+  {
+    "id": "hist-bffe2d004de445ba",
+    "title": "Blessed assurance",
+    "author": "Fanny Crosby (1820–1915)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Blessed assurance, Jesus is mine!\nO what a foretaste of glory divine!\nHeir of salvation, purchase of God,\nBorn of his Spirit, washed in his blood.\n\nThis is my story, this is my song,\nPraising my Saviour all the day long;\nThis is my story, this is my song,\nPraising my Saviour all the day long.\n\nPerfect submission, perfect delight,\nVisions of rapture now burst on my sight;\nAngels descending bring from above\nEchoes of mercy, whispers of love.\n\nThis is my story, this is my song,\nPraising my Saviour all the day long;\nThis is my story, this is my song,\nPraising my Saviour all the day long.\n\nPerfect submission, all is at rest,\nI in my Saviour am happy and blest,\nWatching and waiting, looking above,\nFilled with his goodness, lost in his love.\n\nThis is my story, this is my song,\nPraising my Saviour all the day long;\nThis is my story, this is my song,\nPraising my Saviour all the day long.",
+    "completeness": "Three-verse historical version with chorus",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Blessed assurance, Jesus is mine!\nO what a foretaste of glory divine!\nHeir of salvation, purchase of God,\nBorn of his Spirit, washed in his blood."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Perfect submission, perfect delight,\nVisions of rapture now burst on my sight;\nAngels descending bring from above\nEchoes of mercy, whispers of love."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Perfect submission, all is at rest,\nI in my Saviour am happy and blest,\nWatching and waiting, looking above,\nFilled with his goodness, lost in his love."
+      },
+      {
+        "id": "c",
+        "label": "Chorus",
+        "text": "This is my story, this is my song,\nPraising my Saviour all the day long;\nThis is my story, this is my song,\nPraising my Saviour all the day long."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "c",
+      "v2",
+      "c",
+      "v3",
+      "c"
+    ],
+    "source": "https://hymnary.org/text/blessed_assurance_jesus_is_mine"
+  },
+  {
+    "id": "hist-2caf033e9ba32c4c",
+    "title": "To God be the glory",
+    "author": "Fanny Crosby (1820–1915)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "To God be the glory, great things he hath done;\nSo loved he the world that he gave us his Son,\nWho yielded his life an atonement for sin,\nAnd opened the life-gate that all may go in.\n\nPraise the Lord, praise the Lord,\nLet the earth hear his voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, through Jesus the Son,\nAnd give him the glory, great things he hath done.\n\nO perfect redemption, the purchase of blood,\nTo every believer the promise of God;\nThe vilest offender who truly believes,\nThat moment from Jesus a pardon receives.\n\nPraise the Lord, praise the Lord,\nLet the earth hear his voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, through Jesus the Son,\nAnd give him the glory, great things he hath done.\n\nGreat things he hath taught us, great things he hath done,\nAnd great our rejoicing through Jesus the Son;\nBut purer, and higher, and greater will be\nOur wonder, our transport, when Jesus we see.\n\nPraise the Lord, praise the Lord,\nLet the earth hear his voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, through Jesus the Son,\nAnd give him the glory, great things he hath done.",
+    "completeness": "Three-verse historical version with chorus",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "To God be the glory, great things he hath done;\nSo loved he the world that he gave us his Son,\nWho yielded his life an atonement for sin,\nAnd opened the life-gate that all may go in."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "O perfect redemption, the purchase of blood,\nTo every believer the promise of God;\nThe vilest offender who truly believes,\nThat moment from Jesus a pardon receives."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Great things he hath taught us, great things he hath done,\nAnd great our rejoicing through Jesus the Son;\nBut purer, and higher, and greater will be\nOur wonder, our transport, when Jesus we see."
+      },
+      {
+        "id": "c",
+        "label": "Chorus",
+        "text": "Praise the Lord, praise the Lord,\nLet the earth hear his voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, through Jesus the Son,\nAnd give him the glory, great things he hath done."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "c",
+      "v2",
+      "c",
+      "v3",
+      "c"
+    ],
+    "source": "https://hymnary.org/text/to_god_be_the_glory_great_things_he_hath"
+  },
+  {
+    "id": "hist-f8eae85de77d2a24",
+    "title": "I heard the voice of Jesus say",
+    "author": "Horatius Bonar (1808–1889)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "I heard the voice of Jesus say,\nCome unto me and rest;\nLay down, thou weary one, lay down\nThy head upon my breast.\nI came to Jesus as I was,\nWeary and worn and sad;\nI found in him a resting-place,\nAnd he has made me glad.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "I heard the voice of Jesus say,\nCome unto me and rest;\nLay down, thou weary one, lay down\nThy head upon my breast.\nI came to Jesus as I was,\nWeary and worn and sad;\nI found in him a resting-place,\nAnd he has made me glad."
+      }
+    ],
+    "sequence": [
+      "v1"
+    ]
+  },
+  {
+    "id": "hist-3f836571540977ad",
+    "title": "The Church's one foundation",
+    "author": "Samuel John Stone (1839–1900)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "The Church's one foundation\nIs Jesus Christ her Lord;\nShe is his new creation\nBy water and the word;\nFrom heaven he came and sought her\nTo be his holy bride;\nWith his own blood he bought her,\nAnd for her life he died.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "The Church's one foundation\nIs Jesus Christ her Lord;\nShe is his new creation\nBy water and the word;\nFrom heaven he came and sought her\nTo be his holy bride;\nWith his own blood he bought her,\nAnd for her life he died."
+      }
+    ],
+    "sequence": [
+      "v1"
+    ]
+  },
+  {
+    "id": "hist-1bf95191449af5b8",
+    "title": "Glorious things of thee are spoken",
+    "author": "John Newton (1725–1807)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Glorious things of thee are spoken,\nZion, city of our God;\nHe, whose word cannot be broken,\nFormed thee for his own abode:\nOn the Rock of Ages founded,\nWhat can shake thy sure repose?\nWith salvation's walls surrounded,\nThou may'st smile at all thy foes.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Glorious things of thee are spoken,\nZion, city of our God;\nHe, whose word cannot be broken,\nFormed thee for his own abode:\nOn the Rock of Ages founded,\nWhat can shake thy sure repose?\nWith salvation's walls surrounded,\nThou may'st smile at all thy foes."
+      }
+    ],
+    "sequence": [
+      "v1"
+    ]
+  },
+  {
+    "id": "hist-d97a62431249729d",
+    "title": "How sweet the name of Jesus sounds",
+    "author": "John Newton (1725–1807)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "How sweet the name of Jesus sounds\nIn a believer's ear!\nIt soothes his sorrows, heals his wounds,\nAnd drives away his fear.\n\nIt makes the wounded spirit whole,\nAnd calms the troubled breast;\n'Tis manna to the hungry soul,\nAnd to the weary rest.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "How sweet the name of Jesus sounds\nIn a believer's ear!\nIt soothes his sorrows, heals his wounds,\nAnd drives away his fear."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "It makes the wounded spirit whole,\nAnd calms the troubled breast;\n'Tis manna to the hungry soul,\nAnd to the weary rest."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-c6a2e98bcf790f97",
+    "title": "God moves in a mysterious way",
+    "author": "William Cowper (1731–1800)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "God moves in a mysterious way\nHis wonders to perform;\nHe plants his footsteps in the sea,\nAnd rides upon the storm.\n\nDeep in unfathomable mines\nOf never-failing skill,\nHe treasures up his bright designs,\nAnd works his sovereign will.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "God moves in a mysterious way\nHis wonders to perform;\nHe plants his footsteps in the sea,\nAnd rides upon the storm."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Deep in unfathomable mines\nOf never-failing skill,\nHe treasures up his bright designs,\nAnd works his sovereign will."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-a6452e30fddec6eb",
+    "title": "There is a fountain filled with blood",
+    "author": "William Cowper (1731–1800)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "There is a fountain filled with blood\nDrawn from Emmanuel's veins;\nAnd sinners plunged beneath that flood\nLose all their guilty stains.\n\nThe dying thief rejoiced to see\nThat fountain in his day;\nAnd there have I, as vile as he,\nWashed all my sins away.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "There is a fountain filled with blood\nDrawn from Emmanuel's veins;\nAnd sinners plunged beneath that flood\nLose all their guilty stains."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "The dying thief rejoiced to see\nThat fountain in his day;\nAnd there have I, as vile as he,\nWashed all my sins away."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-d7fda9aeda7a61a8",
+    "title": "Jesus, the very thought of thee",
+    "author": "Edward Caswall (1814–1878)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Jesus, the very thought of thee\nWith sweetness fills my breast;\nBut sweeter far thy face to see,\nAnd in thy presence rest.\n\nNor voice can sing, nor heart can frame,\nNor can the memory find\nA sweeter sound than Jesus' name,\nO Saviour of mankind!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Jesus, the very thought of thee\nWith sweetness fills my breast;\nBut sweeter far thy face to see,\nAnd in thy presence rest."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Nor voice can sing, nor heart can frame,\nNor can the memory find\nA sweeter sound than Jesus' name,\nO Saviour of mankind!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-55d63c403d44b192",
+    "title": "Come, let us join our cheerful songs",
+    "author": "Isaac Watts (1674–1748)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Come, let us join our cheerful songs\nWith angels round the throne;\nTen thousand thousand are their tongues,\nBut all their joys are one.\n\nWorthy the Lamb that died, they cry,\nTo be exalted thus;\nWorthy the Lamb, our lips reply,\nFor he was slain for us.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Come, let us join our cheerful songs\nWith angels round the throne;\nTen thousand thousand are their tongues,\nBut all their joys are one."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Worthy the Lamb that died, they cry,\nTo be exalted thus;\nWorthy the Lamb, our lips reply,\nFor he was slain for us."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-9a5ae84a3c3e8dd7",
+    "title": "Joy to the world",
+    "author": "Isaac Watts (1674–1748)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Joy to the world; the Lord is come;\nLet earth receive her King;\nLet every heart prepare him room,\nAnd heaven and nature sing.\n\nJoy to the earth, the Saviour reigns;\nLet men their songs employ;\nWhile fields and floods, rocks, hills and plains\nRepeat the sounding joy.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Joy to the world; the Lord is come;\nLet earth receive her King;\nLet every heart prepare him room,\nAnd heaven and nature sing."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Joy to the earth, the Saviour reigns;\nLet men their songs employ;\nWhile fields and floods, rocks, hills and plains\nRepeat the sounding joy."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-c21325643ec7a765",
+    "title": "Awake, my soul, and with the sun",
+    "author": "Thomas Ken (1637–1711)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Awake, my soul, and with the sun\nThy daily stage of duty run;\nShake off dull sloth, and joyful rise,\nTo pay thy morning sacrifice.\n\nRedeem thy misspent time that's past,\nLive this day as if 'twere thy last;\nImprove thy talent with due care;\nFor the great day thyself prepare.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Awake, my soul, and with the sun\nThy daily stage of duty run;\nShake off dull sloth, and joyful rise,\nTo pay thy morning sacrifice."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Redeem thy misspent time that's past,\nLive this day as if 'twere thy last;\nImprove thy talent with due care;\nFor the great day thyself prepare."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-734d1bd0b4490d29",
+    "title": "Glory to thee, my God, this night",
+    "author": "Thomas Ken (1637–1711)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Glory to thee, my God, this night,\nFor all the blessings of the light;\nKeep me, O keep me, King of kings,\nBeneath thine own almighty wings.\n\nForgive me, Lord, for thy dear Son,\nThe ill that I this day have done;\nThat with the world, myself, and thee,\nI, ere I sleep, at peace may be.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Glory to thee, my God, this night,\nFor all the blessings of the light;\nKeep me, O keep me, King of kings,\nBeneath thine own almighty wings."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Forgive me, Lord, for thy dear Son,\nThe ill that I this day have done;\nThat with the world, myself, and thee,\nI, ere I sleep, at peace may be."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-91f4e9e58b31d9ee",
+    "title": "Give me the wings of faith to rise",
+    "author": "Isaac Watts (1674–1748)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Give me the wings of faith to rise\nWithin the veil, and see\nThe saints above, how great their joys,\nHow bright their glories be.\n\nOnce they were mourning here below,\nAnd wet their couch with tears;\nThey wrestled hard, as we do now,\nWith sins, and doubts, and fears.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Give me the wings of faith to rise\nWithin the veil, and see\nThe saints above, how great their joys,\nHow bright their glories be."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Once they were mourning here below,\nAnd wet their couch with tears;\nThey wrestled hard, as we do now,\nWith sins, and doubts, and fears."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-2c6c3980d1ea4d4c",
+    "title": "A charge to keep I have",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "A charge to keep I have,\nA God to glorify,\nA never-dying soul to save,\nAnd fit it for the sky.\n\nTo serve the present age,\nMy calling to fulfil;\nO may it all my powers engage\nTo do my Master's will!",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "A charge to keep I have,\nA God to glorify,\nA never-dying soul to save,\nAnd fit it for the sky."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "To serve the present age,\nMy calling to fulfil;\nO may it all my powers engage\nTo do my Master's will!"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-d2dd8383c43dc738",
+    "title": "Christ, whose glory fills the skies",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Christ, whose glory fills the skies,\nChrist, the true, the only light,\nSun of righteousness, arise,\nTriumph o'er the shades of night;\nDayspring from on high, be near;\nDay-star, in my heart appear.\n\nDark and cheerless is the morn\nUnaccompanied by thee;\nJoyless is the day's return,\nTill thy mercy's beams I see;\nTill they inward light impart,\nGlad my eyes, and warm my heart.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Christ, whose glory fills the skies,\nChrist, the true, the only light,\nSun of righteousness, arise,\nTriumph o'er the shades of night;\nDayspring from on high, be near;\nDay-star, in my heart appear."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Dark and cheerless is the morn\nUnaccompanied by thee;\nJoyless is the day's return,\nTill thy mercy's beams I see;\nTill they inward light impart,\nGlad my eyes, and warm my heart."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-57e2b6fc29840e92",
+    "title": "Jesu, united by thy grace",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Jesu, united by thy grace,\nAnd each to each endeared,\nWith confidence we seek thy face,\nAnd know our prayer is heard.\n\nHelp us to help each other, Lord,\nEach other's cross to bear;\nLet each his friendly aid afford,\nAnd feel his brother's care.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Jesu, united by thy grace,\nAnd each to each endeared,\nWith confidence we seek thy face,\nAnd know our prayer is heard."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Help us to help each other, Lord,\nEach other's cross to bear;\nLet each his friendly aid afford,\nAnd feel his brother's care."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-35a6cb93e48ed23b",
+    "title": "Arise, my soul, arise",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Arise, my soul, arise,\nShake off thy guilty fears;\nThe bleeding sacrifice\nIn my behalf appears;\nBefore the throne my surety stands,\nMy name is written on his hands.\n\nHe ever lives above,\nFor me to intercede;\nHis all-redeeming love,\nHis precious blood to plead;\nHis blood atoned for all our race,\nAnd sprinkles now the throne of grace.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Arise, my soul, arise,\nShake off thy guilty fears;\nThe bleeding sacrifice\nIn my behalf appears;\nBefore the throne my surety stands,\nMy name is written on his hands."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "He ever lives above,\nFor me to intercede;\nHis all-redeeming love,\nHis precious blood to plead;\nHis blood atoned for all our race,\nAnd sprinkles now the throne of grace."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-5cd1d67e65956237",
+    "title": "Depth of mercy",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Depth of mercy! can there be\nMercy still reserved for me?\nCan my God his wrath forbear,\nMe, the chief of sinners, spare?\n\nI have long withstood his grace,\nLong provoked him to his face,\nWould not hearken to his calls,\nGrieved him by a thousand falls.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Depth of mercy! can there be\nMercy still reserved for me?\nCan my God his wrath forbear,\nMe, the chief of sinners, spare?"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "I have long withstood his grace,\nLong provoked him to his face,\nWould not hearken to his calls,\nGrieved him by a thousand falls."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "hist-2b6c80642eca97e4",
+    "title": "Jesus, we look to thee",
+    "author": "Charles Wesley (1707–1788)",
+    "number": "",
+    "rights": "Historical text, selected verses; manual transcription; verify wording and completeness before use",
+    "text": "Jesus, we look to thee,\nThy promised presence claim;\nThou in the midst of us shalt be,\nAssembled in thy name.\n\nThy name salvation is,\nWhich here we come to prove;\nThy name is life, and health, and peace,\nAnd everlasting love.",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Jesus, we look to thee,\nThy promised presence claim;\nThou in the midst of us shalt be,\nAssembled in thy name."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Thy name salvation is,\nWhich here we come to prove;\nThy name is life, and health, and peace,\nAnd everlasting love."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "pd-amazing-alt",
+    "number": "",
+    "title": "Amazing Grace",
+    "author": "John Newton (1725–1807)",
+    "rights": "Historical public-domain text; starter transcription; alternative verse selection or historical transcription; check local wording",
+    "text": "Amazing grace! how sweet the sound,\nThat saved a wretch like me!\nI once was lost, but now am found,\nWas blind, but now I see.\n\n'Twas grace that taught my heart to fear,\nAnd grace my fears relieved;\nHow precious did that grace appear\nThe hour I first believed!\n\nThrough many dangers, toils and snares,\nI have already come;\n'Tis grace hath brought me safe thus far,\nAnd grace will lead me home.\n\nThe Lord has promised good to me,\nHis word my hope secures;\nHe will my shield and portion be,\nAs long as life endures.\n\nAnd when this flesh and heart shall fail,\nAnd mortal life shall cease;\nI shall possess, within the veil,\nA life of joy and peace.\n\nThe earth shall soon dissolve like snow,\nThe sun forbear to shine;\nBut God, who called me here below,\nWill be forever mine.",
+    "version_of": "pd-amazing",
+    "version_label": "Six original verses (historical)",
+    "completeness": "Historical selection — completeness not checked",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Amazing grace! how sweet the sound,\nThat saved a wretch like me!\nI once was lost, but now am found,\nWas blind, but now I see."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "'Twas grace that taught my heart to fear,\nAnd grace my fears relieved;\nHow precious did that grace appear\nThe hour I first believed!"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Through many dangers, toils and snares,\nI have already come;\n'Tis grace hath brought me safe thus far,\nAnd grace will lead me home."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "The Lord has promised good to me,\nHis word my hope secures;\nHe will my shield and portion be,\nAs long as life endures."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "And when this flesh and heart shall fail,\nAnd mortal life shall cease;\nI shall possess, within the veil,\nA life of joy and peace."
+      },
+      {
+        "id": "v6",
+        "label": "Verse 6",
+        "text": "The earth shall soon dissolve like snow,\nThe sun forbear to shine;\nBut God, who called me here below,\nWill be forever mine."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ]
+  },
+  {
+    "id": "uk-2-alt",
+    "number": "StF 345",
+    "title": "And can it be",
+    "author": "Charles Wesley (1707–1788)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order; alternative verse selection or historical transcription; check local wording",
+    "text": "And can it be that I should gain\nAn interest in the Saviour's blood?\nDied he for me, who caused his pain?\nFor me, who him to death pursued?\n\nAmazing love! how can it be\nThat thou, my God, shouldst die for me?\n\nHe left his Father's throne above,\nSo free, so infinite his grace;\nEmptied himself of all but love,\nAnd bled for Adam's helpless race.\n'Tis mercy all, immense and free;\nFor, O my God, it found out me!\n\nAmazing love! how can it be\nThat thou, my God, shouldst die for me?\n\nLong my imprisoned spirit lay\nFast bound in sin and nature's night;\nThine eye diffused a quickening ray,\nI woke, the dungeon flamed with light;\nMy chains fell off, my heart was free,\nI rose, went forth, and followed thee.\n\nAmazing love! how can it be\nThat thou, my God, shouldst die for me?\n\nNo condemnation now I dread;\nJesus, and all in him, is mine!\nAlive in him, my living Head,\nAnd clothed in righteousness divine,\nBold I approach the eternal throne,\nAnd claim the crown, through Christ my own.\n\nAmazing love! how can it be\nThat thou, my God, shouldst die for me?",
+    "version_of": "uk-2",
+    "version_label": "Short selection — verses 1, 3–5",
+    "completeness": "Four-verse selection",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "And can it be that I should gain\nAn interest in the Saviour's blood?\nDied he for me, who caused his pain?\nFor me, who him to death pursued?"
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "He left his Father's throne above,\nSo free, so infinite his grace;\nEmptied himself of all but love,\nAnd bled for Adam's helpless race.\n'Tis mercy all, immense and free;\nFor, O my God, it found out me!"
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Long my imprisoned spirit lay\nFast bound in sin and nature's night;\nThine eye diffused a quickening ray,\nI woke, the dungeon flamed with light;\nMy chains fell off, my heart was free,\nI rose, went forth, and followed thee."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "No condemnation now I dread;\nJesus, and all in him, is mine!\nAlive in him, my living Head,\nAnd clothed in righteousness divine,\nBold I approach the eternal throne,\nAnd claim the crown, through Christ my own."
+      },
+      {
+        "id": "c",
+        "label": "Chorus",
+        "text": "Amazing love! how can it be\nThat thou, my God, shouldst die for me?"
+      }
+    ],
+    "sequence": [
+      "v1",
+      "c",
+      "v2",
+      "c",
+      "v3",
+      "c",
+      "v4",
+      "c"
+    ]
+  },
+  {
+    "id": "uk-7-alt",
+    "number": "",
+    "title": "Abide with me",
+    "author": "Henry Francis Lyte (1793–1847)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order; alternative verse selection or historical transcription; check local wording",
+    "text": "Abide with me; fast falls the eventide;\nThe darkness deepens; Lord, with me abide.\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me.\n\nHold thou thy cross before my closing eyes;\nShine through the gloom, and point me to the skies;\nHeaven's morning breaks, and earth's vain shadows flee;\nIn life, in death, O Lord, abide with me.",
+    "version_of": "uk-7",
+    "version_label": "Short selection — first and last verses",
+    "completeness": "Shortened selection",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Abide with me; fast falls the eventide;\nThe darkness deepens; Lord, with me abide.\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Hold thou thy cross before my closing eyes;\nShine through the gloom, and point me to the skies;\nHeaven's morning breaks, and earth's vain shadows flee;\nIn life, in death, O Lord, abide with me."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "uk-7-eight",
+    "number": "",
+    "title": "Abide with me",
+    "author": "Henry Francis Lyte (1793–1847)",
+    "rights": "Historical public-domain words; traditional transcription, check local hymnal verse order",
+    "text": "Abide with me; fast falls the eventide;\nThe darkness deepens; Lord, with me abide.\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me.\n\nSwift to its close ebbs out life's little day;\nEarth's joys grow dim, its glories pass away;\nChange and decay in all around I see;\nO thou who changest not, abide with me.\n\nNot a brief glance I beg, a passing word;\nBut as thou dwell'st with thy disciples, Lord,\nFamiliar, condescending, patient, free.\nCome not to sojourn, but abide with me.\n\nCome not in terrors, as the King of kings,\nBut kind and good, with healing in thy wings;\nTears for all woes, a heart for every plea.\nCome, Friend of sinners, thus abide with me.\n\nThou on my head in early youth didst smile;\nAnd, though rebellious and perverse meanwhile,\nThou hast not left me, oft as I left thee.\nOn to the close, O Lord, abide with me.\n\nI need thy presence every passing hour;\nWhat but thy grace can foil the tempter's power?\nWho like thyself my guide and stay can be?\nThrough cloud and sunshine, O abide with me.\n\nI fear no foe, with thee at hand to bless;\nIlls have no weight, and tears no bitterness.\nWhere is death's sting? Where, grave, thy victory?\nI triumph still, if thou abide with me.\n\nHold thou thy cross before my closing eyes;\nShine through the gloom, and point me to the skies;\nHeaven's morning breaks, and earth's vain shadows flee;\nIn life, in death, O Lord, abide with me.",
+    "completeness": "Historical selection — completeness not checked",
+    "version_of": "uk-7",
+    "version_label": "Eight historical verses",
+    "parts": [
+      {
+        "id": "v1",
+        "label": "Verse 1",
+        "text": "Abide with me; fast falls the eventide;\nThe darkness deepens; Lord, with me abide.\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me."
+      },
+      {
+        "id": "v2",
+        "label": "Verse 2",
+        "text": "Swift to its close ebbs out life's little day;\nEarth's joys grow dim, its glories pass away;\nChange and decay in all around I see;\nO thou who changest not, abide with me."
+      },
+      {
+        "id": "v3",
+        "label": "Verse 3",
+        "text": "Not a brief glance I beg, a passing word;\nBut as thou dwell'st with thy disciples, Lord,\nFamiliar, condescending, patient, free.\nCome not to sojourn, but abide with me."
+      },
+      {
+        "id": "v4",
+        "label": "Verse 4",
+        "text": "Come not in terrors, as the King of kings,\nBut kind and good, with healing in thy wings;\nTears for all woes, a heart for every plea.\nCome, Friend of sinners, thus abide with me."
+      },
+      {
+        "id": "v5",
+        "label": "Verse 5",
+        "text": "Thou on my head in early youth didst smile;\nAnd, though rebellious and perverse meanwhile,\nThou hast not left me, oft as I left thee.\nOn to the close, O Lord, abide with me."
+      },
+      {
+        "id": "v6",
+        "label": "Verse 6",
+        "text": "I need thy presence every passing hour;\nWhat but thy grace can foil the tempter's power?\nWho like thyself my guide and stay can be?\nThrough cloud and sunshine, O abide with me."
+      },
+      {
+        "id": "v7",
+        "label": "Verse 7",
+        "text": "I fear no foe, with thee at hand to bless;\nIlls have no weight, and tears no bitterness.\nWhere is death's sting? Where, grave, thy victory?\nI triumph still, if thou abide with me."
+      },
+      {
+        "id": "v8",
+        "label": "Verse 8",
+        "text": "Hold thou thy cross before my closing eyes;\nShine through the gloom, and point me to the skies;\nHeaven's morning breaks, and earth's vain shadows flee;\nIn life, in death, O Lord, abide with me."
+      }
+    ],
+    "sequence": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6",
+      "v7",
+      "v8"
+    ]
+  }
+]

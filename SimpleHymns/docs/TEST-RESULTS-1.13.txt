@@ -1,0 +1,115 @@
+SimpleHymns v1.13 verification — 19 December 2026
+Python 3.12.16, Linux; no interactive display or Windows runner.
+Actual upstream acquisition: Open Christian Data request timed out; Gutenberg Watts succeeded (356 parsed; 353 candidates, 3 possible duplicates, 0 invalid, 0 exact duplicates).
+Local Git checkout simulation: generated data unchanged after publication; SQLite release rebuilt; 80 tests passed; Git working tree clean.
+GitHub Actions YAML parsed locally; not executed on GitHub. No EXE built.
+
+test_import (test_app.Tests.test_import) ... ok
+test_invalid (test_app.Tests.test_invalid) ... ok
+test_save (test_app.Tests.test_save) ... ok
+test_slides (test_app.Tests.test_slides) ... ok
+test_store (test_app.Tests.test_store) ... ok
+test_duplicate (test_v11.UpgradeTests.test_duplicate) ... ok
+test_library (test_v11.UpgradeTests.test_library) ... ok
+test_portable (test_v11.UpgradeTests.test_portable) ... ok
+test_incomplete_approval (test_v110.PipelineTests.test_incomplete_approval) ... ok
+test_publish_and_repeat (test_v110.PipelineTests.test_publish_and_repeat) ... ok
+test_reject_unresolved_duplicate (test_v110.PipelineTests.test_reject_unresolved_duplicate) ... ok
+test_selection (test_v110.PipelineTests.test_selection) ... ok
+test_summary_no_lyrics (test_v110.PipelineTests.test_summary_no_lyrics) ... ok
+test_unapproved (test_v110.PipelineTests.test_unapproved) ... ok
+test_variant (test_v110.PipelineTests.test_variant) ... ok
+test_chorus_preserved (test_v111.QualityTests.test_chorus_preserved) ... ok
+test_christmas_repairs (test_v111.QualityTests.test_christmas_repairs) ... ok
+test_group_prefers_longer (test_v111.QualityTests.test_group_prefers_longer) ... ok
+test_review_report_quality (test_v111.QualityTests.test_review_report_quality) ... ok
+test_short_doxology (test_v111.QualityTests.test_short_doxology) ... ok
+test_short_hidden_not_deleted (test_v111.QualityTests.test_short_hidden_not_deleted) ... ok
+test_cross_source_exact_duplicates (test_v113_database.ImportIntegrityTests.test_cross_source_exact_duplicates) ... ok
+test_mismatched_structured_text_fails (test_v113_database.ImportIntegrityTests.test_mismatched_structured_text_fails) ... ok
+test_plain_verse_refrain_not_lost (test_v113_database.ImportIntegrityTests.test_plain_verse_refrain_not_lost) ... ok
+test_unused_lyric_sections_fail (test_v113_database.ImportIntegrityTests.test_unused_lyric_sections_fail) ... ok
+test_approval_then_idempotent (test_v113_database.RepositoryDatabaseTests.test_approval_then_idempotent) ... ok
+test_approved_batch_directory (test_v113_database.RepositoryDatabaseTests.test_approved_batch_directory) ... ok
+test_bad_baseline_rejected (test_v113_database.RepositoryDatabaseTests.test_bad_baseline_rejected) ... ok
+test_compiled_and_seed_offline (test_v113_database.RepositoryDatabaseTests.test_compiled_and_seed_offline) ... ok
+test_compiled_mismatch_falls_back (test_v113_database.RepositoryDatabaseTests.test_compiled_mismatch_falls_back) ... ok
+test_correction_and_local_edit_preserved (test_v113_database.RepositoryDatabaseTests.test_correction_and_local_edit_preserved) ... ok
+test_exact_duplicate_rejected_even_variant (test_v113_database.RepositoryDatabaseTests.test_exact_duplicate_rejected_even_variant) ... ok
+test_manual_update_only (test_v113_database.RepositoryDatabaseTests.test_manual_update_only) ... ok
+test_missing_redistribution (test_v113_database.RepositoryDatabaseTests.test_missing_redistribution) ... ok
+test_missing_reviewer (test_v113_database.RepositoryDatabaseTests.test_missing_reviewer) ... ok
+test_missing_rights_basis (test_v113_database.RepositoryDatabaseTests.test_missing_rights_basis) ... ok
+test_release_zip_manifest (test_v113_database.RepositoryDatabaseTests.test_release_zip_manifest) ... ok
+test_removed_approval_rejected (test_v113_database.RepositoryDatabaseTests.test_removed_approval_rejected) ... ok
+test_unapproved_never_published (test_v113_database.RepositoryDatabaseTests.test_unapproved_never_published) ... ok
+test_wrong_verse_count (test_v113_database.RepositoryDatabaseTests.test_wrong_verse_count) ... ok
+test_duplicate_rejected (test_v12.UpdateTests.test_duplicate_rejected) ... ok
+test_manifest_checksum (test_v12.UpdateTests.test_manifest_checksum) ... ok
+test_merge_preserves_local (test_v12.UpdateTests.test_merge_preserves_local) ... ok
+test_offline_pack (test_v12.UpdateTests.test_offline_pack) ... ok
+test_older (test_v12.UpdateTests.test_older) ... ok
+test_dated_roundtrip (test_v13.CalendarAndCatalogueTests.test_dated_roundtrip) ... ok
+test_invalid_date (test_v13.CalendarAndCatalogueTests.test_invalid_date) ... ok
+test_large_index (test_v13.CalendarAndCatalogueTests.test_large_index) ... ok
+test_legacy (test_v13.CalendarAndCatalogueTests.test_legacy) ... ok
+test_portable_does_not_write_library (test_v13.CalendarAndCatalogueTests.test_portable_does_not_write_library) ... ok
+test_stage_approve (test_v13.CalendarAndCatalogueTests.test_stage_approve) ... ok
+test_christmas (test_v14.SeasonalTests.test_christmas) ... ok
+test_easter (test_v14.SeasonalTests.test_easter) ... ok
+test_harvest (test_v14.SeasonalTests.test_harvest) ... ok
+test_methodist (test_v14.SeasonalTests.test_methodist) ... ok
+test_overlap (test_v14.SeasonalTests.test_overlap) ... ok
+test_unique (test_v14.SeasonalTests.test_unique) ... ok
+test_author (test_v15.SearchTests.test_author) ... ok
+test_category (test_v15.SearchTests.test_category) ... ok
+test_lyrics (test_v15.SearchTests.test_lyrics) ... ok
+test_number (test_v15.SearchTests.test_number) ... ok
+test_title (test_v15.SearchTests.test_title) ... ok
+test_empty (test_v16.SessionEditTests.test_empty) ... ok
+test_export (test_v16.SessionEditTests.test_export) ... ok
+test_private_edit (test_v16.SessionEditTests.test_private_edit) ... ok
+test_bundled (test_v17.ExpansionTests.test_bundled) ... ok
+test_manifest (test_v17.ExpansionTests.test_manifest) ... ok
+test_watts (test_v17.ExpansionTests.test_watts) ... ok
+test_balanced (test_v18.WizardLogicTests.test_balanced) ... ok
+test_fit (test_v18.WizardLogicTests.test_fit) ... ok
+test_review_variant (test_v18.WizardLogicTests.test_review_variant) ... ok
+test_structured_source (test_v18.WizardLogicTests.test_structured_source) ... ok
+test_versions (test_v18.WizardLogicTests.test_versions) ... ok
+test_chorus_roundtrip (test_v19.SequenceTests.test_chorus_roundtrip) ... ok
+test_edited_order (test_v19.SequenceTests.test_edited_order) ... ok
+test_import_refrain (test_v19.SequenceTests.test_import_refrain) ... ok
+test_openlyrics (test_v19.SequenceTests.test_openlyrics) ... ok
+test_repaired (test_v19.SequenceTests.test_repaired) ... ok
+test_upgrade_preserves_local (test_v19.SequenceTests.test_upgrade_preserves_local) ... ok
+test_wording_keeps_chorus_labels (test_v19.SequenceTests.test_wording_keeps_chorus_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 80 tests in 0.932s
+
+OK
+101 records; 1 additions; version 2026.12.011
+101 records; 0 additions; version 2026.12.011
+100 records; 0 additions; version 2026.12.010
+102 records; 2 additions; version 2026.12.011
+101 records; 1 additions; version 2026.12.011
+101 records; 0 additions; version 2026.12.011
+101 records; 1 additions; version 2026.12.011
+101 records; 1 additions; version 2026.12.011
+101 records; 0 additions; version 2026.12.012
+101 records; 0 additions; version 2026.12.012
+{
+  "library_version": "2026.12.010",
+  "software_version": "1.13.0",
+  "records": 100,
+  "hymns": 95,
+  "visible_groups": 50,
+  "sha256": {
+    "catalogue.sqlite": "d2f9d659243ad7bf6fc18cd60380e22b03e32289906078a348ae777e2573f91d",
+    "library.hymnupdate": "1ccc0eb56c2af43eb372076120e5df143e01f7edcf89ab57839b7667ad63b11b",
+    "manifest.json": "46e27b2449ab7379c36379bce6c0d8ef7d25861d9dd739eb38120620ea2a9472"
+  }
+}
+101 records; 1 additions; version 2026.12.011
+100 records; 0 additions; version 2026.12.010

@@ -1,0 +1,66 @@
+test_import (test_app.Tests.test_import) ... ok
+test_invalid (test_app.Tests.test_invalid) ... ok
+test_save (test_app.Tests.test_save) ... ok
+test_slides (test_app.Tests.test_slides) ... ok
+test_store (test_app.Tests.test_store) ... ok
+test_duplicate (test_v11.UpgradeTests.test_duplicate) ... ok
+test_library (test_v11.UpgradeTests.test_library) ... ok
+test_portable (test_v11.UpgradeTests.test_portable) ... ok
+test_incomplete_approval (test_v110.PipelineTests.test_incomplete_approval) ... ok
+test_publish_and_repeat (test_v110.PipelineTests.test_publish_and_repeat) ... ok
+test_reject_unresolved_duplicate (test_v110.PipelineTests.test_reject_unresolved_duplicate) ... ok
+test_selection (test_v110.PipelineTests.test_selection) ... ok
+test_summary_no_lyrics (test_v110.PipelineTests.test_summary_no_lyrics) ... ok
+test_unapproved (test_v110.PipelineTests.test_unapproved) ... ok
+test_variant (test_v110.PipelineTests.test_variant) ... ok
+test_duplicate_rejected (test_v12.UpdateTests.test_duplicate_rejected) ... ok
+test_manifest_checksum (test_v12.UpdateTests.test_manifest_checksum) ... ok
+test_merge_preserves_local (test_v12.UpdateTests.test_merge_preserves_local) ... ok
+test_offline_pack (test_v12.UpdateTests.test_offline_pack) ... ok
+test_older (test_v12.UpdateTests.test_older) ... ok
+test_dated_roundtrip (test_v13.CalendarAndCatalogueTests.test_dated_roundtrip) ... ok
+test_invalid_date (test_v13.CalendarAndCatalogueTests.test_invalid_date) ... ok
+test_large_index (test_v13.CalendarAndCatalogueTests.test_large_index) ... ok
+test_legacy (test_v13.CalendarAndCatalogueTests.test_legacy) ... ok
+test_portable_does_not_write_library (test_v13.CalendarAndCatalogueTests.test_portable_does_not_write_library) ... ok
+test_stage_approve (test_v13.CalendarAndCatalogueTests.test_stage_approve) ... ok
+test_christmas (test_v14.SeasonalTests.test_christmas) ... ok
+test_easter (test_v14.SeasonalTests.test_easter) ... ok
+test_harvest (test_v14.SeasonalTests.test_harvest) ... ok
+test_methodist (test_v14.SeasonalTests.test_methodist) ... ok
+test_overlap (test_v14.SeasonalTests.test_overlap) ... ok
+test_unique (test_v14.SeasonalTests.test_unique) ... ok
+test_author (test_v15.SearchTests.test_author) ... ok
+test_category (test_v15.SearchTests.test_category) ... ok
+test_lyrics (test_v15.SearchTests.test_lyrics) ... ok
+test_number (test_v15.SearchTests.test_number) ... ok
+test_title (test_v15.SearchTests.test_title) ... ok
+test_empty (test_v16.SessionEditTests.test_empty) ... ok
+test_export (test_v16.SessionEditTests.test_export) ... ok
+test_private_edit (test_v16.SessionEditTests.test_private_edit) ... ok
+test_bundled (test_v17.ExpansionTests.test_bundled) ... ok
+test_manifest (test_v17.ExpansionTests.test_manifest) ... ok
+test_watts (test_v17.ExpansionTests.test_watts) ... ok
+test_balanced (test_v18.WizardLogicTests.test_balanced) ... ok
+test_fit (test_v18.WizardLogicTests.test_fit) ... ok
+test_review_variant (test_v18.WizardLogicTests.test_review_variant) ... ok
+test_structured_source (test_v18.WizardLogicTests.test_structured_source) ... ok
+test_versions (test_v18.WizardLogicTests.test_versions) ... ok
+test_chorus_roundtrip (test_v19.SequenceTests.test_chorus_roundtrip) ... ok
+test_edited_order (test_v19.SequenceTests.test_edited_order) ... ok
+test_import_refrain (test_v19.SequenceTests.test_import_refrain) ... ok
+test_openlyrics (test_v19.SequenceTests.test_openlyrics) ... ok
+test_repaired (test_v19.SequenceTests.test_repaired) ... ok
+test_upgrade_preserves_local (test_v19.SequenceTests.test_upgrade_preserves_local) ... ok
+test_wording_keeps_chorus_labels (test_v19.SequenceTests.test_wording_keeps_chorus_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 55 tests in 0.398s
+
+OK
+101 records; 1 additions; version 2026.12.010
+101 records; 0 additions; version 2026.12.010
+100 records; 0 additions; version 2026.12.009
+102 records; 2 additions; version 2026.12.010
+
+DNS probe: curl could not resolve huggingface.co. Real source downloads and GitHub workflow runs not verified. No new graphical or Windows test in this release.

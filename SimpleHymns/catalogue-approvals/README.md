@@ -1,0 +1,1 @@
+Only commit reviewed selections, not full review.json. Use `python pipeline.py select review.json catalogue-approvals/batch-001.json` after verifying UK rights, complete lyrics, singing order and variant identity. Merging the file to main authorises publication. Never commit private church lyrics or uncertain records.

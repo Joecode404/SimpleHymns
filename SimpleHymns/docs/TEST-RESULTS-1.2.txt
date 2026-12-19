@@ -1,0 +1,19 @@
+test_import (test_app.Tests.test_import) ... ok
+test_invalid (test_app.Tests.test_invalid) ... ok
+test_save (test_app.Tests.test_save) ... ok
+test_slides (test_app.Tests.test_slides) ... ok
+test_store (test_app.Tests.test_store) ... ok
+test_duplicate (test_v11.UpgradeTests.test_duplicate) ... ok
+test_library (test_v11.UpgradeTests.test_library) ... ok
+test_portable (test_v11.UpgradeTests.test_portable) ... ok
+test_duplicate_rejected (test_v12.UpdateTests.test_duplicate_rejected) ... ok
+test_manifest_checksum (test_v12.UpdateTests.test_manifest_checksum) ... ok
+test_merge_preserves_local (test_v12.UpdateTests.test_merge_preserves_local) ... ok
+test_offline_pack (test_v12.UpdateTests.test_offline_pack) ... ok
+test_older (test_v12.UpdateTests.test_older) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.086s
+
+OK
+GUI smoke: startup, update window opening, projection, finish and recovery cleanup passed with network blocked.

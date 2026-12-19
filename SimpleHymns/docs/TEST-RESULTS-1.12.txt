@@ -1,0 +1,8 @@
+----------------------------------------------------------------------
+Ran 61 tests in 0.447s
+
+OK
+101 records; 1 additions; version 2026.12.011
+101 records; 0 additions; version 2026.12.011
+100 records; 0 additions; version 2026.12.010
+102 records; 2 additions; version 2026.12.011

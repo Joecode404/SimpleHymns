@@ -1,0 +1,5369 @@
+{
+  "counts": {
+    "candidates": 353,
+    "possible_duplicates": 3,
+    "invalid": 0,
+    "exact_duplicates": 0
+  },
+  "records": [
+    {
+      "id": "src-1616aaf2f9bcbf456a9f8beb",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 1,
+      "source_ref": "1:1",
+      "title": "Behold the glories of the Lamb",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Funerals & remembrance",
+        "Prayer & reflection"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d9983cc6153cadb9a37f8c29",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 2,
+      "source_ref": "1:2",
+      "title": "Ere the blue heavens were stretch'd abroad",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Funerals & remembrance"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f92d3154f7ac4d55afccd599",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 3,
+      "source_ref": "1:3",
+      "title": "Behold, the grace appears",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Christmas"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 9,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-fffcc7b6ada31133aea36ba0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 4,
+      "source_ref": "1:4",
+      "title": "Questions and doubts be heard no more",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e47f90867dc00a01b8e915bf",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 5,
+      "source_ref": "1:5",
+      "title": "Naked as from the earth we came",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f492b4c9ef6aa4cb3743e44a",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 6,
+      "source_ref": "1:6",
+      "title": "Great God, I own thy sentence just",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-77eb7f78b773f52af302b36c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 7,
+      "source_ref": "1:7",
+      "title": "Let every mortal ear attend",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 9,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5bd84cd9cd3acb3870e89c91",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 8,
+      "source_ref": "1:8",
+      "title": "How honourable is the place",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-08467789af88521e48f76b7c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 9,
+      "source_ref": "1:9",
+      "title": "In vain we lavish out our lives",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 10,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-8b4be8f7ec98752f575f303a",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 10,
+      "source_ref": "1:10",
+      "title": "How beauteous are their feet",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-738a06821d28ee8de5feac53",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 11,
+      "source_ref": "1:11",
+      "title": "There was an hour when Christ rejoic'd",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-aaa53ed819457a8da8c3a163",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 12,
+      "source_ref": "1:12",
+      "title": "Jesus, the man of constant grief",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-3634923bc16a3b113db1a3a2",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 13,
+      "source_ref": "1:13",
+      "title": "The lands that long in darkness lay",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Funerals & remembrance"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6ee9f9a354edaca2fcde6a98",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 14,
+      "source_ref": "1:14",
+      "title": "Who shall the Lord's elect condemn?",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6c4ac74d9ec8fe4150bc5c25",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 15,
+      "source_ref": "1:15",
+      "title": "Let me but hear my Saviour say",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-dede36505f11a5cd14e31d36",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 16,
+      "source_ref": "1:16",
+      "title": "Hosanna to the royal Son",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6a32b7a0d1ca13a99bd97fe9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 17,
+      "source_ref": "1:17",
+      "title": "O for an overcoming faith",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1e558eb8161411b77711e010",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 18,
+      "source_ref": "1:18",
+      "title": "Hear what the voice from heaven proclaims",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1b512825e384470cee28680f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 19,
+      "source_ref": "1:19",
+      "title": "Lord at thy temple we appear",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e9e6589ba60d062477659db0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 20,
+      "source_ref": "1:20",
+      "title": "Awake, my heart, arise, my tongue",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f29d9d54040d68930aeeb84e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 21,
+      "source_ref": "1:21",
+      "title": "Lo, what a glorious sight appears",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1e9cb34787464269dbbb0fe8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 22,
+      "source_ref": "1:22",
+      "title": "What vain desires, and passions vain",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-789787d5d34a86b3fe0aac38",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 23,
+      "source_ref": "1:23",
+      "title": "Must all the charms of nature then",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday",
+        "Weddings"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-aaf50c12ff09c7096efb7e19",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 24,
+      "source_ref": "1:24",
+      "title": "In vain the wealthy mortals toil",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-da5a70004abb3e1f0b4414dc",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 25,
+      "source_ref": "1:25",
+      "title": "All mortal vanities, be gone",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-dc7dd5b2e8c8a623bd7db57b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 26,
+      "source_ref": "1:26",
+      "title": "Bless'd be the everlasting God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1b9c1de2ef78a8714292670c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 27,
+      "source_ref": "1:27",
+      "title": "Death may dissolve my body now",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-bb0816098979b0b15bd6b5ba",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 28,
+      "source_ref": "1:28",
+      "title": "What mighty man, or mighty God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-44c635f33104a6bf43ecc405",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 29,
+      "source_ref": "1:29",
+      "title": "\"I lift my banners,\" saith the Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-cac479c239b6e9ff12a58dd9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 30,
+      "source_ref": "1:30",
+      "title": "In thine own ways, O God of love",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Funerals & remembrance"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f47fa575872d70718035de4f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 31,
+      "source_ref": "1:31",
+      "title": "O happy soul that lives on high",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-84aaab59ee78d7e500345cde",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 32,
+      "source_ref": "1:32",
+      "title": "Whence do our mournful thoughts arise?",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-c5a4cd28bbcc493e16a43754",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 33,
+      "source_ref": "1:33",
+      "title": "What shall the dying sinner do",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-0dd60cd297b92db79f05af21",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 34,
+      "source_ref": "1:34",
+      "title": "Jesus, thy blessings are not few",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-20e52287f701ffc2270a9458",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 35,
+      "source_ref": "1:35",
+      "title": "Let those who bear the Christian name",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-74c9dd9e1c29905af4fb129f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 36,
+      "source_ref": "1:36",
+      "title": "O 'tis a lovely thing to see",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9a78039459b54ea2a51a548b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 37,
+      "source_ref": "1:37",
+      "title": "Do I believe what Jesus saith",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-01d389a7998f49597ebb8e29",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 38,
+      "source_ref": "1:38",
+      "title": "Blessed Redeemer how divine",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-c66d4ae964fb83a3d988083a",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 39,
+      "source_ref": "1:39",
+      "title": "How shall my inward joys arise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f9f0a7a434c8e880991c05b4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 40,
+      "source_ref": "1:40",
+      "title": "\"What happy men, or angels these",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d460128c59c2f5ba2b65297e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 41,
+      "source_ref": "1:41",
+      "title": "\"These glorious minds, how bright they shine",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Weddings"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4bfec43874b6ee027053aaf5",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 42,
+      "source_ref": "1:42",
+      "title": "Adore and tremble, for our God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-28219711851ceb50c69832ea",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 43,
+      "source_ref": "1:43",
+      "title": "How vast the treasure we possess",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1705b6842cf301968f0f016a",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 44,
+      "source_ref": "1:44",
+      "title": "And is this life prolong'd to me?",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5032bb0a957d22567ebe6e28",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 45,
+      "source_ref": "1:45",
+      "title": "See where the great incarnate God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-fc16f1dca20f7be39164989c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 46,
+      "source_ref": "1:46",
+      "title": "Awake, my zeal, awake, my love",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-732a2b78eb0c6e17f84fe4d4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 47,
+      "source_ref": "1:47",
+      "title": "Must friends and kindred drop and die?",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9ea1d2c28cd84412321ef5d3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 48,
+      "source_ref": "1:48",
+      "title": "Awake, our souls, away, our fears",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d40370f73132d3a8f9335560",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 49,
+      "source_ref": "1:49",
+      "title": "How strong thine arm is, mighty God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-165939068d4a3279169b2941",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 50,
+      "source_ref": "1:50",
+      "title": "Now be the God of Israel bless'd",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-c99e8f2f5d03fdd815680c78",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 51,
+      "source_ref": "1:51",
+      "title": "To God the only wise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5a05b7eb1fe5a02d80bdf9bc",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 52,
+      "source_ref": "1:52",
+      "title": "'Twas the commission of our Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Ascension"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-257f65445f9664f7e0d21c40",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 53,
+      "source_ref": "1:53",
+      "title": "God who in various methods told",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a4ad0ca63fa74371de23a701",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 54,
+      "source_ref": "1:54",
+      "title": "Jesus, we bless thy Father's Name",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-cf31e409bcaf4626995396cd",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 55,
+      "source_ref": "1:55",
+      "title": "When we are rais'd from deep distress",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f212af331e19ca8511116947",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 56,
+      "source_ref": "1:56",
+      "title": "We sing the glories of thy love",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-aa1936314faf3694735d5481",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 57,
+      "source_ref": "1:57",
+      "title": "Backward with humble shame we look",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2c7ca262b0f284a8d1f19e53",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 58,
+      "source_ref": "1:58",
+      "title": "Let mortal tongues attempt to sing",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e5797f5cbc4e01f767e7ee3b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 59,
+      "source_ref": "1:59",
+      "title": "In Gabriel's hand a mighty stone",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 2,
+      "short_selection_flag": true,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4560d3a30bcc8ce85190a844",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 60,
+      "source_ref": "1:60",
+      "title": "Our souls shall magnify the Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e2974709d01e23d46692b35c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 61,
+      "source_ref": "1:61",
+      "title": "Now to the Lord that makes us know",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9a1252964d2536580ab2e444",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 63,
+      "source_ref": "1:63",
+      "title": "What equal honours shall we bring",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9aef74166fa1cee89c5ce1d5",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 64,
+      "source_ref": "1:64",
+      "title": "Behold what wondrous grace",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-8561f82b7c2114479c01d414",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 65,
+      "source_ref": "1:65",
+      "title": "Let the seventh angel sound on high",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-223aeb7bbd16e0b37398f159",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 66,
+      "source_ref": "1:66",
+      "title": "Let him embrace my soul, and prove",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-62161e322adb72d0d84543a3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 67,
+      "source_ref": "1:67",
+      "title": "Thou whom my soul admires above",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2a1c3164e72a1e406b6f6571",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 68,
+      "source_ref": "1:68",
+      "title": "Behold the Rose of Sharon here",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6bcc1642d497a67dee914f68",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 69,
+      "source_ref": "1:69",
+      "title": "The voice of my beloved sounds",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-47f0e55e00a08b2be917ebf2",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 70,
+      "source_ref": "1:70",
+      "title": "Hark, the Redeemer from on high",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday",
+        "Prayer & reflection"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-209093a06f1e2827c75c9438",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 71,
+      "source_ref": "1:71",
+      "title": "Often I seek my Lord by night",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a0972d9abe6577e02b9d371a",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 72,
+      "source_ref": "1:72",
+      "title": "Daughters of Sion, come, behold",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2ed98508e0f623cc7aba32a0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 73,
+      "source_ref": "1:73",
+      "title": "Kind is the speech of Christ our Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-276c8af3ea8755cf23c53a3c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 74,
+      "source_ref": "1:74",
+      "title": "We are a garden wall'd around",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Pentecost"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-3efae47647f7aeb4469f9615",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 75,
+      "source_ref": "1:75",
+      "title": "The wondering world enquires to know",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 10,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-aa55684db9287e8069ef8a05",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 76,
+      "source_ref": "1:76",
+      "title": "When strangers stand and hear me tell",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9241d9e7a016bb47b152da34",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 77,
+      "source_ref": "1:77",
+      "title": "Now in the galleries of his grace",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f0b877ad7fed1a39ad4a569b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 78,
+      "source_ref": "1:78",
+      "title": "Who is this fair one in distress",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2de1e68ea78926a45741b093",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 79,
+      "source_ref": "1:79",
+      "title": "God of the morning, at whose voice",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-dc8e1e3e59b930aad72b23d8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 80,
+      "source_ref": "1:80",
+      "title": "Thus far the Lord has led me on",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-326dae5534b67c5cba528938",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 81,
+      "source_ref": "1:81",
+      "title": "My God, how endless is thy love",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4aeb73b3fcf9ec7502bdb3c1",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 82,
+      "source_ref": "1:82",
+      "title": "Shall the vile race of flesh and blood",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-cd71060053fc3ae69dc56e47",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 83,
+      "source_ref": "1:83",
+      "title": "Not from the dust affliction grows",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-c56468c579700a1dd77bc407",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 84,
+      "source_ref": "1:84",
+      "title": "Jehovah speaks, let Israel hear",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-681a125fab8e03dfd043ebc2",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 85,
+      "source_ref": "1:85",
+      "title": "The Lord on high proclaims",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b218d222396cef8f5af07929",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 86,
+      "source_ref": "1:86",
+      "title": "How should the sons of Adam's race",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-77797ea328180db069ecb025",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 87,
+      "source_ref": "1:87",
+      "title": "Thus saith the High and Lofty One",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-841b076b357eb180b2bfbb07",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 88,
+      "source_ref": "1:88",
+      "title": "Life is the time to serve the Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-573368ae2574f62836cf9144",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 89,
+      "source_ref": "1:89",
+      "title": "Ye sons of Adam, vain and young",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-799ffa95cda71759b4021f58",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 90,
+      "source_ref": "1:90",
+      "title": "Lo the young tribes of Adam rise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-fc13055499c018d13768053e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 91,
+      "source_ref": "1:91",
+      "title": "Now in the heat of youthful blood",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-543e66a5ed74f1501c1df3e9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 92,
+      "source_ref": "1:92",
+      "title": "Shall wisdom cry aloud",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6a24baf68bbe09ced57a41b7",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 93,
+      "source_ref": "1:93",
+      "title": "Thus saith the wisdom of the Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2745b1a37d6cfe84ab6baa4c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 94,
+      "source_ref": "1:94",
+      "title": "Vain are the hopes the sons of men",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4a3dff5bc2be9260b4e74c90",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 95,
+      "source_ref": "1:95",
+      "title": "Not all the outward forms on earth",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-008212328675a7c76ac59822",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 96,
+      "source_ref": "1:96",
+      "title": "But few among the carnal wise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-183614bc24b6cb345847d2a8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 97,
+      "source_ref": "1:97",
+      "title": "Bury'd in shadows of the night",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-93ee0f750d75642009468647",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 98,
+      "source_ref": "1:98",
+      "title": "How heavy is the night",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b77d4ce8f8a70bccdd769178",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 99,
+      "source_ref": "1:99",
+      "title": "Vain are the hopes that rebels place",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-34280f1ae0e5942b5022b7bf",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 100,
+      "source_ref": "1:100",
+      "title": "Not to condemn the sons of men",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1506b349180c6a6d71317c98",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 101,
+      "source_ref": "1:101",
+      "title": "Who can describe the joys that rise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-242ccf5902b0903f3958dea3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 102,
+      "source_ref": "1:102",
+      "title": "Bless'd are the humble souls that see",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d9c8fe6570a76214c7015a7b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 103,
+      "source_ref": "1:103",
+      "title": "I'm not asham'd to own my Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-73c1c8a2abdcc3f0414148aa",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 104,
+      "source_ref": "1:104",
+      "title": "Not the malicious or profane",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f0f11c4d3f404deb8a134606",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 105,
+      "source_ref": "1:105",
+      "title": "Nor eye has seen, nor ear has heard",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1f3572bc40fbefa358386cbf",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 106,
+      "source_ref": "1:106",
+      "title": "Shall we go on to sin",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-7e6574ed2028427a64f60f1d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 107,
+      "source_ref": "1:107",
+      "title": "Deceiv'd by subtle snares of hell",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-dd6cbeb5222c4e30881446a7",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 108,
+      "source_ref": "1:108",
+      "title": "Not with our mortal eyes",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-cf72b7cd953a6f6df5921652",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 109,
+      "source_ref": "1:109",
+      "title": "No more, my God, I boast no more",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-31d83c9ff8e873df58fc45e3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 110,
+      "source_ref": "1:110",
+      "title": "There is a house not made with hands",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e8dbc36bc72ae67a810b2ccb",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 111,
+      "source_ref": "1:111",
+      "title": "Lord, we confess our numerous faults",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f32033a09b9945096a87bd39",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 112,
+      "source_ref": "1:112",
+      "title": "So did the Hebrew prophet raise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e0982a65901699c8c0885364",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 113,
+      "source_ref": "1:113",
+      "title": "How large the promise! how divine",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e199ba612b7cd71cbaaf0d5f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 114,
+      "source_ref": "1:114",
+      "title": "Gentiles by nature we belong",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6235b4d963cc1650673f8806",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 115,
+      "source_ref": "1:115",
+      "title": "Lord, how secure my conscience was",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2bcc3653b1e6f81a452d4734",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 116,
+      "source_ref": "1:116",
+      "title": "Thus saith the first, the great command",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-68399bf12ffc453aacacc2da",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 117,
+      "source_ref": "1:117",
+      "title": "Behold the potter and the clay",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2723c21068a0a3fcb94bff14",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 118,
+      "source_ref": "1:118",
+      "title": "The law by Moses came",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f6218b915c120a07ee3a0395",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 119,
+      "source_ref": "1:119",
+      "title": "Christ and his cross is all our theme",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-0ac4088116a76c6a8fc78088",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 120,
+      "source_ref": "1:120",
+      "title": "Faith is the brightest evidence",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a0cadb952b2f93f89955f6bf",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 121,
+      "source_ref": "1:121",
+      "title": "Thus saith the mercy of the Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-588f6c6847c0950e1cc733db",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 122,
+      "source_ref": "1:122",
+      "title": "Do we not know that solemn word",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-636b16ea0704dd48bbb8956d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 123,
+      "source_ref": "1:123",
+      "title": "Behold the wretch whose lust and wine",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-124e9a33d72c0b2252a370e3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 124,
+      "source_ref": "1:124",
+      "title": "Deep in the dust before thy throne",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-18517cf1281d71d902bfaf52",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 125,
+      "source_ref": "1:125",
+      "title": "With joy we meditate the grace",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-63c4a0f10ba4d4619ba8984a",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 126,
+      "source_ref": "1:126",
+      "title": "Not different food, or different dress",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-0c8074d44bf74832665a187d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 127,
+      "source_ref": "1:127",
+      "title": "\"Come hither, all ye weary souls",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2aebbe904b4612754f23131f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 128,
+      "source_ref": "1:128",
+      "title": "\"Go preach my gospel, (saith the Lord,)",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b2306d952a0868021e3db430",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 129,
+      "source_ref": "1:129",
+      "title": "Saints, at your Father's heavenly word",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6822ff37079b5d27e97a04a9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 130,
+      "source_ref": "1:130",
+      "title": "Now by the bowels of my God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-30f7781b4b918302b8f860ca",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 131,
+      "source_ref": "1:131",
+      "title": "Behold how sinners disagree",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d8e133449cc2af5c175504a8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 132,
+      "source_ref": "1:132",
+      "title": "So let our lips and lives express",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-23b872b871b6386716c39d36",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 133,
+      "source_ref": "1:133",
+      "title": "Let Pharisees of high esteem",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5a96a2b215769174ccc574c4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 134,
+      "source_ref": "1:134",
+      "title": "Had I the tongues of Greeks and Jews",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-334b8ecb25f27bfda594e0ea",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 135,
+      "source_ref": "1:135",
+      "title": "Come, dearest Lord, descend and dwell",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-65551b93cd468b4f70ed581a",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 136,
+      "source_ref": "1:136",
+      "title": "God is a spirit just and wise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-df855de229561d52af8e6a84",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 137,
+      "source_ref": "1:137",
+      "title": "Now to the power of God supreme",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6b1a314f215453f9ff8b7001",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 138,
+      "source_ref": "1:138",
+      "title": "Firm as the earth thy gospel stands",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-950f0388d0d39ad98cad5dd9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 139,
+      "source_ref": "1:139",
+      "title": "How oft have sin and Satan strove",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5180efe73f3b058b3c4c62f8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 140,
+      "source_ref": "1:140",
+      "title": "Mistaken souls! that dream of heaven",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-3ed78a1377afd3b4f37d0055",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 141,
+      "source_ref": "1:141",
+      "title": "Who has believ'd thy word",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-342218ba0bb6440012adc6f8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 142,
+      "source_ref": "1:142",
+      "title": "Like sheep we went astray",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-df857d85b40e5ad5e5ae25b9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 143,
+      "source_ref": "1:143",
+      "title": "So new born babes desire the breast",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 10,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-855179ba3adf5c42bec268f0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 144,
+      "source_ref": "1:144",
+      "title": "Why should the children of a King",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-bb7459bd4ea48b6d861d37f6",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 145,
+      "source_ref": "1:145",
+      "title": "Jesus, in thee our eyes behold",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9975157c29ccc09e34b732bf",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 146,
+      "source_ref": "1:146",
+      "title": "Go, worship at Immanuel's feet",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Communion",
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 18,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-cc8952de28c20d55fccd09ee",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 147,
+      "source_ref": "1:147",
+      "title": "'Tis from the treasures of his word",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-0fcdbef1c831262f146cfa83",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 148,
+      "source_ref": "1:148",
+      "title": "With cheerful voice I sing",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4c2d0eaf996a2aa28f8e761f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 149,
+      "source_ref": "1:149",
+      "title": "Join all the names of love and power",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 12,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2828f154ff9503dd56aec12e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 150,
+      "source_ref": "1:150",
+      "title": "Join all the glorious names",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 12,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f66a0094ca9ce5b021d018b3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 151,
+      "source_ref": "2:1",
+      "title": "Nature with all her powers shall sing",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 10,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-60990abb4bec1816e52ca1a7",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 152,
+      "source_ref": "2:2",
+      "title": "My thoughts on awful subjects roll",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-38ac808161c7da1e4a1ea585",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 153,
+      "source_ref": "2:3",
+      "title": "Why do we mourn departing friends",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-dc4e28dab1e2d2d6fd686e51",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 154,
+      "source_ref": "2:4",
+      "title": "Here at thy cross, my dying God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b907d29e5dee934fbe56b951",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 155,
+      "source_ref": "2:5",
+      "title": "Lord, when my thoughts with wonder roll",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5bac9872ab95f117f4803c41",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 156,
+      "source_ref": "2:6",
+      "title": "Once more, my soul, the rising day",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1eb728e3e8b859547436c2a3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 157,
+      "source_ref": "2:7",
+      "title": "Dread Sovereign, let my evening song",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-51f634c44264bde200a9bd88",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 158,
+      "source_ref": "2:8",
+      "title": "Hosanna, with a cheerful sound",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ba45ec2a99bd5d41f6d34263",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 159,
+      "source_ref": "2:9",
+      "title": "Alas! and did my Saviour bleed",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-cf39e659e771cf8d8dd6ae45",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 160,
+      "source_ref": "2:10",
+      "title": "My soul forsakes her vain delight",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e9e52c4cc8fc224af021c107",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 161,
+      "source_ref": "2:11",
+      "title": "Send the joys of earth away",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6ca750f66e1ec0da01dbd725",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 162,
+      "source_ref": "2:12",
+      "title": "The true Messiah now appears",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b1143c7b43131ab61bf2017c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 163,
+      "source_ref": "2:13",
+      "title": "Sing to the Lord that built the skies",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-59344e31db5f8808c1e6d43f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 164,
+      "source_ref": "2:14",
+      "title": "Welcome, sweet day of rest",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-0c8a14761a8e07ce55fdbeb4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 165,
+      "source_ref": "2:15",
+      "title": "Far from my thoughts, vain world, be gone",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-839a8a5917c3ebf507595894",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 166,
+      "source_ref": "2:16",
+      "title": "Lord, what a heaven of saving grace",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2930a9faf420cd86049b0db4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 167,
+      "source_ref": "2:17",
+      "title": "Rise, rise, my soul, and leave the ground",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4405e8f52b2ccc9ba6fef7bf",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 168,
+      "source_ref": "2:18",
+      "title": "High on a hill of dazzling light",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1a894a49465076f0d4b6551f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 169,
+      "source_ref": "2:19",
+      "title": "Let others boast how strong they be",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1d124ca9b286d258b5c5309b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 170,
+      "source_ref": "2:20",
+      "title": "Why is my heart so far from thee",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 10,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b88a86a03e9c0afd93e6d136",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 171,
+      "source_ref": "2:21",
+      "title": "Let the old heathens tune their song",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-68b49375513e63da2778011b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 172,
+      "source_ref": "2:22",
+      "title": "Terrible God, that reign'st on high",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d3eda85219f6497ff45461d9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 173,
+      "source_ref": "2:23",
+      "title": "Descend from heaven, immortal Dove",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-341e72a5339d332081b063d4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 174,
+      "source_ref": "2:24",
+      "title": "When the great Builder arch'd the skies",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2fde3ae3dfc8fb2158a67339",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 175,
+      "source_ref": "2:25",
+      "title": "My drowsy powers, why sleep ye so?",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d4f2dae2f57d44c1dd1abb76",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 176,
+      "source_ref": "2:26",
+      "title": "Lord, we are blind, we mortals blind",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d8970982aea184536b7d5f74",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 177,
+      "source_ref": "2:27",
+      "title": "God! the eternal awful Name",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 9,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e82707e55106102e324be965",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 178,
+      "source_ref": "2:28",
+      "title": "Stoop down, my thoughts, that use to rise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-940dc984af2612639bb7311f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 179,
+      "source_ref": "2:29",
+      "title": "Jesus, with all thy saints above",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-684a2d431beb5dddce0257f0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 180,
+      "source_ref": "2:30",
+      "title": "Come, we that love the Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 10,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-8e56f839e010078aa8380ca0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 181,
+      "source_ref": "2:31",
+      "title": "Why should we start and fear to die?",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a684664566b472947b4f6fc5",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 182,
+      "source_ref": "2:32",
+      "title": "How short and hasty is our life",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-0ca3cda69b59efc7d8eaa990",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 183,
+      "source_ref": "2:33",
+      "title": "Raise thee, my soul, fly up, and run",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-719a5f0e77c2958a331cb7cd",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 184,
+      "source_ref": "2:34",
+      "title": "Come, holy Spirit, heavenly Dove",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Pentecost"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a38ac98c3ffa32579aadc0aa",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 185,
+      "source_ref": "2:35",
+      "title": "Let them neglect thy glory, Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1fb2530beb14cbf48c9075a8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 186,
+      "source_ref": "2:36",
+      "title": "Well, the Redeemer's gone",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-148e665fb3c85f6482640ca5",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 187,
+      "source_ref": "2:37",
+      "title": "Lift up your eyes to th' heavenly seats",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-7da7be28be6dc4946018652d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 188,
+      "source_ref": "2:38",
+      "title": "Happy the heart where graces reign",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-843bbfa7b357f29634a9f230",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 189,
+      "source_ref": "2:39",
+      "title": "Our days, alas! our mortal days",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9cff47cebdf6509e2ba0c845",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 190,
+      "source_ref": "2:40",
+      "title": "Our God, how firm his promise stands",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a22d212a47304272debf0b24",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 191,
+      "source_ref": "2:41",
+      "title": "Up to the fields where angels lie",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d74b9a9b09165e1fafb0cddd",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 192,
+      "source_ref": "2:42",
+      "title": "My God, what endless pleasures dwell",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-daba994602b56a3973e44cbd",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 193,
+      "source_ref": "2:43",
+      "title": "Now for a tune of lofty praise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-125981a3d7ef6681fe594c24",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 194,
+      "source_ref": "2:44",
+      "title": "With holy fear and humble song",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f99df1fec46298e6ec6b346e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 195,
+      "source_ref": "2:45",
+      "title": "Thy favours Lord, surprise our souls",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4db6dbeb66df457152a1f4c0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 196,
+      "source_ref": "2:46",
+      "title": "Up to the Lord that reigns on high",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e8660109499d0008e6a1a9a4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 197,
+      "source_ref": "2:47",
+      "title": "Now to the Lord a noble song",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-504a851e0855c2c0e4b86e09",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 198,
+      "source_ref": "2:48",
+      "title": "How vain are all things here below",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-17a68ee4e6fdf96454d78f1b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 199,
+      "source_ref": "2:49",
+      "title": "Death cannot make our souls afraid",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-67059f8c503a94b28fec36c4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 200,
+      "source_ref": "2:50",
+      "title": "Now let the Lord my Saviour smile",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Funerals & remembrance"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1a9ddd6283db7872ff24be1c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 201,
+      "source_ref": "2:51",
+      "title": "Bright King of Glory, dreadful God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ed8a43126c67af0dd5ea6d91",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 202,
+      "source_ref": "2:52",
+      "title": "Death! 'tis a melancholy day",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5dff9924c619d5b349c588d7",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 203,
+      "source_ref": "2:53",
+      "title": "Lord! what a wretched land is this",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 12,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-bb866ea355ffae26196ba239",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 204,
+      "source_ref": "2:54",
+      "title": "My God, the spring of all my joys",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-c6d72cf0a1a2b1b4a98da8e2",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 205,
+      "source_ref": "2:55",
+      "title": "Thee we adore, eternal Name",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a9eec68729bd7d595335739e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 206,
+      "source_ref": "2:56",
+      "title": "O, I shall envy them no more",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-54595f7cac03640acbf3d90f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 207,
+      "source_ref": "2:57",
+      "title": "Lord, how secure and bless'd are they",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5b485994ecc02213e95a9438",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 208,
+      "source_ref": "2:58",
+      "title": "Time! what an empty vapour 'tis",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-c446ca5193de7606ed03dcd8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 209,
+      "source_ref": "2:59",
+      "title": "Glory to God that walks the sky",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 9,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1abf9ee690fa93fdd2511f77",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 210,
+      "source_ref": "2:60",
+      "title": "Praise, everlasting praise be paid",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b99f75c5d83044190c2987cb",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 211,
+      "source_ref": "2:61",
+      "title": "My soul, come meditate the day",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-205e14cdfc434b2420a4dd69",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 212,
+      "source_ref": "2:62",
+      "title": "Sing to the Lord, ye heavenly hosts",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ba745266bfe8e0b29e7214d3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 213,
+      "source_ref": "2:63",
+      "title": "Hark! from the tombs a doleful sound",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ff93fc9b5771462e5368802d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 214,
+      "source_ref": "2:64",
+      "title": "Happy the church, thou sacred place",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9280a818a9216e21e8c3cd20",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 215,
+      "source_ref": "2:65",
+      "title": "When I can read my title clear",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-07c436662296011627969fe5",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 216,
+      "source_ref": "2:66",
+      "title": "There is a land of pure delight",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-06471bbf201e1dba2a4de730",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 217,
+      "source_ref": "2:67",
+      "title": "Great God, how infinite art thou",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-8cc0c3323e2755faeff2663e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 218,
+      "source_ref": "2:68",
+      "title": "Father, I long, I faint to see",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1a46cc8f5ff2f4c7185c8fa7",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 219,
+      "source_ref": "2:69",
+      "title": "Begin, my tongue, some heavenly theme",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 9,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f9d5b7cb67eb9094af8375d8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 220,
+      "source_ref": "2:70",
+      "title": "God of the seas, thy thundering voice",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 9,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-0ccda7fc4f499a809196b0e4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 221,
+      "source_ref": "2:71",
+      "title": "The glories of my Maker God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9e4c9062f3d43a9e5674d742",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 222,
+      "source_ref": "2:72",
+      "title": "Bless'd morning, whose young dawning rays",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b2009fbd28b184891eb3cebe",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 223,
+      "source_ref": "2:73",
+      "title": "Hence from my soul, sad thoughts, be gone",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1853c9a509df7fb5156ca9f9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 224,
+      "source_ref": "2:74",
+      "title": "Is this the kind return",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-eb7c57dacdcaa9714fbaec13",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 225,
+      "source_ref": "2:75",
+      "title": "From thee, my God, my joys shall rise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-0b93b7dfec512b77aff64bf2",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 226,
+      "source_ref": "2:76",
+      "title": "Hosanna to the Prince of Light",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 12,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-43f1a1f4dd05f55760b8a540",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 227,
+      "source_ref": "2:78",
+      "title": "When the first parents of our race",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e53d982dbfc7ca12e5939add",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 228,
+      "source_ref": "2:79",
+      "title": "Plung'd in a gulph of dark despair",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-85eb4eaa52274e466789940d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 229,
+      "source_ref": "2:80",
+      "title": "O the Almighty Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-42ca93e1dbd2719924f81b7d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 230,
+      "source_ref": "2:81",
+      "title": "And now the scales have left mine eyes",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-72b9313665ed424022801e8d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 231,
+      "source_ref": "2:82",
+      "title": "Arise my soul, my joyful powers",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9acd2bf5d65e463531651184",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 232,
+      "source_ref": "2:83",
+      "title": "Thus saith the Ruler of the skies",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-7fab7ffbcb90d7c663be49bb",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 233,
+      "source_ref": "2:84",
+      "title": "Come, all harmonious tongues",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-0537a7898f33b70502c7063d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 234,
+      "source_ref": "2:85",
+      "title": "Why does your face, ye humble souls",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-28b340522f685cfb05733c84",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 235,
+      "source_ref": "2:86",
+      "title": "Our sins, alas, how strong they be",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-21a6dbea7cfc68f9b0b2523e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 236,
+      "source_ref": "2:87",
+      "title": "How wond'rous great, how glorious bright",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-71b841cd25d14e7181f01185",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 237,
+      "source_ref": "2:88",
+      "title": "Salvation! O, the joyful sound",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b50f991ed606c555b994f707",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 238,
+      "source_ref": "2:89",
+      "title": "Hosanna to our conquering King",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ecd90298da81ce3075b251ec",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 239,
+      "source_ref": "2:90",
+      "title": "How sad our state by nature is",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-c7ff4db0f8fb689f9602c250",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 240,
+      "source_ref": "2:91",
+      "title": "O the delights, the heavenly joys",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 9,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9defa76c7f980fda437a8b42",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 241,
+      "source_ref": "2:92",
+      "title": "Shout to the Lord, and let our joys",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-3aadfbeac8f38b709e4bc9a7",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 242,
+      "source_ref": "2:93",
+      "title": "My God, my life, my love",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f980854944b2cc5026bf134d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 243,
+      "source_ref": "2:94",
+      "title": "My God, my portion, and my love",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-7a42125c5cfe434b8463ff05",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 244,
+      "source_ref": "2:95",
+      "title": "Infinite grief! amazing woe",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-0c7ff47b29eb3df0460e4037",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 245,
+      "source_ref": "2:96",
+      "title": "Down headlong from their native skies",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-100dc16453c16deb8b6b3fd5",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 246,
+      "source_ref": "2:97",
+      "title": "From heaven the sinning angels fell",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-12b1ad21dd8832deb69e189b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 247,
+      "source_ref": "2:98",
+      "title": "My heart, how dreadful hard it is",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-3d76fd513dd31d2bc72964be",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 248,
+      "source_ref": "2:99",
+      "title": "Let the whole race of creatures lie",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b0097fe8e94cebe9d081514b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 249,
+      "source_ref": "2:100",
+      "title": "How full of anguish is the thought",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 10,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2a060999c6f6e3b954e382c0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 250,
+      "source_ref": "2:101",
+      "title": "When in the light of faith divine",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6edb30c1ff8b714945f3e0cd",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 251,
+      "source_ref": "2:102",
+      "title": "No, I'll repine at death no more",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-da72ec40ebaed096f0c274e4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 252,
+      "source_ref": "2:103",
+      "title": "Come happy souls, approach your God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-7408748e2ef893172f8270d0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 253,
+      "source_ref": "2:104",
+      "title": "Raise your triumphant songs",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-dc58d5f639c8467e01fa5b30",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 254,
+      "source_ref": "2:105",
+      "title": "And are we wretches yet alive?",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9079dbed441c1fe310acc89a",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 255,
+      "source_ref": "2:106",
+      "title": "Oh, if my soul was form'd for woe",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-89fbd3f1a6c7b3f0588f63d4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 256,
+      "source_ref": "2:107",
+      "title": "That awful day will surely come",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-3fc93337e78f8545e785c179",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 257,
+      "source_ref": "2:108",
+      "title": "Come, let us lift our joyful eyes",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-709e60e7a6ed20edaedafb56",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 258,
+      "source_ref": "2:109",
+      "title": "Lord, we adore thy vast designs",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b721503e5c86fc238540f435",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 259,
+      "source_ref": "2:110",
+      "title": "And must this body die?",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-de9a98e96dad876b48cd40b7",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 260,
+      "source_ref": "2:111",
+      "title": "Zion rejoice, and Judah sing",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2d93a390709147e5f650357c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 261,
+      "source_ref": "2:112",
+      "title": "Great God, to what a glorious height",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-886e12948637fdacea99d1f0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 262,
+      "source_ref": "2:113",
+      "title": "The majesty of Solomon",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-768d1a1878fee3eef53fa92c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 263,
+      "source_ref": "2:114",
+      "title": "I sing my Saviour's wondrous death",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e3562ed962348229f03e1b7d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 264,
+      "source_ref": "2:115",
+      "title": "High as the heavens above the ground",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ab8f149b13f9474516aba4ef",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 265,
+      "source_ref": "2:116",
+      "title": "How can I sink with such a prop",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Easter"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f648c7e1ca995f5f2b3f0e74",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 266,
+      "source_ref": "2:117",
+      "title": "I cannot bear thine absence, Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1519d2156d4e36adcc722058",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 267,
+      "source_ref": "2:118",
+      "title": "Blood has a voice to pierce the skies",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-7acfbe971ee71f8549180b70",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 268,
+      "source_ref": "2:119",
+      "title": "Laden with guilt, and full of fears",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-fe2f8f9c01ee80eb57cc839c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 269,
+      "source_ref": "2:120",
+      "title": "The Lord declares his will",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a969dc6d6daca19279b270d4",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 270,
+      "source_ref": "2:121",
+      "title": "The law commands, and makes us know",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e4123e9ceafcb07dbb127de1",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 271,
+      "source_ref": "2:122",
+      "title": "My God, permit me not to be",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-efba5888f00431ebd86e4bee",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 272,
+      "source_ref": "2:123",
+      "title": "Away from every mortal care",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Prayer & reflection"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-270fa406ed8b687b0ccff884",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 273,
+      "source_ref": "2:124",
+      "title": "'Tis not the law of ten commands",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Advent"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-651c28957169f9dd65b15a06",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 274,
+      "source_ref": "2:125",
+      "title": "Life and immortal joys are given",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b0f52d815ace6f1ea859a3a3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 275,
+      "source_ref": "2:126",
+      "title": "The Lord, descending from above",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-da1a20531061e338c56ed2bd",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 276,
+      "source_ref": "2:127",
+      "title": "Thus did the sons of Abrah'm pass",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-30cc97ab921cc4cf58fcff63",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 277,
+      "source_ref": "2:128",
+      "title": "Bless'd with the joy of innocence",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f8c430f16f0ebd7374376c5e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 278,
+      "source_ref": "2:129",
+      "title": "'Tis by the faith of joys to come",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e5817b0c8486ba8035aed2be",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 279,
+      "source_ref": "2:130",
+      "title": "Attend while God's exalted Son",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-213dd398726e2ac1e602dcfa",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 280,
+      "source_ref": "2:131",
+      "title": "Let everlasting glories crown",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-cf2890985619d1b3c11e1eb1",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 281,
+      "source_ref": "2:132",
+      "title": "We bless the Prophet of the Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-8d7d6de609bbfae9cf11be27",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 282,
+      "source_ref": "2:133",
+      "title": "Eternal Spirit! we confess",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f90964bfdb1b555ae9999729",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 283,
+      "source_ref": "2:134",
+      "title": "The promise was divinely free",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a15aef33903af0bfc6caa5c9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 284,
+      "source_ref": "2:135",
+      "title": "Behold the woman's promis'd seed",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ef982e09e218020c3610754f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 285,
+      "source_ref": "2:136",
+      "title": "The King of Glory sends his Son",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Easter"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-7ef9bb69ec51455cf872d6f0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 286,
+      "source_ref": "2:137",
+      "title": "Behold the blind their sight receive",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-219a91e4e5a37c529c1f0110",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 287,
+      "source_ref": "2:138",
+      "title": "This is the word of truth and love",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a0147abefff4ea307d31660b",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 288,
+      "source_ref": "2:139",
+      "title": "My dear Redeemer and my Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Prayer & reflection"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d28124ce66170d58cc00bd73",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 290,
+      "source_ref": "2:141",
+      "title": "My Saviour-God, my Sovereign-Prince",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-dad8e889d0ba33b7ea6adc1c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 291,
+      "source_ref": "2:142",
+      "title": "Not all the blood of beasts",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-8d5d20c1f8a274a0870f9ac9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 292,
+      "source_ref": "2:143",
+      "title": "What different powers of grace and sin",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-06d5e5c152cfad440e671997",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 293,
+      "source_ref": "2:144",
+      "title": "Great was the day, the joy was great",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-eecb9d2854ab5daa27dd4f36",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 294,
+      "source_ref": "2:145",
+      "title": "I love the windows of thy grace",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-deb189335acfe277a1aa3928",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 295,
+      "source_ref": "2:146",
+      "title": "Man has a soul of vast desires",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-460445ec2a7eef4c303c2fa0",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 296,
+      "source_ref": "2:147",
+      "title": "\"Now let a spacious world arise,\"",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 11,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6be551ec78ddd9d2a3606c41",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 297,
+      "source_ref": "2:148",
+      "title": "Dearest of all the names above",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-bd2950e2599378050eb2aa2e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 298,
+      "source_ref": "2:149",
+      "title": "Eternal Sovereign of the sky",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-1494caecc06b8808f29c4ef7",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 299,
+      "source_ref": "2:150",
+      "title": "Sin has a thousand treacherous arts",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2cacb05ac0903ad376c705e5",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 300,
+      "source_ref": "2:151",
+      "title": "'Twas by an order from the Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-89b314c89ae19f378f9dea35",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 301,
+      "source_ref": "2:152",
+      "title": "Not to the terrors of the Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Communion"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-80c6f1a716513cc8e97a6d98",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 302,
+      "source_ref": "2:153",
+      "title": "Sin like a venomous disease",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-33a3a6239b4fd64cb1bb7173",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 303,
+      "source_ref": "2:154",
+      "title": "\"Where are the mourners, [1] (saith the Lord)",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4519ee261a4ce88827b75107",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 304,
+      "source_ref": "2:155",
+      "title": "Lo the destroying angel flies",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-9101d8650de1c76c1868df7f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 305,
+      "source_ref": "2:156",
+      "title": "I hate the tempter and his charms",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Prayer & reflection"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-072917f387707314338f0053",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 306,
+      "source_ref": "2:157",
+      "title": "Now Satan comes with dreadful roar",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b92e46ed7a79d0d81991fcb3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 307,
+      "source_ref": "2:158",
+      "title": "Broad is the road that leads to death",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-cf44707ba57f2dccf9119caa",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 308,
+      "source_ref": "2:159",
+      "title": "Great King of Glory and of grace",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6c27e0eb4543b40e4148d858",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 309,
+      "source_ref": "2:160",
+      "title": "Let the wild leopards of the wood",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-7eebc9b544208e3a29b18cea",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 310,
+      "source_ref": "2:161",
+      "title": "Strait is the way, the door is strait",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-d6114a8cb9940ccf048e2d9d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 311,
+      "source_ref": "2:162",
+      "title": "My thoughts surmount these lower skies",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6ba32f1c64b99bb507515db5",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 312,
+      "source_ref": "2:163",
+      "title": "Dear Lord, behold our sore distress",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5d6005984e356198abd6916e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 313,
+      "source_ref": "2:164",
+      "title": "Why should this earth delight us so?",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-68ca9ce2d93314415fc08db9",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 314,
+      "source_ref": "2:165",
+      "title": "Long have I sat beneath the sound",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-aae2158ceae5765aa15d8283",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 315,
+      "source_ref": "2:166",
+      "title": "How shall I praise th' eternal God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-2f69637f643c6d98b55737d6",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 316,
+      "source_ref": "2:167",
+      "title": "Great God, thy glories shall employ",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 9,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a99f892631a4bdac85b7ab5d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 317,
+      "source_ref": "2:168",
+      "title": "Jehovah reigns, his throne is high",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-efcd1a9d99a299567c104e4c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 318,
+      "source_ref": "2:169",
+      "title": "The Lord Jehovah reigns",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e515779e9a3df9eb2533a4ce",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 319,
+      "source_ref": "2:170",
+      "title": "Can creatures to perfection find [1]",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-7b43cda2d50bf1e64111e4f8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 320,
+      "source_ref": "3:1",
+      "title": "'Twas on that dark, that doleful night",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Weddings"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f7a5f2b1cf7a7676457fbe14",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 321,
+      "source_ref": "3:2",
+      "title": "Jesus invites his saints",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Communion"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5e192b1c8ba3d29e5655b846",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 322,
+      "source_ref": "3:3",
+      "title": "\"The promise of my Father's love",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f802641ce35fcfed924b0f73",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 323,
+      "source_ref": "3:4",
+      "title": "How condescending and how kind",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e719d7bdcbe785d775805199",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 324,
+      "source_ref": "3:5",
+      "title": "Let us adore th' eternal Word",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4017d67eea5023be21a4eaba",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 325,
+      "source_ref": "3:6",
+      "title": "Jesus is gone above the skies",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-8c6586961a7fb41e419ca4ad",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 327,
+      "source_ref": "3:8",
+      "title": "Come let us join a joyful tune",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 8,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-7b98737237952aabaef0e603",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 328,
+      "source_ref": "3:9",
+      "title": "Let all our tongues be one",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 10,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-320291b9c312b671444a778f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 329,
+      "source_ref": "3:10",
+      "title": "Nature with open volume stands",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b90c7131a7234fdb715b5307",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 330,
+      "source_ref": "3:11",
+      "title": "Lord, how divine thy comforts are",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-951266f7257884e67972402f",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 331,
+      "source_ref": "3:12",
+      "title": "How rich are thy provisions Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4a902dc1299ebb2dea914f06",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 332,
+      "source_ref": "3:13",
+      "title": "How sweet and awful is the place",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ddacd5c8bc4016b3a29a6de2",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 333,
+      "source_ref": "3:14",
+      "title": "Now have our hearts embrac'd our God",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4865f377dd878ef0e7baa336",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 334,
+      "source_ref": "3:15",
+      "title": "The memory of our dying Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a9d2494831e66b0800c2d659",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 335,
+      "source_ref": "3:16",
+      "title": "Now let our pains be all forgot",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5d7deb893c76461d259c0108",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 336,
+      "source_ref": "3:17",
+      "title": "This soul reviving wine",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 7,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-98ad1faf37089a8a16affe25",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 337,
+      "source_ref": "3:18",
+      "title": "Jesus, we bow before thy feet",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ad2f5c846f3d965ccf402c56",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 338,
+      "source_ref": "3:19",
+      "title": "At thy command, our dearest Lord",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-edc53bedf377f691700b63f8",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 339,
+      "source_ref": "3:20",
+      "title": "Lord, we adore thy bounteous hand",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-b11206866ad25dd35fc3802e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 340,
+      "source_ref": "3:21",
+      "title": "Come let us lift our voices high",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 12,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ff30d0a0386ea9624f0ac3c7",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 341,
+      "source_ref": "3:22",
+      "title": "Our spirits join t' adore the Lamb",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-f1e1565bbd1cfda4f4c9fa69",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 342,
+      "source_ref": "3:23",
+      "title": "Sitting around our Father's board",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-8f9af0ed1cb7193d682ef816",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 343,
+      "source_ref": "3:24",
+      "title": "Father, we wait to feel thy grace",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-e5fdcdf6dfcb6eaf03bb011e",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 344,
+      "source_ref": "3:25",
+      "title": "How are thy glories here display'd",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 6,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-be6ff3fa645b271b5a1e4c68",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 345,
+      "source_ref": "3:26",
+      "title": "Bless'd be the Father and his love:",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5b8bfcd9e9a9de7c93d65033",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 346,
+      "source_ref": "3:27",
+      "title": "Glory to God the Father's Name",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-54c4bee358f1c6deddb16f98",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 347,
+      "source_ref": "3:28",
+      "title": "Let God the Father live",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-6469157de9e4d7be228eb882",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 348,
+      "source_ref": "3:29",
+      "title": "Glory to God the Trinity",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 2,
+      "short_selection_flag": true,
+      "possible_matches": []
+    },
+    {
+      "id": "src-5bf016da10b0ab49a689fc7c",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 349,
+      "source_ref": "3:30",
+      "title": "The God of mercy be ador'd",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 2,
+      "short_selection_flag": true,
+      "possible_matches": []
+    },
+    {
+      "id": "src-36e3a1cb1784cab3d397035d",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 350,
+      "source_ref": "3:31",
+      "title": "Let God the Maker's name",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 2,
+      "short_selection_flag": true,
+      "possible_matches": []
+    },
+    {
+      "id": "src-36de8eeb8484fd28e399f34a",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 351,
+      "source_ref": "3:38",
+      "title": "I give immortal praise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 4,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a03e016779314505ce487611",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 352,
+      "source_ref": "3:39",
+      "title": "To Him that chose us first",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 3,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-ebfd130b0dc231c29ebff108",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 353,
+      "source_ref": "3:42",
+      "title": "Hosanna to King David's Son",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 2,
+      "short_selection_flag": true,
+      "possible_matches": []
+    },
+    {
+      "id": "src-60fc8e3e580af1df17624886",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 354,
+      "source_ref": "3:43",
+      "title": "Hosanna to the Prince of Grace",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 2,
+      "short_selection_flag": true,
+      "possible_matches": []
+    },
+    {
+      "id": "src-93c46ff9958efdfc888c5cb3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 355,
+      "source_ref": "3:44",
+      "title": "To Christ th' anointed King",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 1,
+      "short_selection_flag": true,
+      "possible_matches": []
+    },
+    {
+      "id": "src-4c1a25810e389d536dd51daf",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 356,
+      "source_ref": "3:45",
+      "title": "Hosanna to the King",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 9,
+      "short_selection_flag": false,
+      "possible_matches": []
+    },
+    {
+      "id": "src-a3b253028bc8c0a0caae4ed3",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 62,
+      "source_ref": "1:62",
+      "title": "Come let us join our cheerful songs",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": [
+        {
+          "id": "hist-55d63c403d44b192",
+          "title": "Come, let us join our cheerful songs"
+        }
+      ]
+    },
+    {
+      "id": "src-7ad504ffd67056d74db8383a",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 289,
+      "source_ref": "2:140",
+      "title": "Give me the wings of faith to rise",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "General worship"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": [
+        {
+          "id": "hist-91f4e9e58b31d9ee",
+          "title": "Give me the wings of faith to rise"
+        }
+      ]
+    },
+    {
+      "id": "src-fb5839a895bdf74208bb2224",
+      "source": "https://www.gutenberg.org/cache/epub/13341/pg13341.txt",
+      "row": 326,
+      "source_ref": "3:7",
+      "title": "When I survey the wondrous cross",
+      "author": "Isaac Watts (1674–1748)",
+      "categories": [
+        "Lent & Good Friday"
+      ],
+      "screening": "historical author — edition and translation still require review",
+      "verse_count": 5,
+      "short_selection_flag": false,
+      "possible_matches": [
+        {
+          "id": "uk-9",
+          "title": "When I survey the wondrous cross"
+        }
+      ]
+    }
+  ]
+}

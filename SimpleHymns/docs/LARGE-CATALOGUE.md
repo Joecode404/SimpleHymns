@@ -1,0 +1,24 @@
+> Historical reference. For v1.13 source paths, stricter approval fields and live publication steps use [DATABASE-V1.13.md](DATABASE-V1.13.md).
+
+# Scaling the hymn catalogue safely
+For v1.10 automated publishing, use [CATALOGUE-AUTOMATION.md](CATALOGUE-AUTOMATION.md); the manual publication instructions below are historical.
+
+## Recommended sources
+- Open Christian Data / Hymnary: https://huggingface.co/datasets/OpenChristianDataOrg/open-christian-data (large machine-readable historical collection; inspect current schema and rights). Direct JSONL location configured in fetch_catalogue.py. The source is US-oriented; check each UK edition and translation.
+- Open Hymnal Project: https://openhymnal.org/ (inspect individual lyric licence; useful as a second source).
+- Wesley collections at Duke: https://divinity.duke.edu/initiatives/wesleyan-methodist/cswt-jw (historical Methodist editions, transcription permissions may vary).
+- Project Gutenberg Watts: https://www.gutenberg.org/ebooks/13341 (historical text; verify parser output and UK rights).
+- Church's existing OpenLyrics exports: privately import, subject to church licence; not public GitHub content.
+
+## Run the acquisition tool at home
+1. Extract this ZIP and open its folder in VS Code. Run `python -m unittest discover -s tests -v`.
+2. Run `python fetch_catalogue.py --download --source hymnary` on an internet-connected developer computer. Or use GitHub Actions > Acquire hymn candidates (manual) > Run workflow. Download the hymn-review artifact. Neither process runs from the church app.
+3. If download fails, download the source manually from its dataset page and stage it: `python build_catalogue.py stage --source "C:/path/train.jsonl" "https://huggingface.co/datasets/OpenChristianDataOrg/open-christian-data" --out review.json`.
+4. Inspect sample records against their source. The supported converter takes structured stanzas, and preserves supported explicit refrain occurrences. It is not a universal parser. Check that source sequence semantics and full verses have not been lost; compare imported text against historical editions. Improve adapters where needed. Do not assume all rows represent complete English hymns.
+5. `review.json` has candidates, possible_duplicates, invalid, exact_duplicates. Approve only records with `approved: true`, `wording_checked: true`, and a meaningful `uk_rights_evidence` value. For alternatives set `version_of` to the canonical ID and `version_label` to a descriptive label. For genuinely distinct same-title hymns set `distinct_identity: true`. Review any ambiguous cases rather than deleting them. Exact text duplicates are blocked. A large review UI and provenance linking across duplicates are future work.
+6. Create a test catalogue first: `python build_catalogue.py approve review.json --out approved.json`. Review the result, back up data/starter.json, then replace it with approved.json. Run `python publish_library.py 2026.12.010` (increment after each publication). Run tests; the historical starter-count tests intentionally expect the bundled size, so update those assertions when deliberately changing the release catalogue. Verify a clean profile, old-profile migration, searches, chorus repeats and projected slides before publishing.
+7. Configure config.json, commit data/starter.json, data/library.hymnupdate and data/manifest.json and push to your GitHub repository. Do not commit review.json, raw downloads, local private lyrics or sessions. Raw files are ignored. GitHub has a 100 MiB per-file limit; the client currently limits a snapshot to 100 MiB. If a curated package grows near that limit, introduce compressed/chunked release assets and matching client validation rather than committing oversized files.
+8. Volunteers press Updates > Check for updates > Download at home only, or transfer a trusted .hymnupdate on USB. Services contain only selected lyrics and singing order. No automatic connection from the church laptop. Offline packages are not digitally signed yet.
+
+## Suggested next engineering work
+Use a separate maintainer-only staging SQLite database instead of a very large review JSON; retain original source identifiers, source edition and rights evidence. Store canonical hymn IDs, distinct versions, parts, sequence, source links, category memberships and hymnal references relationally. Use indexed exact matches, compare near variants for review, and choose complete versions as defaults only when source and rights are verified. Add explicit version-specific review UI and FTS search for large libraries. Use a signed manifest and compressed incremental packs, with a full snapshot fallback for offline USB installs. Schedule source checks on GitHub only after the workflow is proven, with human approval before publishing. Keep the church client manual-only forever. The current code is a stepping stone, not a claim that this full architecture is already implemented.

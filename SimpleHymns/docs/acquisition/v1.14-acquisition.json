@@ -1,0 +1,211 @@
+{
+  "actual_downloads": {
+    "hymnary.jsonl": {
+      "url": "https://huggingface.co/datasets/OpenChristianDataOrg/open-christian-data/resolve/v1.0.0/data/hymns/train.jsonl",
+      "bytes": 310910951,
+      "sha256": "87d443bd4c3459b265dac8b066833b082b55700ddd0ccfdb77349cfc93aacfdc"
+    },
+    "openhymnal.xml": {
+      "url": "https://openhymnal.org/openhymnal.202611.xml",
+      "bytes": 2092565,
+      "sha256": "f171e34ef470026dfa86dbfb6eee5f2fb6fab207d66591ea962f1233ff878a9a"
+    },
+    "freehymns.zip": {
+      "url": "https://github.com/freehymns/hymns/archive/refs/heads/master.zip",
+      "bytes": 1289078,
+      "sha256": "788c1bf1058d58e383e548a536f191843d6fb6f49a60a775dd5f37950d7f9b33"
+    },
+    "methodist1877.pdf": {
+      "url": "https://whdl.org/sites/default/files/resource/7387091/methodist%20hymnal%201877.pdf?language=en",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "wesley1739.pdf": {
+      "url": "https://s3.us-west-2.amazonaws.com/omekacloud-main/original/P_300000491426/1739WESL-B_300000491426.pdf",
+      "bytes": 8793699,
+      "sha256": "16e723a7e75d1e599fe7b01fb4cbb31fb64cbcb3f76bce5af9c9dd41159d1dc4"
+    },
+    "olney.html": {
+      "url": "https://en.wikisource.org/wiki/Olney_Hymns_(1779)",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "christmas.txt": {
+      "url": "https://www.gutenberg.org/cache/epub/59263/pg59263.txt",
+      "bytes": 93293,
+      "sha256": "32657fa36d0680c82aaebf424ded5f4701349208d176eaa74da80d3f80d5f1a0"
+    },
+    "campbell.txt": {
+      "url": "https://www.gutenberg.org/cache/epub/46041/pg46041.txt",
+      "bytes": 1289592,
+      "sha256": "064107cfc4b2cbbd5e2f35421dc4465ca5f74c80e93c98e5c67af6af8c8de262"
+    },
+    "otterbein.txt": {
+      "url": "https://www.gutenberg.org/cache/epub/16455/pg16455.txt",
+      "bytes": 468107,
+      "sha256": "33fd4148f84a531bfcd250d62fe974430905498dc4d5c093e2682dfdc62a2933"
+    }
+  },
+  "processing": {
+    "totals": {
+      "candidates": 31700,
+      "possible_duplicates": 8217,
+      "invalid": 0,
+      "exact_duplicates": 565,
+      "source_statistics": {
+        "https://huggingface.co/datasets/OpenChristianDataOrg/open-christian-data/resolve/v1.0.0/data/hymns/train.jsonl": {
+          "rows": 36974,
+          "candidates": 30697,
+          "possible_duplicates": 6202,
+          "invalid": 0,
+          "exact_duplicates": 75
+        },
+        "https://openhymnal.org/openhymnal.202611.xml": {
+          "rows": 352,
+          "candidates": 177,
+          "possible_duplicates": 157,
+          "invalid": 0,
+          "exact_duplicates": 18
+        },
+        "https://github.com/freehymns/hymns/archive/refs/heads/master.zip": {
+          "rows": 844,
+          "candidates": 327,
+          "possible_duplicates": 488,
+          "invalid": 0,
+          "exact_duplicates": 29
+        },
+        "https://www.gutenberg.org/cache/epub/59263/pg59263.txt": {
+          "rows": 88,
+          "candidates": 63,
+          "possible_duplicates": 24,
+          "invalid": 0,
+          "exact_duplicates": 1
+        },
+        "https://www.gutenberg.org/cache/epub/46041/pg46041.txt": {
+          "rows": 1324,
+          "candidates": 429,
+          "possible_duplicates": 819,
+          "invalid": 0,
+          "exact_duplicates": 76
+        },
+        "https://www.gutenberg.org/cache/epub/16455/pg16455.txt": {
+          "rows": 547,
+          "candidates": 0,
+          "possible_duplicates": 493,
+          "invalid": 0,
+          "exact_duplicates": 54
+        },
+        "https://www.gutenberg.org/cache/epub/13341/pg13341.txt": {
+          "rows": 353,
+          "candidates": 7,
+          "possible_duplicates": 34,
+          "invalid": 0,
+          "exact_duplicates": 312
+        }
+      },
+      "download_errors": {
+        "methodist-1877": "[Errno 2] No such file or directory: '/workspace/scratch/f5ac451619fb/v114/source-downloads/methodist1877.pdf'",
+        "olney": "[Errno 2] No such file or directory: '/workspace/scratch/f5ac451619fb/v114/source-downloads/olney.html'"
+      }
+    },
+    "source_receipts": {
+      "hymnary": {
+        "filename": "hymnary.jsonl",
+        "sha256": "87d443bd4c3459b265dac8b066833b082b55700ddd0ccfdb77349cfc93aacfdc",
+        "bytes": 310910951,
+        "raw_rows": 37920,
+        "normalized": 36974,
+        "skipped": 789,
+        "errors": 157,
+        "error_examples": [
+          "Ambiguous or missing refrain reference",
+          "Ambiguous or missing refrain reference",
+          "Ambiguous or missing refrain reference",
+          "Ambiguous or missing refrain reference",
+          "Ambiguous or missing refrain reference",
+          "Ambiguous or missing refrain reference",
+          "Ambiguous or missing refrain reference",
+          "Ambiguous or missing refrain reference",
+          "Ambiguous or missing refrain reference",
+          "Ambiguous or missing refrain reference"
+        ],
+        "status": "Candidate material only"
+      },
+      "open-hymnal": {
+        "filename": "openhymnal.xml",
+        "sha256": "f171e34ef470026dfa86dbfb6eee5f2fb6fab207d66591ea962f1233ff878a9a",
+        "bytes": 2092565,
+        "raw_rows": 352,
+        "normalized": 352,
+        "skipped": 0,
+        "errors": 0,
+        "error_examples": [],
+        "status": "Candidate material only"
+      },
+      "freehymns": {
+        "filename": "freehymns.zip",
+        "sha256": "788c1bf1058d58e383e548a536f191843d6fb6f49a60a775dd5f37950d7f9b33",
+        "bytes": 1289078,
+        "raw_rows": 844,
+        "normalized": 844,
+        "skipped": 0,
+        "errors": 0,
+        "error_examples": [],
+        "status": "Candidate material only"
+      },
+      "wesley-1739": {
+        "filename": "wesley1739.pdf",
+        "sha256": "16e723a7e75d1e599fe7b01fb4cbb31fb64cbcb3f76bce5af9c9dd41159d1dc4",
+        "bytes": 8793699,
+        "raw_rows": 0,
+        "normalized": 0,
+        "skipped": 0,
+        "errors": 0,
+        "error_examples": [],
+        "status": "Reference only; manual transcription and rights review required"
+      },
+      "christmas": {
+        "filename": "christmas.txt",
+        "sha256": "32657fa36d0680c82aaebf424ded5f4701349208d176eaa74da80d3f80d5f1a0",
+        "bytes": 93293,
+        "raw_rows": 88,
+        "normalized": 88,
+        "skipped": 0,
+        "errors": 0,
+        "error_examples": [],
+        "status": "Candidate material only"
+      },
+      "campbell": {
+        "filename": "campbell.txt",
+        "sha256": "064107cfc4b2cbbd5e2f35421dc4465ca5f74c80e93c98e5c67af6af8c8de262",
+        "bytes": 1289592,
+        "raw_rows": 1324,
+        "normalized": 1324,
+        "skipped": 0,
+        "errors": 0,
+        "error_examples": [],
+        "status": "Candidate material only"
+      },
+      "otterbein": {
+        "filename": "otterbein.txt",
+        "sha256": "33fd4148f84a531bfcd250d62fe974430905498dc4d5c093e2682dfdc62a2933",
+        "bytes": 468107,
+        "raw_rows": 547,
+        "normalized": 547,
+        "skipped": 0,
+        "errors": 0,
+        "error_examples": [],
+        "status": "Candidate material only"
+      },
+      "watts": {
+        "filename": "watts.txt",
+        "sha256": "da345a262661c9b29b83d4d7f1fa1e1025991a3156fcfdeb930b9399338a22e4",
+        "bytes": 366780,
+        "raw_rows": 353,
+        "normalized": 353,
+        "skipped": 0,
+        "errors": 0,
+        "error_examples": [],
+        "status": "Candidate material only"
+      }
+    }
+  }
+}
