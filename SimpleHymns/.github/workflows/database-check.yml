@@ -1,0 +1,24 @@
+name: Validate database changes
+on:
+  pull_request:
+    paths:
+      - 'database/**'
+      - 'catalogue-approvals/**'
+      - 'data/**'
+      - '*.py'
+      - 'tests/**'
+      - '.github/workflows/**'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -c "import tkinter" || (sudo apt-get update && sudo apt-get install -y python3-tk)
+      - run: python pipeline.py publish
+      - run: python database_tools.py compile
+      - run: python -m unittest discover -s tests -v
